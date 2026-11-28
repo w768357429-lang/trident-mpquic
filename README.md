@@ -1,16 +1,12 @@
 # TRIDENT: budgeted redundancy for deadline-critical traffic in multipath QUIC
 
-Reference implementation and archived results for the paper
+A packet-level, event-driven MPQUIC simulator with impairment-aware path
+scheduling, plus the archived runs and the scripts that produce every reported
+statistic from them.
 
-> **Budgeted Redundancy for Deadline-Critical Traffic in Multipath QUIC over
-> Heterogeneous Wireless Access**
-
-submitted to *Wireless Networks* (Springer).
-
-The simulator is a packet-level, event-driven MPQUIC model written for this
-study. It is deterministic: a run is fully identified by
-`(scenario, scheduler, seed)`, and every number in the paper is recomputed from
-the archived runs in `experiments/` by the scripts in `code/`.
+The simulator is deterministic: a run is fully identified by
+`(scenario, scheduler, seed)`, and the archived JSON files in `experiments/`
+are the single source of truth for the results recomputed by `code/`.
 
 ## Repository layout
 
@@ -30,17 +26,17 @@ code/analysis.py          summary.json, tab_main/tab_throughput/tab_ablation
 code/make_paired_table.py paired-difference table
 code/figures.py           CCDF figure
 code/figures_new.py       timeline and sensitivity figures
-code/check_prose.py       traceability guard: every printed number recomputed from the JSON
+code/check_prose.py       drift guard: re-derives a fixed list of statistics from the JSON
 code/test_rto.py          behavioural tests for the timeout-driven outage rule
 code/diag_asym_mechanism.py  attribution of the saturated-link cost
-experiments/              archived runs (JSON) and the derived summaries
+experiments/              archived runs (JSON) and derived summaries
 figures/                  released figures
 ```
 
 ## Requirements
 
 Python 3.12 with `numpy` and `matplotlib` (see `requirements.txt`).
-No network access is needed to reproduce any reported number.
+No network access is needed to reproduce any archived number.
 
 ## Reproduce
 
@@ -50,7 +46,7 @@ cd code
 # full suite: 306 runs, about 11 minutes on one core
 python run_experiments.py --out ../experiments/results.json --seeds 6
 
-# derived tables and summaries
+# derived summaries and tables
 python analysis.py
 python make_paired_table.py
 
@@ -71,15 +67,16 @@ python figures_new.py
 
 ## Verification
 
-Two guards are shipped with the release:
+Two guards ship with the release:
 
 ```bash
-python code/check_prose.py   # recomputes every number printed in the paper from experiments/*.json
+python code/check_prose.py   # re-derives a fixed list of statistics from experiments/*.json
 python code/test_rto.py      # timeout-driven outage rule: fires, resets, recovers
 ```
 
-`check_prose.py` is the traceability contract for the manuscript: if a number in
-the paper and the archived runs ever disagree, it fails.
+`check_prose.py` is a regression guard: it recomputes a fixed set of
+statistics from the archived runs and fails if any of them moves, so a change
+to the simulator cannot silently change the numbers the archive implies.
 
 ## Notes
 
@@ -87,8 +84,10 @@ the paper and the archived runs ever disagree, it fails.
   (1000-1005). Paired comparisons use Student's *t* intervals on the same seeds.
 * `results.json` holds the main suite; `extra*.json`, `gated.json`,
   `fulldup.json`, `sweep_redun.json` and `ucb.json` hold the supplementary
-  experiments; `asym_*.json` document the attribution of the saturated-link
-  cost quoted in Section 6.1.
+  experiments. `asym_ablation.json` and `asym_mechanism.json` record an
+  attribution experiment on a saturated link: how much of the change in miss
+  ratio is the duplicate copy itself, and where the extra cost lands (queue
+  drops rather than bandwidth).
 * The timeout rule in `sim.py` (`RTO_OUTAGE`) is a safety net for a path that
   stops acknowledging completely. None of the shipped scenarios is silent for
   that long, so the branch does not fire there; `test_rto.py` exercises it on a
