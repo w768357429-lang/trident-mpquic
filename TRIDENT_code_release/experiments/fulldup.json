@@ -1,0 +1,166 @@
+{
+ "rows": [
+  {
+   "scenario": "mmwave",
+   "seed": 1000,
+   "lat_miss_ratio": 0.023008849557522124,
+   "lat_p99_ms": 262.6244490332201,
+   "goodput_mbps": 42.80259310344828,
+   "redun_ratio": 0.3439324027970837,
+   "obj_miss_ratio": 0.032754759238521836
+  },
+  {
+   "scenario": "mmwave",
+   "seed": 1001,
+   "lat_miss_ratio": 0.018026565464895637,
+   "lat_p99_ms": 187.81535905802826,
+   "goodput_mbps": 45.106841379310346,
+   "redun_ratio": 0.3709627302136755,
+   "obj_miss_ratio": 0.017635712317442823
+  },
+  {
+   "scenario": "mmwave",
+   "seed": 1002,
+   "lat_miss_ratio": 0.011067193675889328,
+   "lat_p99_ms": 103.54439369489299,
+   "goodput_mbps": 44.30201379310345,
+   "redun_ratio": 0.35777612984384993,
+   "obj_miss_ratio": 0.013896609227348526
+  },
+  {
+   "scenario": "mmwave",
+   "seed": 1003,
+   "lat_miss_ratio": 0.024158757549611734,
+   "lat_p99_ms": 180.57959006229572,
+   "goodput_mbps": 46.081075862068964,
+   "redun_ratio": 0.3854877231817785,
+   "obj_miss_ratio": 0.007573708412226129
+  },
+  {
+   "scenario": "mmwave",
+   "seed": 1004,
+   "lat_miss_ratio": 0.02162629757785467,
+   "lat_p99_ms": 219.15239631342587,
+   "goodput_mbps": 43.6135448275862,
+   "redun_ratio": 0.3732987861853539,
+   "obj_miss_ratio": 0.02023945267958951
+  },
+  {
+   "scenario": "mmwave",
+   "seed": 1005,
+   "lat_miss_ratio": 0.023893805309734513,
+   "lat_p99_ms": 236.72970082786549,
+   "goodput_mbps": 44.84937931034483,
+   "redun_ratio": 0.38684865306313954,
+   "obj_miss_ratio": 0.013143176733780761
+  },
+  {
+   "scenario": "wifi_int",
+   "seed": 1000,
+   "lat_miss_ratio": 0.06790123456790123,
+   "lat_p99_ms": 112.71412698665983,
+   "goodput_mbps": 33.636496551724136,
+   "redun_ratio": 0.1466614222552426,
+   "obj_miss_ratio": 0.3464949928469242
+  },
+  {
+   "scenario": "wifi_int",
+   "seed": 1001,
+   "lat_miss_ratio": 0.05655042412818096,
+   "lat_p99_ms": 114.11093762735547,
+   "goodput_mbps": 33.45972413793103,
+   "redun_ratio": 0.13972296418177665,
+   "obj_miss_ratio": 0.3541725601131542
+  },
+  {
+   "scenario": "wifi_int",
+   "seed": 1002,
+   "lat_miss_ratio": 0.05938242280285035,
+   "lat_p99_ms": 113.83646251621116,
+   "goodput_mbps": 33.998151724137934,
+   "redun_ratio": 0.13417501965674022,
+   "obj_miss_ratio": 0.248070877393541
+  },
+  {
+   "scenario": "wifi_int",
+   "seed": 1003,
+   "lat_miss_ratio": 0.056082830025884385,
+   "lat_p99_ms": 113.65398883460465,
+   "goodput_mbps": 33.607117241379314,
+   "redun_ratio": 0.1414752204228766,
+   "obj_miss_ratio": 0.34710269650028686
+  },
+  {
+   "scenario": "wifi_int",
+   "seed": 1004,
+   "lat_miss_ratio": 0.06471095772217429,
+   "lat_p99_ms": 113.6090310721336,
+   "goodput_mbps": 33.67804137931035,
+   "redun_ratio": 0.137955553280861,
+   "obj_miss_ratio": 0.13726059199071386
+  },
+  {
+   "scenario": "wifi_int",
+   "seed": 1005,
+   "lat_miss_ratio": 0.07869142351900972,
+   "lat_p99_ms": 113.64570784669681,
+   "goodput_mbps": 33.51045517241379,
+   "redun_ratio": 0.13472990782168473,
+   "obj_miss_ratio": 0.15224312590448624
+  },
+  {
+   "scenario": "homog",
+   "seed": 1000,
+   "lat_miss_ratio": 0.0,
+   "lat_p99_ms": 87.16114840216704,
+   "goodput_mbps": 38.881406896551724,
+   "redun_ratio": 0.22383270315744436,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "homog",
+   "seed": 1001,
+   "lat_miss_ratio": 0.000946073793755913,
+   "lat_p99_ms": 87.14205253575003,
+   "goodput_mbps": 39.0279724137931,
+   "redun_ratio": 0.2179588634349911,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "homog",
+   "seed": 1002,
+   "lat_miss_ratio": 0.000794912559618442,
+   "lat_p99_ms": 86.40074729611058,
+   "goodput_mbps": 38.55020689655172,
+   "redun_ratio": 0.2202942568499331,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "homog",
+   "seed": 1003,
+   "lat_miss_ratio": 0.0,
+   "lat_p99_ms": 86.03161163976836,
+   "goodput_mbps": 38.363751724137934,
+   "redun_ratio": 0.2107028526162586,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "homog",
+   "seed": 1004,
+   "lat_miss_ratio": 0.0008628127696289905,
+   "lat_p99_ms": 85.37693426629912,
+   "goodput_mbps": 38.05911724137931,
+   "redun_ratio": 0.22443818719545605,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "homog",
+   "seed": 1005,
+   "lat_miss_ratio": 0.0008865248226950354,
+   "lat_p99_ms": 85.76563085677336,
+   "goodput_mbps": 38.20973793103448,
+   "redun_ratio": 0.22422868790298506,
+   "obj_miss_ratio": 0.0
+  }
+ ]
+}
