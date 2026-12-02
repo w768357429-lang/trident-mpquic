@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this simulator or the archived runs, please cite this repository as below."
+type: software
+title: "TRIDENT: budgeted redundancy for deadline-critical traffic in multipath QUIC"
+abstract: "A packet-level, event-driven MPQUIC simulator with impairment-aware path scheduling, together with the archived per-run results and the scripts that reproduce every reported statistic."
+authors:
+  - family-names: Wu
+    given-names: Junyi
+    email: wujunyi@jjput.edu.cn
+    affiliation: "School of Information Engineering, Jiujiang Polytechnic University of Science and Technology, Jiujiang 332020, China"
+  - family-names: Li
+    given-names: Wenhao
+    email: 20084443d@connect.polyu.hk
+    affiliation: "Faculty of Computer and Mathematical Sciences, Hong Kong Polytechnic University, Hong Kong, China"
+  - family-names: Chen
+    given-names: Jiayang
+    email: i26042441@student.newinti.edu.my
+    affiliation: "Faculty of Business and Communication, INTI International University, Putra Nilai 71800, Malaysia"
+  - family-names: He
+    given-names: Lei
+    email: 854805334@qq.com
+    affiliation: "School of Economics and Management, Lanzhou Jiaotong University, Lanzhou 730070, China"
+  - family-names: Hu
+    given-names: Bingli
+    email: hubingli@jjput.edu.cn
+    affiliation: "School of Economics and Management, Jiujiang Polytechnic University of Science and Technology, Jiujiang 332020, China"
+version: 1.0.0
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/w768357429-lang/trident-mpquic"
+keywords:
+  - MPQUIC
+  - multipath QUIC
+  - path scheduling
+  - network simulation
+  - reproducibility
