@@ -1,0 +1,8 @@
+Work,Layer,What is duplicated,Class/budget,Decision
+ReMP [31],transport,whole packet,no/no,rule
+RAVEN [35],transport,whole packet,no/no,rule
+5G PDCP duplication [36],RAN,whole packet,no/no,static
+BC-DIR [30],transport,coded symbols,requests/learned,bandit
+Peekaboo / ReLeS [13 14],transport,none,-/-,learning
+ECF [11],transport,none,-/-,rule
+TRIDENT,transport,requests only,yes/yes,greedy

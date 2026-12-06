@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this artifact."
+title: "Blind-Window Redundancy for Deadline-Critical Requests in Multipath QUIC"
+abstract: >-
+  Deterministic event-driven MPQUIC simulator, archived run records and analysis
+  scripts for the paper "Blind-Window Redundancy for Deadline-Critical Requests in Multipath QUIC".
+authors:
+  - family-names: "Wu"
+    given-names: "Junyi"
+  - family-names: "Li"
+    given-names: "Wenhao"
+  - family-names: "Chen"
+    given-names: "Jiayang"
+  - family-names: "He"
+    given-names: "Lei"
+  - family-names: "Hu"
+    given-names: "Bingli"
+version: 1.2.0
+date-released: "2026-12-06"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/w768357429-lang/trident-mpquic"
+url: "https://github.com/w768357429-lang/trident-mpquic"
+keywords:
+  - multipath QUIC
+  - MPQUIC
+  - path scheduling
+  - deadline-critical traffic
+  - redundancy
+  - reproducibility
