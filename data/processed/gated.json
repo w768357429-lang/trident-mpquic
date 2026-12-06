@@ -1,0 +1,1312 @@
+{
+ "scenarios": [
+  "mmwave",
+  "wifi_int",
+  "recovery",
+  "delay_atk"
+ ],
+ "variants": [
+  "trident",
+  "trident_gated"
+ ],
+ "seeds": [
+  1000,
+  1001,
+  1002,
+  1003,
+  1004,
+  1005,
+  1006,
+  1007,
+  1008,
+  1009,
+  1010,
+  1011,
+  1012,
+  1013,
+  1014,
+  1015
+ ],
+ "rows": [
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1000,
+   "lat_miss_ratio": 0.01768346595932803,
+   "lat_p99_ms": 159.012355099442,
+   "redun_ratio": 0.002092488460714647,
+   "goodput_mbps": 29.948193103448276,
+   "obj_miss_ratio": 0.045808124459809856
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1001,
+   "lat_miss_ratio": 0.014204545454545454,
+   "lat_p99_ms": 134.28182945271416,
+   "redun_ratio": 0.002143542810277822,
+   "goodput_mbps": 30.080524137931032,
+   "obj_miss_ratio": 0.025028768699654775
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1002,
+   "lat_miss_ratio": 0.007905138339920948,
+   "lat_p99_ms": 91.71919420360908,
+   "redun_ratio": 0.002502151756444687,
+   "goodput_mbps": 29.753048275862067,
+   "obj_miss_ratio": 0.022523823274617383
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1003,
+   "lat_miss_ratio": 0.0034453057708871662,
+   "lat_p99_ms": 59.71694081639356,
+   "redun_ratio": 0.002789962816406604,
+   "goodput_mbps": 30.224441379310342,
+   "obj_miss_ratio": 0.008450704225352112
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1004,
+   "lat_miss_ratio": 0.017241379310344827,
+   "lat_p99_ms": 194.26545321562827,
+   "redun_ratio": 0.0026047377474988182,
+   "goodput_mbps": 29.04248275862069,
+   "obj_miss_ratio": 0.023358959195742164
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1005,
+   "lat_miss_ratio": 0.01415929203539823,
+   "lat_p99_ms": 132.30448207589518,
+   "redun_ratio": 0.0024171462687721623,
+   "goodput_mbps": 29.30656551724138,
+   "obj_miss_ratio": 0.015483494011101374
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1006,
+   "lat_miss_ratio": 0.016047297297297296,
+   "lat_p99_ms": 182.06149889370593,
+   "redun_ratio": 0.002287971207553343,
+   "goodput_mbps": 30.315806896551724,
+   "obj_miss_ratio": 0.032898468519568916
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1007,
+   "lat_miss_ratio": 0.017123287671232876,
+   "lat_p99_ms": 140.81136044968545,
+   "redun_ratio": 0.002422421482559504,
+   "goodput_mbps": 29.67608275862069,
+   "obj_miss_ratio": 0.02089378990133488
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1008,
+   "lat_miss_ratio": 0.011045029736618521,
+   "lat_p99_ms": 103.5753453658792,
+   "redun_ratio": 0.0028887784285333506,
+   "goodput_mbps": 30.014234482758617,
+   "obj_miss_ratio": 0.014793741109530583
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1009,
+   "lat_miss_ratio": 0.016791044776119403,
+   "lat_p99_ms": 173.93712736662704,
+   "redun_ratio": 0.002214659837930467,
+   "goodput_mbps": 28.934979310344826,
+   "obj_miss_ratio": 0.03403373779224623
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1010,
+   "lat_miss_ratio": 0.010924369747899159,
+   "lat_p99_ms": 123.58446049192473,
+   "redun_ratio": 0.0024380713498538794,
+   "goodput_mbps": 30.008358620689656,
+   "obj_miss_ratio": 0.018566123964581547
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1011,
+   "lat_miss_ratio": 0.010092514718250631,
+   "lat_p99_ms": 100.62927097810714,
+   "redun_ratio": 0.0026424076646501134,
+   "goodput_mbps": 29.87230344827586,
+   "obj_miss_ratio": 0.021714285714285714
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1012,
+   "lat_miss_ratio": 0.008756567425569177,
+   "lat_p99_ms": 90.19523030941201,
+   "redun_ratio": 0.002594938886240435,
+   "goodput_mbps": 28.71848275862069,
+   "obj_miss_ratio": 0.02494061757719715
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1013,
+   "lat_miss_ratio": 0.0068906115417743325,
+   "lat_p99_ms": 38.477748820437085,
+   "redun_ratio": 0.00268608903546488,
+   "goodput_mbps": 30.07448275862069,
+   "obj_miss_ratio": 0.011383039271485486
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1014,
+   "lat_miss_ratio": 0.008532423208191127,
+   "lat_p99_ms": 84.1793296902349,
+   "redun_ratio": 0.002534439473237896,
+   "goodput_mbps": 29.490289655172415,
+   "obj_miss_ratio": 0.01629802095459837
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident",
+   "seed": 1015,
+   "lat_miss_ratio": 0.014925373134328358,
+   "lat_p99_ms": 127.5350112578515,
+   "redun_ratio": 0.002464558342420938,
+   "goodput_mbps": 29.67550344827586,
+   "obj_miss_ratio": 0.01930279458369346
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1000,
+   "lat_miss_ratio": 0.023090586145648313,
+   "lat_p99_ms": 232.65739736961777,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.9496,
+   "obj_miss_ratio": 0.046224519092736144
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1001,
+   "lat_miss_ratio": 0.016159695817490494,
+   "lat_p99_ms": 130.83374290496863,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 30.001406896551725,
+   "obj_miss_ratio": 0.026474820143884893
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1002,
+   "lat_miss_ratio": 0.017432646592709985,
+   "lat_p99_ms": 160.03398731295704,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.688331034482758,
+   "obj_miss_ratio": 0.02362431575914722
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1003,
+   "lat_miss_ratio": 0.009482758620689655,
+   "lat_p99_ms": 95.13811641053849,
+   "redun_ratio": 2.4008912108174552e-06,
+   "goodput_mbps": 30.161627586206897,
+   "obj_miss_ratio": 0.008441193021947102
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1004,
+   "lat_miss_ratio": 0.02239448751076658,
+   "lat_p99_ms": 232.99171977109268,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.996386206896553,
+   "obj_miss_ratio": 0.023879716981132077
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1005,
+   "lat_miss_ratio": 0.021220159151193633,
+   "lat_p99_ms": 196.13761234135652,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.210813793103448,
+   "obj_miss_ratio": 0.014294049008168028
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1006,
+   "lat_miss_ratio": 0.02286198137171888,
+   "lat_p99_ms": 198.72415666482368,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 30.257710344827586,
+   "obj_miss_ratio": 0.03151618398637138
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1007,
+   "lat_miss_ratio": 0.018025751072961373,
+   "lat_p99_ms": 156.47366003120223,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.651420689655172,
+   "obj_miss_ratio": 0.017311021350259664
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1008,
+   "lat_miss_ratio": 0.015319148936170212,
+   "lat_p99_ms": 142.24606754363123,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.93511724137931,
+   "obj_miss_ratio": 0.015336552115876171
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1009,
+   "lat_miss_ratio": 0.024231127679403542,
+   "lat_p99_ms": 215.00908827159293,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.918262068965518,
+   "obj_miss_ratio": 0.03585185185185185
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1010,
+   "lat_miss_ratio": 0.018502943650126155,
+   "lat_p99_ms": 163.19908183018939,
+   "redun_ratio": 4.72519450081864e-06,
+   "goodput_mbps": 29.91881379310345,
+   "obj_miss_ratio": 0.019674935842600515
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1011,
+   "lat_miss_ratio": 0.013479359730412805,
+   "lat_p99_ms": 127.07292907267664,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.758262068965518,
+   "obj_miss_ratio": 0.020080321285140562
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1012,
+   "lat_miss_ratio": 0.014925373134328358,
+   "lat_p99_ms": 180.1517971237061,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.693406896551725,
+   "obj_miss_ratio": 0.024253179532682637
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1013,
+   "lat_miss_ratio": 0.013805004314063849,
+   "lat_p99_ms": 122.51276855043614,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 30.042951724137932,
+   "obj_miss_ratio": 0.012208972174900625
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1014,
+   "lat_miss_ratio": 0.022298456260720412,
+   "lat_p99_ms": 212.08702404412705,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.45495172413793,
+   "obj_miss_ratio": 0.015647638365691104
+  },
+  {
+   "scenario": "mmwave",
+   "variant": "trident_gated",
+   "seed": 1015,
+   "lat_miss_ratio": 0.020282186948853614,
+   "lat_p99_ms": 201.53952311844313,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.58951724137931,
+   "obj_miss_ratio": 0.019653179190751446
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1000,
+   "lat_miss_ratio": 0.04585537918871252,
+   "lat_p99_ms": 111.39888659993602,
+   "redun_ratio": 0.0016474856385520287,
+   "goodput_mbps": 29.974262068965515,
+   "obj_miss_ratio": 0.009035266686097347
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1001,
+   "lat_miss_ratio": 0.05555555555555555,
+   "lat_p99_ms": 112.85770610454904,
+   "redun_ratio": 0.00149203681064928,
+   "goodput_mbps": 30.3,
+   "obj_miss_ratio": 0.015278178149322572
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1002,
+   "lat_miss_ratio": 0.041237113402061855,
+   "lat_p99_ms": 111.14418118307512,
+   "redun_ratio": 0.0018578647085636761,
+   "goodput_mbps": 29.665241379310345,
+   "obj_miss_ratio": 0.002066115702479339
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1003,
+   "lat_miss_ratio": 0.04062229904926534,
+   "lat_p99_ms": 111.20597573926894,
+   "redun_ratio": 0.001730025627618439,
+   "goodput_mbps": 29.993379310344828,
+   "obj_miss_ratio": 0.0005815644082582146
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1004,
+   "lat_miss_ratio": 0.0457290767903365,
+   "lat_p99_ms": 111.82073185273822,
+   "redun_ratio": 0.0017952166020921262,
+   "goodput_mbps": 28.906841379310343,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1005,
+   "lat_miss_ratio": 0.04063604240282685,
+   "lat_p99_ms": 111.43153987205778,
+   "redun_ratio": 0.0017991242498136936,
+   "goodput_mbps": 29.26510344827586,
+   "obj_miss_ratio": 0.006859528780196839
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1006,
+   "lat_miss_ratio": 0.04142011834319527,
+   "lat_p99_ms": 111.16171442028744,
+   "redun_ratio": 0.001701640127422195,
+   "goodput_mbps": 30.15335172413793,
+   "obj_miss_ratio": 0.02511682242990654
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1007,
+   "lat_miss_ratio": 0.03344768439108062,
+   "lat_p99_ms": 111.59748232382327,
+   "redun_ratio": 0.0018269926790257774,
+   "goodput_mbps": 29.632055172413793,
+   "obj_miss_ratio": 0.00235640648011782
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1008,
+   "lat_miss_ratio": 0.04099060631938514,
+   "lat_p99_ms": 112.14867708577003,
+   "redun_ratio": 0.0017448502084966432,
+   "goodput_mbps": 29.840441379310345,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1009,
+   "lat_miss_ratio": 0.04473438956197577,
+   "lat_p99_ms": 111.17387307596971,
+   "redun_ratio": 0.0017091952017253029,
+   "goodput_mbps": 28.823006896551725,
+   "obj_miss_ratio": 0.0006036824630244491
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1010,
+   "lat_miss_ratio": 0.03520536462699078,
+   "lat_p99_ms": 111.79154417418502,
+   "redun_ratio": 0.0018152806578938868,
+   "goodput_mbps": 29.9991724137931,
+   "obj_miss_ratio": 0.0020443925233644858
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1011,
+   "lat_miss_ratio": 0.0336417157275021,
+   "lat_p99_ms": 110.32135297772427,
+   "redun_ratio": 0.0017605253960103389,
+   "goodput_mbps": 29.77721379310345,
+   "obj_miss_ratio": 0.006778661951075744
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1012,
+   "lat_miss_ratio": 0.03690685413005272,
+   "lat_p99_ms": 110.6181647680522,
+   "redun_ratio": 0.0018140388912240338,
+   "goodput_mbps": 28.528386206896553,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1013,
+   "lat_miss_ratio": 0.032758620689655175,
+   "lat_p99_ms": 110.8926493235245,
+   "redun_ratio": 0.0016522568668568874,
+   "goodput_mbps": 30.080937931034484,
+   "obj_miss_ratio": 0.009886594940389648
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1014,
+   "lat_miss_ratio": 0.05456095481670929,
+   "lat_p99_ms": 113.05625911913708,
+   "redun_ratio": 0.0017579668159072952,
+   "goodput_mbps": 29.473489655172415,
+   "obj_miss_ratio": 0.0005925925925925926
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident",
+   "seed": 1015,
+   "lat_miss_ratio": 0.04214223002633889,
+   "lat_p99_ms": 111.90547900296721,
+   "redun_ratio": 0.0017702570492206043,
+   "goodput_mbps": 29.482344827586207,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1000,
+   "lat_miss_ratio": 0.04052863436123348,
+   "lat_p99_ms": 110.90043946139794,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.916910344827585,
+   "obj_miss_ratio": 0.007284382284382284
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1001,
+   "lat_miss_ratio": 0.046139359698681735,
+   "lat_p99_ms": 113.2108894024384,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 30.233379310344827,
+   "obj_miss_ratio": 0.019375361480624638
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1002,
+   "lat_miss_ratio": 0.03721298495645289,
+   "lat_p99_ms": 111.69879717093778,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.6216275862069,
+   "obj_miss_ratio": 0.0002944640753828033
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1003,
+   "lat_miss_ratio": 0.04314063848144953,
+   "lat_p99_ms": 110.50954548578851,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.948441379310342,
+   "obj_miss_ratio": 0.0008751458576429405
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1004,
+   "lat_miss_ratio": 0.04745470232959448,
+   "lat_p99_ms": 112.13987073947607,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.767475862068967,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1005,
+   "lat_miss_ratio": 0.034513274336283185,
+   "lat_p99_ms": 111.81778688976252,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.23754482758621,
+   "obj_miss_ratio": 0.008363201911589008
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1006,
+   "lat_miss_ratio": 0.047377326565143825,
+   "lat_p99_ms": 111.95512513938155,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 30.093931034482758,
+   "obj_miss_ratio": 0.02786647314949202
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1007,
+   "lat_miss_ratio": 0.04202401372212693,
+   "lat_p99_ms": 111.5350924231926,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.53415172413793,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1008,
+   "lat_miss_ratio": 0.05299145299145299,
+   "lat_p99_ms": 113.16864678748928,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.7984,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1009,
+   "lat_miss_ratio": 0.0391425908667288,
+   "lat_p99_ms": 111.77999025492369,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.77790344827586,
+   "obj_miss_ratio": 0.00030248033877797946
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1010,
+   "lat_miss_ratio": 0.03436714165968147,
+   "lat_p99_ms": 110.40480727865275,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.966648275862067,
+   "obj_miss_ratio": 0.0017452006980802793
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1011,
+   "lat_miss_ratio": 0.039595619208087615,
+   "lat_p99_ms": 111.85820015629311,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.724910344827585,
+   "obj_miss_ratio": 0.008526903851808291
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1012,
+   "lat_miss_ratio": 0.03163444639718805,
+   "lat_p99_ms": 111.08189062517582,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.453075862068967,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1013,
+   "lat_miss_ratio": 0.04224137931034483,
+   "lat_p99_ms": 112.30987096580947,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 30.02598620689655,
+   "obj_miss_ratio": 0.006701631701631702
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1014,
+   "lat_miss_ratio": 0.035012809564474806,
+   "lat_p99_ms": 110.54028489011003,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.416634482758617,
+   "obj_miss_ratio": 0.0002944640753828033
+  },
+  {
+   "scenario": "wifi_int",
+   "variant": "trident_gated",
+   "seed": 1015,
+   "lat_miss_ratio": 0.038630377524143986,
+   "lat_p99_ms": 111.1042013884358,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.454041379310343,
+   "obj_miss_ratio": 0.0
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1000,
+   "lat_miss_ratio": 0.050220264317180616,
+   "lat_p99_ms": 124.47494989480035,
+   "redun_ratio": 0.0022925080929286205,
+   "goodput_mbps": 28.429655172413792,
+   "obj_miss_ratio": 0.09124502558271745
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1001,
+   "lat_miss_ratio": 0.05738476011288805,
+   "lat_p99_ms": 126.05303342155239,
+   "redun_ratio": 0.0019810130303619645,
+   "goodput_mbps": 28.921986206896552,
+   "obj_miss_ratio": 0.0905257239246556
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1002,
+   "lat_miss_ratio": 0.06175771971496437,
+   "lat_p99_ms": 125.10169666268922,
+   "redun_ratio": 0.0024528819039566657,
+   "goodput_mbps": 28.12518620689655,
+   "obj_miss_ratio": 0.09229005445686443
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1003,
+   "lat_miss_ratio": 0.07321274763135228,
+   "lat_p99_ms": 754.7832502903766,
+   "redun_ratio": 0.002244012127802711,
+   "goodput_mbps": 28.584248275862066,
+   "obj_miss_ratio": 0.08441926345609065
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1004,
+   "lat_miss_ratio": 0.056847545219638244,
+   "lat_p99_ms": 1259.7346466798474,
+   "redun_ratio": 0.002378790975328064,
+   "goodput_mbps": 27.3696,
+   "obj_miss_ratio": 0.08463580064877617
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1005,
+   "lat_miss_ratio": 0.06007067137809187,
+   "lat_p99_ms": 1697.8236258631086,
+   "redun_ratio": 0.0022192442214111923,
+   "goodput_mbps": 27.8496,
+   "obj_miss_ratio": 0.07763884850247164
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1006,
+   "lat_miss_ratio": 0.06587837837837837,
+   "lat_p99_ms": 1400.7355285371812,
+   "redun_ratio": 0.002156788350181125,
+   "goodput_mbps": 28.943751724137933,
+   "obj_miss_ratio": 0.07982012366498033
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1007,
+   "lat_miss_ratio": 0.058169375534645,
+   "lat_p99_ms": 124.37538834124595,
+   "redun_ratio": 0.0020912670536473547,
+   "goodput_mbps": 28.129406896551725,
+   "obj_miss_ratio": 0.08464398055476123
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1008,
+   "lat_miss_ratio": 0.06887755102040816,
+   "lat_p99_ms": 1641.8153352777374,
+   "redun_ratio": 0.002217479665387411,
+   "goodput_mbps": 28.242289655172414,
+   "obj_miss_ratio": 0.08747855917667238
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1009,
+   "lat_miss_ratio": 0.05871388630009319,
+   "lat_p99_ms": 886.1689676251406,
+   "redun_ratio": 0.002036814954409609,
+   "goodput_mbps": 27.591558620689657,
+   "obj_miss_ratio": 0.0892018779342723
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1010,
+   "lat_miss_ratio": 0.05951383067896061,
+   "lat_p99_ms": 916.839837942046,
+   "redun_ratio": 0.0023235286776535084,
+   "goodput_mbps": 28.72394482758621,
+   "obj_miss_ratio": 0.07443181818181818
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1011,
+   "lat_miss_ratio": 0.07304785894206549,
+   "lat_p99_ms": 2037.9806300420835,
+   "redun_ratio": 0.0023208083724955285,
+   "goodput_mbps": 28.20215172413793,
+   "obj_miss_ratio": 0.0846774193548387
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1012,
+   "lat_miss_ratio": 0.0684811237928007,
+   "lat_p99_ms": 1593.755449643192,
+   "redun_ratio": 0.0021973551318531345,
+   "goodput_mbps": 27.126372413793103,
+   "obj_miss_ratio": 0.0885509838998211
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1013,
+   "lat_miss_ratio": 0.0714900947459087,
+   "lat_p99_ms": 774.3121530315236,
+   "redun_ratio": 0.002125226276105928,
+   "goodput_mbps": 28.84030344827586,
+   "obj_miss_ratio": 0.06895573212258797
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1014,
+   "lat_miss_ratio": 0.07856532877882152,
+   "lat_p99_ms": 2059.2865616127388,
+   "redun_ratio": 0.0023386506453506456,
+   "goodput_mbps": 27.989544827586208,
+   "obj_miss_ratio": 0.0916207596404755
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident",
+   "seed": 1015,
+   "lat_miss_ratio": 0.058771929824561406,
+   "lat_p99_ms": 1369.7762151956372,
+   "redun_ratio": 0.0020205457104770074,
+   "goodput_mbps": 28.10358620689655,
+   "obj_miss_ratio": 0.09500433150447589
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1000,
+   "lat_miss_ratio": 0.05462555066079295,
+   "lat_p99_ms": 125.76281870105,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.30270344827586,
+   "obj_miss_ratio": 0.09038901601830664
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1001,
+   "lat_miss_ratio": 0.05555555555555555,
+   "lat_p99_ms": 411.2804516558466,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.9032,
+   "obj_miss_ratio": 0.08732394366197183
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1002,
+   "lat_miss_ratio": 0.06175771971496437,
+   "lat_p99_ms": 125.98533823666536,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.044248275862067,
+   "obj_miss_ratio": 0.09174311926605505
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1003,
+   "lat_miss_ratio": 0.08527131782945736,
+   "lat_p99_ms": 979.702860050077,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.51696551724138,
+   "obj_miss_ratio": 0.08406453439003679
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1004,
+   "lat_miss_ratio": 0.06201550387596899,
+   "lat_p99_ms": 1920.0108587567524,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 27.307779310344827,
+   "obj_miss_ratio": 0.08456098998232174
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1005,
+   "lat_miss_ratio": 0.0706713780918728,
+   "lat_p99_ms": 1868.4496380897092,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 27.7944,
+   "obj_miss_ratio": 0.08166230746875908
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1006,
+   "lat_miss_ratio": 0.07263513513513513,
+   "lat_p99_ms": 1442.8570216253381,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.851641379310344,
+   "obj_miss_ratio": 0.08003369839932603
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1007,
+   "lat_miss_ratio": 0.06330196749358426,
+   "lat_p99_ms": 125.35862355751526,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.066924137931036,
+   "obj_miss_ratio": 0.08461978273299028
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1008,
+   "lat_miss_ratio": 0.07757885763000852,
+   "lat_p99_ms": 1817.9544480118802,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.138427586206898,
+   "obj_miss_ratio": 0.0815389032443296
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1009,
+   "lat_miss_ratio": 0.06057781919850885,
+   "lat_p99_ms": 875.6776967663793,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 27.574593103448276,
+   "obj_miss_ratio": 0.08023426061493412
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1010,
+   "lat_miss_ratio": 0.06370494551550712,
+   "lat_p99_ms": 1233.0716014470102,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.676110344827585,
+   "obj_miss_ratio": 0.07532689027856737
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1011,
+   "lat_miss_ratio": 0.07304785894206549,
+   "lat_p99_ms": 1655.4656856535833,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.150841379310343,
+   "obj_miss_ratio": 0.0851063829787234
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1012,
+   "lat_miss_ratio": 0.07023705004389816,
+   "lat_p99_ms": 1916.713199807992,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 27.0624,
+   "obj_miss_ratio": 0.08833184124142048
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1013,
+   "lat_miss_ratio": 0.06029285099052541,
+   "lat_p99_ms": 126.48407090896008,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.78849655172414,
+   "obj_miss_ratio": 0.06742209631728045
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1014,
+   "lat_miss_ratio": 0.07075873827791987,
+   "lat_p99_ms": 2318.7037941583153,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 27.974151724137933,
+   "obj_miss_ratio": 0.08632676709154113
+  },
+  {
+   "scenario": "recovery",
+   "variant": "trident_gated",
+   "seed": 1015,
+   "lat_miss_ratio": 0.07011393514460999,
+   "lat_p99_ms": 1829.346655790566,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.059475862068965,
+   "obj_miss_ratio": 0.09282822440717177
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1000,
+   "lat_miss_ratio": 0.11120996441281139,
+   "lat_p99_ms": 322.8206832213481,
+   "redun_ratio": 0.0016117830513804987,
+   "goodput_mbps": 29.108275862068965,
+   "obj_miss_ratio": 0.10447321954090641
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1001,
+   "lat_miss_ratio": 0.1318785578747628,
+   "lat_p99_ms": 316.5804454546173,
+   "redun_ratio": 0.0014900123625479862,
+   "goodput_mbps": 29.271806896551723,
+   "obj_miss_ratio": 0.13212435233160622
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1002,
+   "lat_miss_ratio": 0.10126582278481013,
+   "lat_p99_ms": 314.5149651459924,
+   "redun_ratio": 0.0017554971607408592,
+   "goodput_mbps": 29.63470344827586,
+   "obj_miss_ratio": 0.06952965235173825
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1003,
+   "lat_miss_ratio": 0.12121212121212122,
+   "lat_p99_ms": 315.1976360754212,
+   "redun_ratio": 0.0016192545693201998,
+   "goodput_mbps": 29.10430344827586,
+   "obj_miss_ratio": 0.1083844580777096
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1004,
+   "lat_miss_ratio": 0.14921465968586387,
+   "lat_p99_ms": 355.10183673688186,
+   "redun_ratio": 0.0015757851349434855,
+   "goodput_mbps": 28.107724137931033,
+   "obj_miss_ratio": 0.1353911980440098
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1005,
+   "lat_miss_ratio": 0.11769911504424779,
+   "lat_p99_ms": 327.26435401351137,
+   "redun_ratio": 0.0014808136586465317,
+   "goodput_mbps": 28.517793103448277,
+   "obj_miss_ratio": 0.13770685579196218
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1006,
+   "lat_miss_ratio": 0.13766891891891891,
+   "lat_p99_ms": 329.6160118271381,
+   "redun_ratio": 0.0014657099316936063,
+   "goodput_mbps": 29.88686896551724,
+   "obj_miss_ratio": 0.1389370306181398
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1007,
+   "lat_miss_ratio": 0.11302847282139776,
+   "lat_p99_ms": 346.05018490507524,
+   "redun_ratio": 0.00150153099417502,
+   "goodput_mbps": 28.85056551724138,
+   "obj_miss_ratio": 0.10118343195266272
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1008,
+   "lat_miss_ratio": 0.1282051282051282,
+   "lat_p99_ms": 315.9595944847311,
+   "redun_ratio": 0.0014318368051063097,
+   "goodput_mbps": 29.167365517241382,
+   "obj_miss_ratio": 0.11455565397106585
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1009,
+   "lat_miss_ratio": 0.13886300093196646,
+   "lat_p99_ms": 328.68690616162155,
+   "redun_ratio": 0.0014062735550820476,
+   "goodput_mbps": 28.38405517241379,
+   "obj_miss_ratio": 0.1633768600060735
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1010,
+   "lat_miss_ratio": 0.1111111111111111,
+   "lat_p99_ms": 319.1789609430984,
+   "redun_ratio": 0.0016856619198369301,
+   "goodput_mbps": 29.2752,
+   "obj_miss_ratio": 0.10903790087463557
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1011,
+   "lat_miss_ratio": 0.11616161616161616,
+   "lat_p99_ms": 317.6623803951379,
+   "redun_ratio": 0.0016131602442224196,
+   "goodput_mbps": 28.79246896551724,
+   "obj_miss_ratio": 0.15550947867298578
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1012,
+   "lat_miss_ratio": 0.12192982456140351,
+   "lat_p99_ms": 316.95822162986786,
+   "redun_ratio": 0.0015162315987191238,
+   "goodput_mbps": 27.385489655172414,
+   "obj_miss_ratio": 0.1473846153846154
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1013,
+   "lat_miss_ratio": 0.10869565217391304,
+   "lat_p99_ms": 321.5995680154595,
+   "redun_ratio": 0.0017214473382588917,
+   "goodput_mbps": 28.980993103448274,
+   "obj_miss_ratio": 0.13915574963609897
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1014,
+   "lat_miss_ratio": 0.10008554319931566,
+   "lat_p99_ms": 317.6215199533612,
+   "redun_ratio": 0.001244432507441975,
+   "goodput_mbps": 28.42783448275862,
+   "obj_miss_ratio": 0.09671641791044776
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident",
+   "seed": 1015,
+   "lat_miss_ratio": 0.13234005258545137,
+   "lat_p99_ms": 193.4648359077329,
+   "redun_ratio": 0.0014753018660812293,
+   "goodput_mbps": 29.118289655172415,
+   "obj_miss_ratio": 0.13150926743159752
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1000,
+   "lat_miss_ratio": 0.13893805309734514,
+   "lat_p99_ms": 325.48584543341263,
+   "redun_ratio": 8.875831554468759e-06,
+   "goodput_mbps": 29.1608275862069,
+   "obj_miss_ratio": 0.10725830149867764
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1001,
+   "lat_miss_ratio": 0.14666666666666667,
+   "lat_p99_ms": 330.3102867637975,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.25070344827586,
+   "obj_miss_ratio": 0.12535940195514664
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1002,
+   "lat_miss_ratio": 0.1007936507936508,
+   "lat_p99_ms": 314.51361351104623,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.423255172413793,
+   "obj_miss_ratio": 0.05584950029394474
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1003,
+   "lat_miss_ratio": 0.14878892733564014,
+   "lat_p99_ms": 328.8927078974151,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.861075862068965,
+   "obj_miss_ratio": 0.0988050131157097
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1004,
+   "lat_miss_ratio": 0.14856646394439618,
+   "lat_p99_ms": 332.4232166723142,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.012634482758617,
+   "obj_miss_ratio": 0.15770392749244713
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1005,
+   "lat_miss_ratio": 0.12677304964539007,
+   "lat_p99_ms": 318.3145249767989,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.298565517241382,
+   "obj_miss_ratio": 0.13523979743818887
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1006,
+   "lat_miss_ratio": 0.12595097210481826,
+   "lat_p99_ms": 330.54651047937614,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.587779310344825,
+   "obj_miss_ratio": 0.12783265543288785
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1007,
+   "lat_miss_ratio": 0.1323024054982818,
+   "lat_p99_ms": 330.34905167076545,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.88764137931034,
+   "obj_miss_ratio": 0.09147609147609148
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1008,
+   "lat_miss_ratio": 0.1585261353898886,
+   "lat_p99_ms": 319.68495007310696,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.212137931034484,
+   "obj_miss_ratio": 0.11003804506877378
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1009,
+   "lat_miss_ratio": 0.1412535079513564,
+   "lat_p99_ms": 316.97994414724565,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.23649655172414,
+   "obj_miss_ratio": 0.15907710989678203
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1010,
+   "lat_miss_ratio": 0.11036225779275484,
+   "lat_p99_ms": 319.94028011835775,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 29.201875862068967,
+   "obj_miss_ratio": 0.09754672897196262
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1011,
+   "lat_miss_ratio": 0.1308016877637131,
+   "lat_p99_ms": 328.3894546841921,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.7367724137931,
+   "obj_miss_ratio": 0.15175671685857692
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1012,
+   "lat_miss_ratio": 0.1335676625659051,
+   "lat_p99_ms": 334.2396038008868,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 27.399062068965517,
+   "obj_miss_ratio": 0.16130021465808034
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1013,
+   "lat_miss_ratio": 0.11678200692041522,
+   "lat_p99_ms": 321.7655623939635,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.974455172413794,
+   "obj_miss_ratio": 0.14894859813084113
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1014,
+   "lat_miss_ratio": 0.09585492227979274,
+   "lat_p99_ms": 319.83683806210547,
+   "redun_ratio": 0.0,
+   "goodput_mbps": 28.576220689655173,
+   "obj_miss_ratio": 0.0900445765230312
+  },
+  {
+   "scenario": "delay_atk",
+   "variant": "trident_gated",
+   "seed": 1015,
+   "lat_miss_ratio": 0.12971078001752848,
+   "lat_p99_ms": 318.00259918876964,
+   "redun_ratio": 1.538742232099482e-05,
+   "goodput_mbps": 29.02369655172414,
+   "obj_miss_ratio": 0.11818449749484232
+  }
+ ]
+}

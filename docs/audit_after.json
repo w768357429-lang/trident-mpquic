@@ -1,0 +1,477 @@
+{
+  "root": "E:\\DSHData\\workspace\\mpquic_trident\\github_repo\\trident-mpquic",
+  "repo_name": "trident-mpquic",
+  "manuscript": "paper\\main.tex",
+  "paper_title": "trident-mpquic",
+  "summary": {
+    "fail": 0,
+    "warn": 3,
+    "pass": 53
+  },
+  "results": [
+    {
+      "code": "C01",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "README 存在",
+      "where": "README.md",
+      "hint": ""
+    },
+    {
+      "code": "C02",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "论文元信息齐（标题/作者/出处）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "C03",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "复现步骤可执行（7 条命令，0 个编号步骤）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "C04",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "README 说明了仓库结构",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "C05",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "README 说明了数据来源",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "C06",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "README 给出引用方式（BibTeX/CFF）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "C07",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "README 给出预期输出（可自证复现成功）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "C08",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "README 说明环境安装",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "C09",
+      "block": "1",
+      "sev": "PASS",
+      "msg": "README 建立表图→文件映射",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D01",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "data/raw 存在（2 文件）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D02",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "data/processed 存在（22 文件）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D03",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "数据字典存在：DATA_DICTIONARY.md",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D04",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "数据字典覆盖 68/68 个变量（100%），最差文件  100%",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D05",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "缺失值处理有说明",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D06",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "数据字典/说明含单位",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D07",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "数据/README 提到与论文表图的对应",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D08",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "无超大文件（>45MB）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D09",
+      "block": "2",
+      "sev": "PASS",
+      "msg": ".gitattributes 存在（当前无大文件，LFS 规则可注释）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D10",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "有脚本从 raw 生成 processed（清洗可复现）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D11",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "数据许可有声明",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "D12",
+      "block": "2",
+      "sev": "PASS",
+      "msg": "数据文件无本机绝对路径",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K01",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "分阶段代码文件 40 个",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K02",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "清洗/分析/稳健性三类脚本齐",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K03",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "一键入口：run_all.ps1",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K04",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "依赖已基本锁定（requirements.txt，4 条）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K05",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "随机种子已设置（24 处）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K06",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "代码无本机绝对路径",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K07",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "未见硬编码凭据",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K08",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "脚本写 output/ 或 results/",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K09",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "README 提到 40/42 个脚本",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K10",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "Python 脚本语法检查通过",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "K11",
+      "block": "3",
+      "sev": "PASS",
+      "msg": "数据访问走相对路径 data/",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "L01",
+      "block": "4",
+      "sev": "PASS",
+      "msg": "LICENSE 存在（LICENSE）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "L02",
+      "block": "4",
+      "sev": "PASS",
+      "msg": "许可类型可识别：mit license",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "L03",
+      "block": "4",
+      "sev": "PASS",
+      "msg": "数据许可单独声明（CC-BY-4.0/CC0）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "L04",
+      "block": "4",
+      "sev": "PASS",
+      "msg": "CITATION.cff 必需字段齐",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "L06",
+      "block": "4",
+      "sev": "SKIP",
+      "msg": "CITATION 无 title 字段（L04 已报）",
+      "where": "CITATION.cff",
+      "hint": ""
+    },
+    {
+      "code": "L07",
+      "block": "4",
+      "sev": "PASS",
+      "msg": "仓库名与标题同源（Jaccard 1.00）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "L08",
+      "block": "4",
+      "sev": "WARN",
+      "msg": "没有 git tag",
+      "where": ".",
+      "hint": "git tag -a v1.0.0 -m 'manuscript v1.0'；无 tag 就无法锚定「仓库这版对应论文哪版」"
+    },
+    {
+      "code": "E01",
+      "block": "5",
+      "sev": "PASS",
+      "msg": "有伦理/审批说明",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "E02",
+      "block": "5",
+      "sev": "WARN",
+      "msg": "伦理声明未写审批编号",
+      "where": "README / docs/ETHICS.md",
+      "hint": "写「XX 伦理委员会批准，编号 XXXX」或明确「本研究不含人体受试者」"
+    },
+    {
+      "code": "E03",
+      "block": "5",
+      "sev": "PASS",
+      "msg": "processed 表头未见直接身份字段",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "E04",
+      "block": "5",
+      "sev": "PASS",
+      "msg": "未见密钥/凭据文件",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "E05",
+      "block": "5",
+      "sev": "PASS",
+      "msg": "说明了不公开数据的原因/边界",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "E06",
+      "block": "5",
+      "sev": "PASS",
+      "msg": "考虑过双盲匿名",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S01",
+      "block": "6",
+      "sev": "PASS",
+      "msg": "根目录三件套齐（README/LICENSE/CITATION.cff）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S02",
+      "block": "6",
+      "sev": "PASS",
+      "msg": "data/ code/ output/ 齐",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S04",
+      "block": "6",
+      "sev": "PASS",
+      "msg": ".gitignore 覆盖常见垃圾文件",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S05",
+      "block": "6",
+      "sev": "PASS",
+      "msg": "未见构建垃圾文件",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S06",
+      "block": "6",
+      "sev": "PASS",
+      "msg": "output/ 有 12 个产物",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S07",
+      "block": "6",
+      "sev": "PASS",
+      "msg": "仓库规模合理：97 文件 / 16.2MB",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S08",
+      "block": "6",
+      "sev": "PASS",
+      "msg": "无压缩包/解压目录重复",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "S09",
+      "block": "6",
+      "sev": "PASS",
+      "msg": "有 docs/",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "V01",
+      "block": "V",
+      "sev": "PASS",
+      "msg": "版本标识一致：CITATION=1.2.0, README=1.2.0",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "V02",
+      "block": "V",
+      "sev": "SKIP",
+      "msg": "无 tag，跳过版本-标签一致性",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "V03",
+      "block": "V",
+      "sev": "PASS",
+      "msg": "有变更记录（CHANGELOG.md）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "M03",
+      "block": "M",
+      "sev": "PASS",
+      "msg": "论文链接指向本仓库（trident-mpquic）",
+      "where": "",
+      "hint": ""
+    },
+    {
+      "code": "M04",
+      "block": "M",
+      "sev": "WARN",
+      "msg": "无法确认「论文这版 ↔ 仓库这版」对应关系",
+      "where": "",
+      "hint": "README 顶部固定一行：对应稿件 vX.Y（提交日期）；改稿必更新（坑 ④）"
+    }
+  ]
+}
