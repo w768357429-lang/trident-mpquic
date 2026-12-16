@@ -1,6 +1,6 @@
 """Figures for the timeline and sensitivity panels:
-  fig_timeline    -- one mmWave blockage: true rate, path state, duplicates sent
-  fig_sensitivity -- miss ratio vs redundancy cap and vs request rate
+  Fig2            -- one mmWave blockage: true rate, path state, duplicates sent
+  Fig4            -- miss ratio vs redundancy cap and vs request rate
 """
 import json
 import os
@@ -79,9 +79,9 @@ for t_mark, lab in ((8.939, "$t_0$"), (9.303, "detected"),
              va="bottom", rotation=0)
 
 fig.align_ylabels()
-fig.savefig(os.path.join(OUT, "fig_timeline.pdf"))
+fig.savefig(os.path.join(OUT, "Fig2.pdf"))
 plt.close(fig)
-print("wrote fig_timeline.pdf")
+print("wrote Fig2.pdf")
 
 # ------------------------------------------------------------- sensitivity
 sw = json.load(open(os.path.join(ROOT, "data", "processed", "sweep_redun.json")))["rows"]
@@ -147,6 +147,6 @@ b.set_ylim(max(0.0, lo - 0.08), hi + 0.12)
 b.legend(loc="lower left", frameon=False, fontsize=6.0, handlelength=1.4,
          borderaxespad=0.15, labelspacing=0.25)
 fig.subplots_adjust(left=0.10, right=0.99, bottom=0.22, top=0.90, wspace=0.40)
-fig.savefig(os.path.join(OUT, "fig_sensitivity.pdf"))
+fig.savefig(os.path.join(OUT, "Fig4.pdf"))
 plt.close(fig)
-print("wrote fig_sensitivity.pdf")
+print("wrote Fig4.pdf")

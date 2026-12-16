@@ -7,7 +7,7 @@ Run the numbered entry points from the repository root:
 | 0 | `00_make_config.py` | write `data/raw/config.json` |
 | 1 | `01_run_experiments.py` | main single-flow matrix and mechanism ablations |
 | 2 | `02_analysis.py` | write `summary.json` and LaTeX tables |
-| 3 | `03_figures.py` | rebuild timeline and sensitivity figures |
+| 3 | `03_figures.py` | rebuild Fig2.pdf and Fig4.pdf from archived records |
 | 4 | `04_extra_sweeps.py` | optional cap, rate and gated-copy sweeps |
 | 5 | `05_ns3_check.py` | aggregate the ns-3 cross-check JSON |
 | - | `export_csv_tables.py` | export summary records to CSV tables |

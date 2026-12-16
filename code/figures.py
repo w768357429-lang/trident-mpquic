@@ -4,7 +4,7 @@ Figures
 -------
 fig_motivation.pdf : why smoothing fails / where the state machine fires
                      (mmWave blockage: path rate, RTT, detector state)
-fig_cdf.pdf        : latency CCDF for the mmWave scenario
+Fig3.pdf           : latency CCDF for the mmWave scenario
 fig_scenarios.pdf  : deadline-miss ratio per scenario (bars + CI)
 fig_ablation.pdf   : mechanism ablation
 fig_recovery.pdf   : per-path goodput around the outage (recovery)
@@ -148,9 +148,9 @@ def fig_cdf():
     ax.set_xlim(0, 400)
     ax.set_ylim(1e-3, 1.2)
     ax.legend(loc="upper right", frameon=False, ncol=1)
-    fig.savefig(os.path.join(OUT, "fig_cdf.pdf"))
+    fig.savefig(os.path.join(OUT, "Fig3.pdf"))
     plt.close(fig)
-    print("fig_cdf.pdf")
+    print("Fig3.pdf")
 
 
 # ---------------------------------------------------------------- figure 3

@@ -1,0 +1,80 @@
+diff --git a/picohttp/democlient.c b/picohttp/democlient.c
+index 3e9cbb8..6a6e924 100644
+--- a/picohttp/democlient.c
++++ b/picohttp/democlient.c
+@@ -27,6 +27,14 @@
+ #include "h3zero_common.h"
+ #include "quicperf.h"
+ #include "democlient.h"
++#include <time.h>
++static double pq_now_ms(void)
++{
++    struct timespec ts;
++    clock_gettime(CLOCK_MONOTONIC, &ts);
++    return (double)ts.tv_sec * 1000.0 + (double)ts.tv_nsec / 1e6;
++}
++
+ 
+ /* List of supported protocols 
+  */
+@@ -236,6 +244,14 @@ static int picoquic_demo_client_open_stream(picoquic_cnx_t* cnx,
+         ret = -1;
+     }
+     else {
++        /* P1 copy arm: pin the two request streams to the two paths. */
++        if (getenv("PICO_DUP_PATHS") != NULL) {
++            uint64_t path_id = (ctx->nb_client_streams & 1) ? 1 : 0;
++            int aff_ret = picoquic_set_stream_path_affinity(cnx, stream_id, path_id);
++            if (aff_ret != 0) {
++                fprintf(stdout, "AFFINITY_FAIL stream=%d path=%d\n", (int)stream_id, (int)path_id);
++            }
++        }
+         ctx->nb_open_streams++;
+         ctx->nb_client_streams++;
+         memset(stream_ctx, 0, sizeof(picoquic_demo_client_stream_ctx_t));
+@@ -343,7 +359,7 @@ static int picoquic_demo_client_open_stream(picoquic_cnx_t* cnx,
+                     picoquic_uint8_to_str(text, sizeof(text), path, path_len));
+             }
+             else if (nb_repeat == 0) {
+-                fprintf(stdout, "Opening stream %d to %s %s\n", (int)stream_ctx->stream_id, (post_size == 0) ? "GET" : "POST", 
++                fprintf(stdout, "T%.1f Opening stream %d to %s %s\n", pq_now_ms(), (int)stream_ctx->stream_id, (post_size == 0) ? "GET" : "POST", 
+                     picoquic_uint8_to_str(text, sizeof(text), path, path_len));
+             }
+         }
+@@ -524,7 +540,7 @@ int picoquic_demo_client_callback(picoquic_cnx_t* cnx,
+                 if (picoquic_demo_client_close_stream(cnx, ctx, stream_ctx)) {
+                     fin_stream_id = stream_id;
+                     if (stream_id <= 64 && !ctx->no_print) {
+-                        fprintf(stdout, "Stream %" PRIu64 " ended after %" PRIu64 " bytes\n",
++                        fprintf(stdout, "T%.1f Stream %" PRIu64 " ended after %" PRIu64 " bytes\n", pq_now_ms(),
+                             stream_id, stream_ctx->received_length);
+                     }
+                     if (stream_ctx->received_length == 0) {
+diff --git a/picohttp/h3zero_common.c b/picohttp/h3zero_common.c
+index 8dd687e..b903634 100644
+--- a/picohttp/h3zero_common.c
++++ b/picohttp/h3zero_common.c
+@@ -33,6 +33,14 @@
+ #endif
+ #include "picoquic_picotls.h"
+ #include "picosplay.h"
++#include <time.h>
++static double pq_now_ms(void)
++{
++    struct timespec ts;
++    clock_gettime(CLOCK_MONOTONIC, &ts);
++    return (double)ts.tv_sec * 1000.0 + (double)ts.tv_nsec / 1e6;
++}
++
+ #include "picoquic.h"
+ #include "picoquic_utils.h"
+ #include "tls_api.h"
+@@ -1670,7 +1678,7 @@ int h3zero_process_h3_client_data(picoquic_cnx_t* cnx,
+ 			else if (h3zero_client_close_stream(cnx, ctx, stream_ctx)) {
+ 				*fin_stream_id = stream_id;
+ 				if (stream_id <= 64 && !ctx->no_print) {
+-					fprintf(stdout, "Stream %" PRIu64 " ended after %" PRIu64 " bytes\n",
++					fprintf(stdout, "T%.1f Stream %" PRIu64 " ended after %" PRIu64 " bytes\n", pq_now_ms(),
+ 						stream_id, stream_ctx->received_length);
+ 				}
+ 				if (stream_ctx->received_length == 0) {
