@@ -2,13 +2,13 @@
 
 Simulation code, archived run records and analysis scripts for the paper
 "When Detection Arrives Too Late: Blind-Window Redundancy for Deadline-Critical
-Requests in Multipath QUIC".
+Requests in Multipath QUIC" (Telecommunication Systems).
 
 TRIDENT schedules deadline-critical requests over two paths and sends a second
 copy of a request when the first copy may land inside an impairment window. The
 package contains the single-flow simulator, the multi-flow extension, the
 archived JSON records, the analysis and plotting scripts, the ns-3 cross-check
-patch and the LTE and mmWave traces.
+patch, the LTE and mmWave traces, and the picoquic timing harness.
 
 ## Archived means (16 seeds)
 
@@ -44,10 +44,12 @@ code/run_extra*.py, run_ucb.py, run_ecf_copy*.py, run_mixed.py
 code/sweep_redun.py, run_sens3d.py, run_rate_copy.py, compare_gated.py
 data/raw/config.json      run grid
 data/processed/           archived JSON records, summaries and table inputs
+data/raw/realstack/       picoquic timing result files
 data/traces/              Verizon LTE and Lumos5G mmWave trace samples
 data/DATA_DICTIONARY.md   file and field descriptions
+code/picoquic/            picoquic timing harness, patch and notes
 ns3/                      ns-3 patch, RTT driver and notes
-output/figures/           figures used by the paper
+output/figures/           Fig2.pdf, Fig3.pdf and Fig4.pdf
 output/tables/            CSV and LaTeX tables
 docs/ETHICS.md            data and code notes
 ```
@@ -113,7 +115,8 @@ python code/04_extra_sweeps.py --only all
 The ns-3 cross-check records are in
 `data/processed/ns3_rtt_mech12.json`; `python code/05_ns3_check.py` prints the
 summary and rewrites the `.summary.json` file. See `ns3/README.md` for the
-patch and driver.
+patch and driver. The picoquic timing harness is in `code/picoquic/`; see
+`code/picoquic/README.md` for build and run commands.
 
 ## Data provenance
 

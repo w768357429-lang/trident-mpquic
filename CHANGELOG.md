@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.3.1 - 2026-12-16
+
+- Adds the picoquic timing harness under `code/picoquic/` and its result
+  files under `data/raw/realstack/`.
+- Renames the paper figures to `Fig2.pdf`, `Fig3.pdf` and `Fig4.pdf` and
+  updates the plotting scripts.
+
 ## v1.3.0 - 2026-12-16
 
 - Matches the Telecommunication Systems version of the paper (29 pages).
