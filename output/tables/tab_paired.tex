@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Paired differences of \sys{} against ECF and minRTT (mean and 95\,\% interval half-width over sixteen seeds; an interval excludes zero when $|$mean$|$ exceeds the half-width).  Negative is better.}
+\label{tab:paired}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lcccc}
+\toprule
+ & \shortstack{$\Delta$miss\\ECF (pp)} & \shortstack{$\Delta p_{99}$\\ECF (ms)} & \shortstack{$\Delta$miss\\minRTT (pp)} & \shortstack{$\Delta p_{99}$\\minRTT (ms)} \\
+\midrule
+Homogeneous & +0.01 $\pm$0.01 & +0.71 $\pm$2.10 & +0.01 $\pm$0.01 & -4.71 $\pm$2.75 \\
+Asymmetric & -0.26 $\pm$1.00 & -0.01 $\pm$0.31 & -0.23 $\pm$0.98 & -0.08 $\pm$0.35 \\
+mmWave blockage & -0.57 $\pm$0.23 & -52.47 $\pm$17.04 & -2.22 $\pm$0.37 & -149.92 $\pm$22.56 \\
+Wi-Fi bursts & +0.08 $\pm$0.44 & -0.09 $\pm$0.56 & -0.35 $\pm$0.61 & -0.21 $\pm$0.55 \\
+Delay injection & +0.18 $\pm$0.61 & -11.34 $\pm$17.84 & -0.89 $\pm$0.79 & -12.06 $\pm$18.18 \\
+Outage + recovery & -0.14 $\pm$0.35 & -73.89 $\pm$201.70 & -0.67 $\pm$0.37 & -190.94 $\pm$266.24 \\
+LTE trace & -0.02 $\pm$0.03 & -4.74 $\pm$3.48 & -0.02 $\pm$0.03 & -0.17 $\pm$0.39 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,8 @@
+Scenario,Paths,Impairment,Purpose
+homog,24 Mb/s/15 ms + 18 Mb/s/35 ms,none,anchor
+asym,24 Mb/s/20 ms + 6 Mb/s/80 ms,none,saturation
+mmwave,20 Mb/s/15 ms + 60 Mb/s/8 ms,2 % rate +50 ms 100-450 ms,transient capacity
+wifi_int,24 Mb/s/18 ms + 12 Mb/s/45 ms,15 ms loss bursts + 40 % rate dips,transient loss
+delay_atk,30 Mb/s/15 ms + 10 Mb/s/50 ms,+150 ms on path 1 300-900 ms pulses,delay injection
+recovery,30 Mb/s/15 ms + 10 Mb/s/50 ms,2.5 s outage (0.4 % capacity),outage + re-entry
+trace,36 Mb/s/20 ms + Verizon-LTE trace,measured variability,external validity

@@ -1,0 +1,514 @@
+--- a/contrib/quic/model/quic-socket-base.cc
++++ b/contrib/quic/model/quic-socket-base.cc
+@@ -1127,33 +1127,43 @@
+ 
+    // For multipath Implementaion
+   // scheduler: select which subflow to use.
+ 
+-  uint8_t sendingPathId = m_scheduler->GetNextPathIdToUse();
+-  // uint8_t sendingPathId = getSubflowToUse();
+-  uint32_t availableWindow = AvailableWindow (sendingPathId); // mark: to be AvailableWindow (m_lastUsedsFlowIdx)
+-  // A path whose residual window is smaller than one segment cannot carry a
+-  // frame; retrying it forever deadlocks the sender after a collapse.  Fall
+-  // back to another active path that can fit a segment.
+-  if (availableWindow < GetSegSize ())
+-    {
++  // Per-frame path decision: choosing the path once per SendPendingData() call
++  // made every frame of a burst inherit one path, so a deadline frame queued
++  // behind bulk inherited the bulk's path and the scheduler never decided for
++  // the request class.  Pick the path inside the loop, falling back to any
++  // path whose residual window can still fit a segment.
++  uint8_t sendingPathId = 0;
++  uint32_t availableWindow = 0;
++
++  auto pickPath = [&] () -> bool
++    {
++      sendingPathId = m_scheduler->GetNextPathIdToUse ();
++      availableWindow = AvailableWindow (sendingPathId);
++      if (availableWindow >= GetSegSize ())
++        {
++          return true;
++        }
+       for (uint16_t k = 0; k < m_subflows.size (); k++)
+         {
+           uint32_t w = AvailableWindow (k);
+           if (w >= GetSegSize ())
+             {
+               sendingPathId = k;
+               availableWindow = w;
+-              break;
++              return true;
+             }
+         }
+-    }
+-  // uint32_t connWin = ConnectionWindow (sendingPathId);
+-  // uint32_t bytesInFlight = BytesInFlight (sendingPathId);
+-
+-
+-  while (availableWindow > 0 and m_txBuffer->AppSize () > 0)
+-    {
++      return false;
++    };
++
++  while (m_txBuffer->AppSize () > 0)
++    {
++      if (!pickPath ())
++        {
++          break;
++        }
+       // check draining period
+       if (m_drainingPeriodEvent.IsRunning ())
+         {
+           NS_LOG_INFO ("Draining period: no packets can be sent");
+@@ -1225,9 +1235,13 @@
+                                   << " MaxPacketSize " << GetSegSize ());
+ 
+       ++nPacketsSent;
+ 
+-      availableWindow = AvailableWindow(sendingPathId);
++      // Guard: a path that cannot consume the queued data must not spin.
++      if (m_txBuffer->AppSize () >= availableData)
++        {
++          break;
++        }
+ 
+     }
+ 
+   if (nPacketsSent > 0)
+@@ -1273,8 +1287,26 @@
+       m_sendPendingDataEvent = Simulator::Schedule (
+         MilliSeconds (1), &QuicSocketBase::SendPendingData, this, m_connected);
+     }
+ 
++  // Safety net for a dead window: when every path is full the engine sends no
++  // packet, so SetReTxTimeout() is never called from SendDataPacket() and the
++  // loss-detection alarm dies.  Nothing would then ever release the in-flight
++  // bytes and the connection stalls for the rest of the run.  Re-arm the alarm
++  // so the TLP/RTO recovery path keeps running.
++  if (m_txBuffer->AppSize () > 0 && nPacketsSent == 0)
++    {
++      for (uint16_t i = 0; i < m_subflows.size (); i++)
++        {
++          if (m_subflows[i]->m_subflowState == MpQuicSubFlow::Active
++              && !m_subflows[i]->m_tcb->m_lossDetectionAlarm.IsRunning ())
++            {
++              SetReTxTimeout (i);
++              break;
++            }
++        }
++    }
++
+   return nPacketsSent;
+ }
+ 
+ void
+@@ -1618,21 +1650,31 @@
+   // Get packets to retransmit
+   SequenceNumber32 next = ++m_subflows[pathId]->m_tcb->m_nextTxSequence;
+   uint32_t toRetx = m_txBuffer->Retransmission (next, pathId);
+   NS_LOG_INFO (toRetx << " bytes to retransmit");
+-  NS_LOG_DEBUG ("Send the retransmitted frame");
+-  uint32_t win = AvailableWindow (pathId);
+-  uint32_t connWin = ConnectionWindow (pathId);
+-  uint32_t bytesInFlight = BytesInFlight (pathId);
+-  NS_LOG_DEBUG ("BEFORE Available Window " << win
+-                               << " Connection RWnd " << connWin
+-                               << " BytesInFlight " << bytesInFlight
+-                               << " BufferedSize " << m_txBuffer->AppSize ()
+-                               << " MaxPacketSize " << GetSegSize ());
+-
++  // Re-queueing the whole lost set and then sending `toRetx` bytes emits one
++  // multi-megabyte frame and instantly refills the window.  Retransmission()
++  // has already moved every lost frame back to the application queue, so send
++  // at most one segment here and let SendPendingData drain the rest as ACKs
++  // release the window.
++  if (toRetx == 0)
++    {
++      return;
++    }
++  uint32_t s = std::min (toRetx, GetSegSize ());
++  if (std::getenv ("QUIC_DIAG") != nullptr)
++    {
++      std::cerr << "[DORETX t=" << Simulator::Now ().GetSeconds ()
++                << " node=" << (m_node ? m_node->GetId () : 999)
++                << " path=" << (int)pathId
++                << " toRetx=" << toRetx
++                << " send=" << s
++                << " infl=" << m_txBuffer->BytesInFlight (pathId)
++                << " avail=" << AvailableWindow (pathId) << std::endl;
++    }
+   // Send the retransmitted data
+   NS_LOG_INFO ("Retransmitted packet, next sequence number " << m_subflows[pathId]->m_tcb->m_nextTxSequence);
+-  SendDataPacket (next, toRetx, m_connected,pathId);
++  SendDataPacket (next, s, m_connected,pathId);
+ }
+ 
+ void
+ QuicSocketBase::ReTxTimeout (uint8_t pathId)
+@@ -1707,34 +1749,58 @@
+ 
+       SendDataPacket (next, s, m_connected,pathId);
+       m_subflows[pathId]->m_tcb->m_tlpCount++;
+     }
+-  else if (m_subflows[pathId]->m_tcb->m_alarmType == 3)
++  // A TLP that has exhausted its probe budget must escalate to an RTO.  The
++  // old chain only handled alarmType == 3, so an exhausted TLP (type 2) fell
++  // through every branch, the alarm was never re-armed, and a full window
++  // deadlocked the sender permanently.
++  else if (m_subflows[pathId]->m_tcb->m_alarmType == 3
++           || (m_subflows[pathId]->m_tcb->m_alarmType == 2
++               && m_subflows[pathId]->m_tcb->m_tlpCount >= m_subflows[pathId]->m_tcb->m_kMaxTLPs))
+     {
+       // RTO.
+       if (m_subflows[pathId]->m_tcb->m_rtoCount == 0)
+         {
+           m_subflows[pathId]->m_tcb->m_largestSentBeforeRto = m_subflows[pathId]->m_tcb->m_highTxMark;
+         }
+-      // RTO. Send two new data packets, do not retransmit - IETF Draft QUIC Recovery, Sec. 4.3.3
+       NS_LOG_INFO ("RTO triggered");
++      // A plain RTO that only sends new data locks the connection: the window
++      // is already full of the lost frames, AvailableWindow() is 0, so the
++      // "probe" is a zero-byte packet that neither leaves the sender nor
++      // releases in-flight bytes.  Collapse the window, move every outstanding
++      // frame back to the retransmission queue and drain it under the small
++      // window.
++      Ptr<MpQuicCongestionOps> mpcc = DynamicCast<MpQuicCongestionOps> (m_congestionControl);
++      if (mpcc != nullptr)
++        {
++          mpcc->OnRetransmissionTimeout (m_subflows[pathId]->m_tcb);
++        }
++      else
++        {
++          m_subflows[pathId]->m_tcb->m_cWnd = m_subflows[pathId]->m_tcb->m_kMinimumWindow;
++          m_subflows[pathId]->m_tcb->m_congState = TcpSocketState::CA_LOSS;
++        }
++      uint32_t inflBefore = m_txBuffer->BytesInFlight (pathId);
++      m_txBuffer->MarkAllAsLost (pathId);
+       SequenceNumber32 next = ++m_subflows[pathId]->m_tcb->m_nextTxSequence;
+-      uint32_t s = std::min (AvailableWindow (pathId), GetSegSize ());
+-
+-      // cancel pacing to send packet immediately
++      uint32_t toRetx = m_txBuffer->Retransmission (next, pathId);
++      m_txBuffer->CleanSentList (pathId);
++      m_subflows[pathId]->m_tcb->m_tlpCount = 0;
++      m_subflows[pathId]->m_tcb->m_rtoCount++;
+       m_pacingTimer.Cancel ();
+-
+-      SendDataPacket (next, s, m_connected,pathId);
+-      next = ++m_subflows[pathId]->m_tcb->m_nextTxSequence;
+-
+-      s = std::min (AvailableWindow (pathId), GetSegSize ());
+-
+-      // cancel pacing, again
+-      m_pacingTimer.Cancel ();
+-
+-      SendDataPacket (next, s, m_connected,pathId);
+-
+-      m_subflows[pathId]->m_tcb->m_rtoCount++;
++      if (std::getenv ("QUIC_DIAG") != nullptr)
++        {
++          std::cerr << "[RTOREC t=" << Simulator::Now ().GetSeconds ()
++                    << " node=" << (m_node ? m_node->GetId () : 999)
++                    << " path=" << (int)pathId
++                    << " inflBefore=" << inflBefore
++                    << " toRetx=" << toRetx
++                    << " cwnd=" << m_subflows[pathId]->m_tcb->m_cWnd.Get ()
++                    << " inflAfter=" << m_txBuffer->BytesInFlight (pathId)
++                    << " txApp=" << m_txBuffer->AppSize () << std::endl;
++        }
++      SendPendingData (m_connected);
+     } 
+     // else
+     // {
+     //   std::vector<Ptr<QuicSocketTxItem> > lostPackets = m_txBuffer->DetectLostPackets (pathId);
+@@ -2498,8 +2564,17 @@
+     "Received Corrupted Ack Frame.");
+   
+   std::vector<Ptr<QuicSocketTxItem> > ackedPackets = m_txBuffer->OnAckUpdate (
+     m_subflows[pathId]->m_tcb, largestAcknowledged, additionalAckBlocks, gaps, pathId);
++
++  // Any ACK that carries new information proves the path is not stuck: clear
++  // the RTO/TLP backoff counters, otherwise a stale rtoCount keeps doubling
++  // the loss-detection alarm and recovery never leaves loss mode.
++  if (!ackedPackets.empty ())
++    {
++      m_subflows[pathId]->m_tcb->m_rtoCount = 0;
++      m_subflows[pathId]->m_tcb->m_tlpCount = 0;
++    }
+ 
+   // Bridge socket ACKs back to the stream tx buffer.  The socket buffer owns
+   // packet numbers; the stream buffer owns stream offsets and m_sentSize.
+   // Without this notification StreamWindow() never reopens.
+--- a/contrib/quic/model/quic-socket-tx-buffer.cc
++++ b/contrib/quic/model/quic-socket-tx-buffer.cc
+@@ -211,8 +211,9 @@
+ {
+   m_streamZeroList = QuicTxPacketList ();
+   m_subflowSentList.insert(m_subflowSentList.end(), QuicTxPacketList ());
+   m_sentSizeList.insert(m_sentSizeList.end(), 0);
++  m_inFlight.insert(m_inFlight.end(), 0);
+ }
+ 
+ QuicSocketTxBuffer::~QuicSocketTxBuffer (void)
+ {
+@@ -220,8 +221,9 @@
+   m_streamZeroList = QuicTxPacketList ();
+   m_streamZeroSize = 0;
+   m_subflowSentList.clear();
+   m_sentSizeList.clear();
++  m_inFlight.clear();
+ }
+ 
+ void QuicSocketTxBuffer::Print (std::ostream &os) const
+ {
+@@ -320,8 +322,9 @@
+       m_streamZeroList.erase (it);
+       m_streamZeroSize -= currentPacket->GetSize ();
+       m_subflowSentList[0].insert (m_subflowSentList[0].end (), outItem);  //only use path 0 to deal with stream 0
+       m_sentSizeList[0] += outItem->m_packet->GetSize ();
++      m_inFlight[0] += outItem->m_packet->GetSize ();
+       --m_numFrameStream0InBuffer;
+       Ptr<Packet> toRet = outItem->m_packet;
+       return toRet;
+     }
+@@ -357,16 +360,19 @@
+ Ptr<QuicSocketTxItem> QuicSocketTxBuffer::GetNewSegment (uint32_t numBytes, uint8_t pathId)
+ {
+   NS_LOG_FUNCTION (this << numBytes);
+ 
++  EnsurePath (pathId);
+   Ptr<QuicSocketTxItem> outItem = m_scheduler->GetNewSegment (numBytes,pathId);
+ 
+   if (outItem->m_packet->GetSize () > 0)
+     {
+       NS_LOG_LOGIC ("Adding packet to sent buffer");
+       m_subflowSentList[pathId].insert (m_subflowSentList[pathId].end (), outItem);
+ 
+       m_sentSizeList[pathId] += outItem->m_packet->GetSize ();
++      EnsurePath (pathId);
++      m_inFlight[pathId] += outItem->m_packet->GetSize ();
+     }
+ 
+   NS_LOG_INFO (
+     "Update: Sent Size = " << m_sentSizeList[pathId] << " remaining App Size " << m_scheduler->AppSize () << " object size " << outItem->m_packet->GetSize ());
+@@ -565,9 +571,14 @@
+   NS_LOG_FUNCTION (this);
+   for (auto sent_it = m_subflowSentList[pathId].begin ();
+        sent_it != m_subflowSentList[pathId].end (); ++sent_it)
+     {
+-      (*sent_it)->m_lost = true;
++      // Frames the receiver already acknowledged must not be retransmitted;
++      // they are released by CleanSentList instead.
++      if (!(*sent_it)->m_sacked)
++        {
++          (*sent_it)->m_lost = true;
++        }
+     }
+ }
+ 
+ uint32_t
+@@ -623,14 +634,40 @@
+   if (pathId < m_sentSizeList.size ())
+     {
+       m_sentSizeList[pathId] = 0;
+     }
++  if (pathId < m_inFlight.size ())
++    {
++      m_inFlight[pathId] = 0;
++    }
++}
++
++void
++QuicSocketTxBuffer::EnsurePath (uint8_t pathId)
++{
++  // A subflow can be added after the socket was created; grow every per-path
++  // vector so Send/ACK/loss bookkeeping can index pathId instead of writing
++  // past the end (this crashed GetNewSegment for a late second subflow).
++  if (m_subflowSentList.size () <= static_cast<size_t> (pathId))
++    {
++      m_subflowSentList.resize (pathId + 1);
++    }
++  if (m_sentSizeList.size () <= static_cast<size_t> (pathId))
++    {
++      m_sentSizeList.resize (pathId + 1, 0);
++    }
++  if (m_inFlight.size () <= static_cast<size_t> (pathId))
++    {
++      m_inFlight.resize (pathId + 1, 0);
++    }
+ }
+ 
+ uint32_t QuicSocketTxBuffer::Retransmission (SequenceNumber32 packetNumber, uint8_t pathId)
+ {
+   NS_LOG_FUNCTION (this);
+   uint32_t toRetx = 0;
++
++  EnsurePath (pathId);
+ 
+   // FindSentList (pathId);
+   // First pass: add lost packets to the application buffer
+   for (auto sent_it = m_subflowSentList[pathId].rbegin (); sent_it != m_subflowSentList[pathId].rend ();
+@@ -651,8 +688,11 @@
+           retx->m_lost = false;
+           retx->m_retrans = true;
+           toRetx += retx->m_packet->GetSize ();
+           m_sentSizeList[pathId] -= retx->m_packet->GetSize ();
++          EnsurePath (pathId);
++          m_inFlight[pathId] = (m_inFlight[pathId] >= retx->m_packet->GetSize ())
++                                 ? m_inFlight[pathId] - retx->m_packet->GetSize () : 0;
+           if (retx->m_isStream0)
+             {
+               NS_LOG_INFO ("Lost stream 0 packet, re-inserting in list");
+               m_streamZeroList.insert (m_streamZeroList.begin (), retx);
+@@ -737,8 +777,9 @@
+ 
+ void QuicSocketTxBuffer::CleanSentList (uint8_t pathId)
+ {
+   NS_LOG_FUNCTION (this);
++  EnsurePath (pathId);
+   // FindSentList (pathId);
+   auto sent_it = m_subflowSentList[pathId].begin ();
+   // All packets up to here are ACKed (already sent to the receiver app)
+   while (!m_subflowSentList[pathId].empty () && (*sent_it)->m_sacked && !(*sent_it)->m_lost)
+@@ -746,8 +787,11 @@
+       // Remove ACKed packet from sent vector
+       Ptr<QuicSocketTxItem> item = *sent_it;
+       item->m_acked = true;
+       m_sentSizeList[pathId] -= item->m_packet->GetSize ();
++      EnsurePath (pathId);
++      m_inFlight[pathId] = (m_inFlight[pathId] >= item->m_packet->GetSize ())
++                             ? m_inFlight[pathId] - item->m_packet->GetSize () : 0;
+       m_subflowSentList[pathId].erase (sent_it);
+       NS_LOG_LOGIC (
+         "Packet " << (*sent_it)->m_packetNumber << " received and ACKed. Removing from sent buffer");
+       sent_it = m_subflowSentList[pathId].begin ();
+@@ -786,24 +830,15 @@
+ uint32_t QuicSocketTxBuffer::BytesInFlight (uint8_t pathId) 
+ {
+   NS_LOG_FUNCTION (this);
+ 
+-  uint32_t inFlight = 0;
+-
+-  // FindSentList (pathId);
+-
+-  for (auto sent_it = m_subflowSentList[pathId].begin ();
+-       sent_it != m_subflowSentList[pathId].end () and !m_subflowSentList[pathId].empty (); ++sent_it)
+-    {
+-      if (!(*sent_it)->m_isStream0 && (*sent_it)->m_isStream
+-          && !(*sent_it)->m_sacked)
+-        {
+-          inFlight += (*sent_it)->m_packet->GetSize ();
+-        }
+-    }
+-
+-  NS_LOG_INFO ("Compute bytes in flight " << inFlight << " m_sentSize " << m_sentSizeList[pathId] << " m_appSize " << m_streamZeroSize + m_scheduler->AppSize ());
+-  return inFlight;
++  if (pathId >= m_inFlight.size ())
++    {
++      return 0;
++    }
++  NS_LOG_INFO ("Explicit bytes in flight " << m_inFlight[pathId]
++                                           << " path " << (int)pathId);
++  return m_inFlight[pathId];
+ 
+ }
+ 
+ // void QuicSocketTxBuffer::SetQuicSocketState (Ptr<QuicSocketState> tcb)
+@@ -990,8 +1025,9 @@
+     QuicTxPacketList sentList = QuicTxPacketList();
+     m_subflowSentList.insert(m_subflowSentList.end(), sentList);
+     uint32_t sentSize = 0;
+     m_sentSizeList.insert(m_sentSizeList.end(), sentSize);
++    m_inFlight.insert(m_inFlight.end(), 0);
+ }
+ 
+ 
+ int QuicSocketTxBuffer::SentListIsEmpty()
+--- a/contrib/quic/model/quic-socket-tx-buffer.h
++++ b/contrib/quic/model/quic-socket-tx-buffer.h
+@@ -403,15 +403,20 @@
+   // void FindSentList (uint8_t pathId);
+ 
+   int SentListIsEmpty();
+ 
++  /**
++   * Discard acknowledged data from the sent list and release its in-flight
++   * bytes.  Public so the socket can clean the list right after an RTO moves
++   * every outstanding frame back to the retransmission queue.
++   */
++  void CleanSentList (uint8_t pathId);
++
++  /** Grow the per-path vectors so pathId can be indexed safely. */
++  void EnsurePath (uint8_t pathId);
++
+ private:
+   typedef std::list<Ptr<QuicSocketTxItem> > QuicTxPacketList;      //!< container for data stored in the buffer
+-
+-  /**
+-   * Discard acknowledged data from the sent list
+-   */
+-  void CleanSentList (uint8_t pathId);
+ 
+   // QuicTxPacketList m_sentList;        //!< List of sent packets with additional info
+ 
+   QuicTxPacketList m_streamZeroList;       //!< List of waiting stream 0 packets with additional info
+@@ -428,8 +433,9 @@
+   //For multipath Implementation
+ 
+   std::vector<QuicTxPacketList> m_subflowSentList;
+   std::vector<uint32_t> m_sentSizeList;                       //!< Size of all data in the sent list
++  std::vector<uint32_t> m_inFlight;                           //!< Explicit per-path payload in flight
+   
+   /**
+    * pass m_sentList 0 or m_sentList1 by reference to m_sentList
+    *
+--- a/contrib/quic/model/quic-stream-base.cc
++++ b/contrib/quic/model/quic-stream-base.cc
+@@ -561,14 +561,23 @@
+           NS_LOG_INFO ("Buffering unordered received frame - offset " << m_recvSize << ", frame offset " << sub.GetOffset ());
+           // std::cout<<"quic-stream-base.cc  Buffering unordered received frame of size " << sub.GetLength () <<" m_recvSize: "<<m_recvSize<< ", frame offset " << sub.GetOffset ()<<std::endl;
+           if (!m_rxBuffer->Add (frame, sub) && frame->GetSize () > 0)
+             {
+-              // Insert failed: No or duplicate data, or RX buffer full
++              // A full out-of-order buffer is not a reason to tear the whole
++              // connection down: the missing segment is recovered by the
++              // sender's RTO, which then fills the gap.  Drop the frame and
++              // keep the stream alive.
+               NS_LOG_WARN ("Dropping packet as it could not be inserted in RX buffer");
+-              if (frame->GetSize() > m_rxBuffer->Available()) {
+-                  // Abort connection if indeed buffer is full
+-                  m_quicl5->SignalAbortConnection (QuicSubheader::TransportErrorCodes_t::NO_ERROR, "Aborting connection due to full RX buffer");
+-              }
++              if (std::getenv ("QUIC_DIAG") != nullptr && m_streamId != 0)
++                {
++                  std::cerr << "[RXFULL t=" << Simulator::Now ().GetSeconds ()
++                            << " node=" << (m_node ? m_node->GetId () : 999)
++                            << " stream=" << m_streamId
++                            << " off=" << sub.GetOffset ()
++                            << " recv=" << m_recvSize
++                            << " rxbuf=" << m_rxBuffer->Size ()
++                            << " avail=" << m_rxBuffer->Available () << std::endl;
++                }
+             }
+         }
+ 
+       break;
+--- a/contrib/quic/model/quic-socket-tx-scheduler.cc
++++ b/contrib/quic/model/quic-socket-tx-scheduler.cc
+@@ -162,8 +162,16 @@
+   if (!retx)
+     {
+       NS_LOG_INFO ("Standard item, add at end (offset " << qsb.GetOffset () << ")");
+       priority = Simulator::Now ().GetSeconds ();
++      // Deadline class (stream 1 in this harness) outranks bulk frames: it is
++      // served before anything queued for the bulk class, so its path choice
++      // is made for the request itself.  Retransmissions keep priority -1 and
++      // still win.
++      if (qsb.GetStreamId () == 1)
++        {
++          priority = -0.5;
++        }
+     }
+   else
+     {
+       NS_LOG_INFO ("Retransmitted item, add at beginning (offset " << qsb.GetOffset () << ")");

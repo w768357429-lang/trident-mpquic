@@ -1,0 +1,40 @@
+\begin{table*}[t]
+\centering
+\caption{Throughput class and overhead: mean over sixteen seeds, best in bold; mRTT = minRTT, ECF2 = ECF+2TS, UCB = UCB-bandit, TRID = TRIDENT (a $\pm$ marks the 95\,\% $t$-interval over seeds; headline intervals are quoted in the text).}
+\label{tab:throughput}
+\scriptsize
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{llcccccccc}
+\toprule
+ &  & \textbf{mRTT} & \textbf{RR} & \textbf{BLEST} & \textbf{ECF} & \textbf{ECF2} & \textbf{UCB} & \textbf{ECF+copy} & \textbf{TRID} \\
+\midrule
+\multirow{3}{*}{Homogeneous} & goodput (Mb/s) & 29.6{\scriptsize$\pm$0.3} & 29.7{\scriptsize$\pm$0.3} & 29.6{\scriptsize$\pm$0.3} & 29.7{\scriptsize$\pm$0.3} & 29.7{\scriptsize$\pm$0.3} & 29.6{\scriptsize$\pm$0.3} & -- & \textbf{29.8{\scriptsize$\pm$0.3}} \\
+ & object miss (\%) & \textbf{0.0{\scriptsize$\pm$0.0}} & \textbf{0.0{\scriptsize$\pm$0.0}} & \textbf{0.0{\scriptsize$\pm$0.0}} & \textbf{0.0{\scriptsize$\pm$0.0}} & \textbf{0.0{\scriptsize$\pm$0.0}} & \textbf{0.0{\scriptsize$\pm$0.0}} & -- & \textbf{0.0{\scriptsize$\pm$0.0}} \\
+ & ineff. (\%) & 11.1{\scriptsize$\pm$0.2} & \textbf{2.6{\scriptsize$\pm$0.3}} & 10.7{\scriptsize$\pm$0.2} & 6.2{\scriptsize$\pm$0.2} & 6.2{\scriptsize$\pm$0.2} & 10.4{\scriptsize$\pm$0.2} & -- & 6.3{\scriptsize$\pm$0.1} \\
+\midrule
+\multirow{3}{*}{Asymmetric} & goodput (Mb/s) & \textbf{28.9{\scriptsize$\pm$0.1}} & \textbf{28.9{\scriptsize$\pm$0.1}} & \textbf{28.9{\scriptsize$\pm$0.1}} & \textbf{28.9{\scriptsize$\pm$0.1}} & \textbf{28.9{\scriptsize$\pm$0.1}} & \textbf{28.9{\scriptsize$\pm$0.1}} & -- & \textbf{28.9{\scriptsize$\pm$0.1}} \\
+ & object miss (\%) & 47.6{\scriptsize$\pm$5.2} & 48.8{\scriptsize$\pm$4.7} & \textbf{47.2{\scriptsize$\pm$5.2}} & 47.9{\scriptsize$\pm$5.1} & 47.9{\scriptsize$\pm$5.1} & 47.7{\scriptsize$\pm$5.1} & -- & 48.9{\scriptsize$\pm$5.0} \\
+ & ineff. (\%) & \textbf{13.1{\scriptsize$\pm$0.3}} & 13.2{\scriptsize$\pm$0.3} & 13.2{\scriptsize$\pm$0.3} & \textbf{13.1{\scriptsize$\pm$0.3}} & \textbf{13.1{\scriptsize$\pm$0.3}} & 13.2{\scriptsize$\pm$0.3} & -- & 13.2{\scriptsize$\pm$0.3} \\
+\midrule
+\multirow{3}{*}{mmWave blockage} & goodput (Mb/s) & 29.6{\scriptsize$\pm$0.3} & 29.6{\scriptsize$\pm$0.3} & 29.6{\scriptsize$\pm$0.3} & \textbf{29.7{\scriptsize$\pm$0.3}} & \textbf{29.7{\scriptsize$\pm$0.2}} & 29.6{\scriptsize$\pm$0.3} & -- & \textbf{29.7{\scriptsize$\pm$0.3}} \\
+ & object miss (\%) & 2.0{\scriptsize$\pm$0.4} & 2.5{\scriptsize$\pm$0.6} & \textbf{1.9{\scriptsize$\pm$0.4}} & 2.2{\scriptsize$\pm$0.5} & 2.2{\scriptsize$\pm$0.5} & 2.3{\scriptsize$\pm$0.5} & -- & 2.2{\scriptsize$\pm$0.5} \\
+ & ineff. (\%) & 5.7{\scriptsize$\pm$0.4} & 4.7{\scriptsize$\pm$0.3} & 5.7{\scriptsize$\pm$0.4} & \textbf{3.9{\scriptsize$\pm$0.3}} & 4.0{\scriptsize$\pm$0.4} & 6.9{\scriptsize$\pm$0.4} & -- & 5.3{\scriptsize$\pm$0.5} \\
+\midrule
+\multirow{3}{*}{Wi-Fi bursts} & goodput (Mb/s) & 29.5{\scriptsize$\pm$0.3} & \textbf{29.6{\scriptsize$\pm$0.3}} & 29.5{\scriptsize$\pm$0.3} & \textbf{29.6{\scriptsize$\pm$0.3}} & \textbf{29.6{\scriptsize$\pm$0.3}} & 29.5{\scriptsize$\pm$0.3} & -- & \textbf{29.6{\scriptsize$\pm$0.3}} \\
+ & object miss (\%) & 0.5{\scriptsize$\pm$0.4} & 0.6{\scriptsize$\pm$0.4} & \textbf{0.3{\scriptsize$\pm$0.3}} & 0.5{\scriptsize$\pm$0.4} & 0.5{\scriptsize$\pm$0.4} & 0.6{\scriptsize$\pm$0.4} & -- & 0.5{\scriptsize$\pm$0.4} \\
+ & ineff. (\%) & 15.7{\scriptsize$\pm$0.2} & \textbf{11.8{\scriptsize$\pm$0.2}} & 15.6{\scriptsize$\pm$0.2} & 13.4{\scriptsize$\pm$0.2} & 13.4{\scriptsize$\pm$0.2} & 16.0{\scriptsize$\pm$0.3} & -- & 13.6{\scriptsize$\pm$0.2} \\
+\midrule
+\multirow{3}{*}{Delay injection} & goodput (Mb/s) & 28.8{\scriptsize$\pm$0.3} & \textbf{28.9{\scriptsize$\pm$0.3}} & 28.8{\scriptsize$\pm$0.3} & 28.8{\scriptsize$\pm$0.3} & 28.8{\scriptsize$\pm$0.3} & 28.6{\scriptsize$\pm$0.3} & -- & \textbf{28.9{\scriptsize$\pm$0.3}} \\
+ & object miss (\%) & 13.1{\scriptsize$\pm$1.4} & \textbf{12.2{\scriptsize$\pm$1.4}} & 13.0{\scriptsize$\pm$1.4} & \textbf{12.2{\scriptsize$\pm$1.5}} & 12.3{\scriptsize$\pm$1.6} & 13.5{\scriptsize$\pm$1.6} & -- & 12.4{\scriptsize$\pm$1.3} \\
+ & ineff. (\%) & 18.4{\scriptsize$\pm$0.3} & \textbf{16.5{\scriptsize$\pm$0.4}} & 18.0{\scriptsize$\pm$0.3} & 17.1{\scriptsize$\pm$0.4} & 16.9{\scriptsize$\pm$0.4} & 19.1{\scriptsize$\pm$0.3} & -- & 16.9{\scriptsize$\pm$0.3} \\
+\midrule
+\multirow{3}{*}{Outage + recovery} & goodput (Mb/s) & 28.0{\scriptsize$\pm$0.3} & \textbf{28.2{\scriptsize$\pm$0.3}} & 28.0{\scriptsize$\pm$0.3} & 28.1{\scriptsize$\pm$0.3} & 28.1{\scriptsize$\pm$0.3} & 27.9{\scriptsize$\pm$0.3} & -- & \textbf{28.2{\scriptsize$\pm$0.3}} \\
+ & object miss (\%) & 8.7{\scriptsize$\pm$0.3} & 8.6{\scriptsize$\pm$0.4} & 8.5{\scriptsize$\pm$0.3} & \textbf{8.4{\scriptsize$\pm$0.4}} & \textbf{8.4{\scriptsize$\pm$0.4}} & 8.6{\scriptsize$\pm$0.4} & -- & 8.5{\scriptsize$\pm$0.4} \\
+ & ineff. (\%) & 14.5{\scriptsize$\pm$0.2} & \textbf{11.0{\scriptsize$\pm$0.3}} & 14.2{\scriptsize$\pm$0.2} & 12.0{\scriptsize$\pm$0.2} & 11.9{\scriptsize$\pm$0.2} & 16.0{\scriptsize$\pm$0.2} & -- & 11.9{\scriptsize$\pm$0.2} \\
+\midrule
+\multirow{3}{*}{LTE trace} & goodput (Mb/s) & 19.8{\scriptsize$\pm$0.2} & 19.7{\scriptsize$\pm$0.2} & 19.8{\scriptsize$\pm$0.2} & 19.8{\scriptsize$\pm$0.2} & 19.8{\scriptsize$\pm$0.2} & 19.8{\scriptsize$\pm$0.2} & -- & \textbf{19.9{\scriptsize$\pm$0.2}} \\
+ & object miss (\%) & 0.8{\scriptsize$\pm$0.2} & 35.9{\scriptsize$\pm$1.1} & \textbf{0.7{\scriptsize$\pm$0.2}} & \textbf{0.7{\scriptsize$\pm$0.2}} & \textbf{0.7{\scriptsize$\pm$0.2}} & 2.4{\scriptsize$\pm$0.4} & -- & 0.8{\scriptsize$\pm$0.2} \\
+ & ineff. (\%) & \textbf{1.3{\scriptsize$\pm$0.3}} & 7.7{\scriptsize$\pm$0.1} & 1.5{\scriptsize$\pm$0.3} & \textbf{1.3{\scriptsize$\pm$0.3}} & \textbf{1.3{\scriptsize$\pm$0.3}} & 2.9{\scriptsize$\pm$0.3} & -- & 1.7{\scriptsize$\pm$0.2} \\
+\bottomrule
+\end{tabular}
+\end{table*}
