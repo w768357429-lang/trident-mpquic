@@ -2,7 +2,7 @@
 
 Simulation code, archived run records and analysis scripts for the paper
 "When Detection Arrives Too Late: Blind-Window Redundancy for Deadline-Critical
-Requests in Multipath QUIC" (Telecommunication Systems).
+Requests in Multipath QUIC" .
 
 TRIDENT schedules deadline-critical requests over two paths and sends a second
 copy of a request when the first copy may land inside an impairment window. The
