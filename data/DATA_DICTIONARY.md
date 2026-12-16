@@ -1,0 +1,65 @@
+# Data dictionary
+
+Files in `data/processed/` are JSON or JSONL. Miss, redundancy and waste ratios
+are stored as fractions (0.012 means 1.2 percent); the CSV files in
+`output/tables/` print percentages.
+
+## Main records
+
+`results.json` contains `meta` and `runs`. Each run has:
+
+- keys: `scenario`, `scheduler`, `seed`
+- request metrics: `lat_miss_ratio`, `lat_n`, `lat_p50_ms`, `lat_p95_ms`,
+  `lat_p99_ms`, `lat_total`
+- object metrics: `obj_miss_ratio`, `obj_n`, `obj_p50_ms`, `obj_p95_ms`,
+  `obj_p99_ms`, `obj_total`
+- transport metrics: `goodput_mbps`, `demand_mbps`, `redun_ratio`,
+  `retx_ratio`, `waste_ratio`, `util`, `util_mean`, `dropped_queue`,
+  `state_flips`
+- diagnostic fields: `sent_bins`, `deliv_bins`, `dbg_avail`, `dbg_choice`,
+  `detector_entries`, `guard_entries`, `meta`, `redun_cap`, `wall`
+
+Scheduler display names are `minRTT`, `Round-robin`, `BLEST`, `ECF`, `ECF+2TS`,
+`UCB-bandit`, `ECF+copy`, `TRIDENT`, `TRIDENT-noRed`,
+`TRIDENT-noProbeGuard`, `TRIDENT-toMinimal`, `TRIDENT-noStateMachine`.
+
+## Baseline and scenario records
+
+- `ecf_copy.json` (`rows`): ECF+copy on seven main scenarios plus `tri`,
+  `mixed`, 16 seeds.
+- `ucb.json` (`runs`): discounted-UCB baseline on the seven main scenarios.
+- `extra.json`: `thompson_main` (seven scenarios) and `mixed`.
+- `extra2.json`: `tri` (three-path scenario) and `rate` (request-rate sweep).
+- `mixed.json`, `sens3d.json`, `fulldup.json`, `gated.json`,
+  `sweep_redun.json`, `rate_copy.json`: scope and sensitivity sweeps.
+- `asym_ablation.json`, `asym_mechanism.json`,
+  `sim_blockage_sweep.json`: auxiliary records.
+
+## Multi-flow records
+
+`multiflow_oneflow.json`, `multiflow_results.json` and
+`multiflow_ablation.json` each contain `meta` and `rows`. The fields match the
+main records, with these additions:
+
+- `config`: `mf1_load40`, `mf2_load50`, `mf4_load50` or `mf4_load100`
+- `n_flows`: number of MPQUIC connections
+- `demand_mbps`: per-flow request rate in Mb/s
+- `flow_miss`, `flow_p99_ms`: per-flow lists
+
+`multiflow_summary.json` stores group means and paired differences. Keys use
+config and scheduler labels, for example `mf4_load50|trident` and
+`mf4_load50|trident-tominimal`.
+
+## Timeline and ns-3 records
+
+- `timeline.json`: `paths` and `tseries` for the mmWave timeline figure.
+- `ns3_rtt_mech12.json`: twelve ns-3 runs with `sched`, `seed`, `collapse`,
+  `miss_pct` and RTT quantiles.
+- `ns3_rtt_mech12.summary.json`: grouped means and paired differences.
+
+## Traces
+
+- `data/traces/verizon_lte_short.csv`: LTE throughput samples.
+- `data/traces/lumos5g_mmwave.csv`: mmWave throughput samples.
+
+`INDEX.csv` lists record counts and fields for the processed files.

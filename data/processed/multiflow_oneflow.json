@@ -1,0 +1,3364 @@
+{
+ "meta": {
+  "scenario": "mmwave",
+  "config": [
+   1,
+   40.0
+  ],
+  "schedulers": [
+   "minrtt",
+   "ecf",
+   "ecf_copy",
+   "trident"
+  ],
+  "seeds": [
+   1000,
+   1001,
+   1002,
+   1003,
+   1004,
+   1005,
+   1006,
+   1007,
+   1008,
+   1009,
+   1010,
+   1011,
+   1012,
+   1013,
+   1014,
+   1015
+  ],
+  "wall_s": 85.4
+ },
+ "rows": [
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1000,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.00678620689655,
+   "util": [
+    0.21651310344827585,
+    0.5779420689655173
+   ],
+   "util_mean": 0.3972275862068966,
+   "lat_n": 1123,
+   "lat_total": 1123,
+   "lat_miss_ratio": 0.04096170970614425,
+   "lat_p50_ms": 11.33128240530823,
+   "lat_p95_ms": 38.619183980490135,
+   "lat_p99_ms": 384.48185743895635,
+   "obj_n": 4535,
+   "obj_total": 4535,
+   "obj_miss_ratio": 0.04057331863285557,
+   "obj_p50_ms": 14.950504329631187,
+   "obj_p95_ms": 223.15339137471392,
+   "obj_p99_ms": 384.31183226737886,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.10599774833824278,
+   "retx_ratio": 0.08892350347602426,
+   "dropped_queue": 14938,
+   "flow_miss": [
+    0.04096170970614425
+   ],
+   "flow_p99_ms": [
+    384.48185743895635
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1001,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.153103448275864,
+   "util": [
+    0.1936965517241379,
+    0.5879862068965517
+   ],
+   "util_mean": 0.3908413793103448,
+   "lat_n": 1129,
+   "lat_total": 1129,
+   "lat_miss_ratio": 0.03188662533215235,
+   "lat_p50_ms": 10.876326215971233,
+   "lat_p95_ms": 37.128278278331095,
+   "lat_p99_ms": 246.88999912092237,
+   "obj_n": 4560,
+   "obj_total": 4560,
+   "obj_miss_ratio": 0.015350877192982455,
+   "obj_p50_ms": 14.722661738019838,
+   "obj_p95_ms": 144.6132405576499,
+   "obj_p99_ms": 281.0962565729618,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.09288565651520984,
+   "retx_ratio": 0.08655443532304662,
+   "dropped_queue": 12775,
+   "flow_miss": [
+    0.03188662533215235
+   ],
+   "flow_p99_ms": [
+    246.88999912092237
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1002,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 41.19980689655172,
+   "util": [
+    0.1868151724137931,
+    0.6243917241379311
+   ],
+   "util_mean": 0.4056034482758621,
+   "lat_n": 1102,
+   "lat_total": 1102,
+   "lat_miss_ratio": 0.038112522686025406,
+   "lat_p50_ms": 11.33010243600907,
+   "lat_p95_ms": 39.117593959556274,
+   "lat_p99_ms": 302.04974253323155,
+   "obj_n": 4806,
+   "obj_total": 4806,
+   "obj_miss_ratio": 0.026217228464419477,
+   "obj_p50_ms": 15.123945533705552,
+   "obj_p95_ms": 160.59162859664866,
+   "obj_p99_ms": 336.3833200083022,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.10761911744340445,
+   "retx_ratio": 0.09586092850102235,
+   "dropped_queue": 16136,
+   "flow_miss": [
+    0.038112522686025406
+   ],
+   "flow_p99_ms": [
+    302.04974253323155
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1003,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.168551724137934,
+   "util": [
+    0.16019172413793104,
+    0.6160786206896552
+   ],
+   "util_mean": 0.38813517241379314,
+   "lat_n": 1141,
+   "lat_total": 1141,
+   "lat_miss_ratio": 0.026292725679228746,
+   "lat_p50_ms": 10.804097049309291,
+   "lat_p95_ms": 34.37959870235474,
+   "lat_p99_ms": 228.2637748657379,
+   "obj_n": 4729,
+   "obj_total": 4729,
+   "obj_miss_ratio": 0.009515753859166844,
+   "obj_p50_ms": 14.597230673972561,
+   "obj_p95_ms": 123.88523973412013,
+   "obj_p99_ms": 245.37966299728708,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.08560075718171509,
+   "retx_ratio": 0.08315014879302847,
+   "dropped_queue": 12192,
+   "flow_miss": [
+    0.026292725679228746
+   ],
+   "flow_p99_ms": [
+    228.2637748657379
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1004,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.014124137931034,
+   "util": [
+    0.17840689655172412,
+    0.6074331034482758
+   ],
+   "util_mean": 0.39292,
+   "lat_n": 1135,
+   "lat_total": 1135,
+   "lat_miss_ratio": 0.029955947136563875,
+   "lat_p50_ms": 10.991412854419735,
+   "lat_p95_ms": 37.61261340859878,
+   "lat_p99_ms": 178.85204455209802,
+   "obj_n": 4664,
+   "obj_total": 4664,
+   "obj_miss_ratio": 0.02144082332761578,
+   "obj_p50_ms": 14.568476010538234,
+   "obj_p95_ms": 158.6625079945607,
+   "obj_p99_ms": 307.6982683301708,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.08872590701740335,
+   "retx_ratio": 0.08241755432902609,
+   "dropped_queue": 12559,
+   "flow_miss": [
+    0.029955947136563875
+   ],
+   "flow_p99_ms": [
+    178.85204455209802
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1005,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.85707586206897,
+   "util": [
+    0.14203448275862068,
+    0.6002731034482759
+   ],
+   "util_mean": 0.3711537931034483,
+   "lat_n": 1134,
+   "lat_total": 1134,
+   "lat_miss_ratio": 0.02821869488536155,
+   "lat_p50_ms": 10.710788176981012,
+   "lat_p95_ms": 36.87683235908956,
+   "lat_p99_ms": 212.67312743574786,
+   "obj_n": 4576,
+   "obj_total": 4576,
+   "obj_miss_ratio": 0.008522727272727272,
+   "obj_p50_ms": 14.404604326973214,
+   "obj_p95_ms": 110.48730467246415,
+   "obj_p99_ms": 243.91520837300007,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.07815488916394733,
+   "retx_ratio": 0.07587803814560594,
+   "dropped_queue": 10720,
+   "flow_miss": [
+    0.02821869488536155
+   ],
+   "flow_p99_ms": [
+    212.67312743574786
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1006,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.06303448275862,
+   "util": [
+    0.21475448275862072,
+    0.5961324137931034
+   ],
+   "util_mean": 0.4054434482758621,
+   "lat_n": 1190,
+   "lat_total": 1190,
+   "lat_miss_ratio": 0.037815126050420166,
+   "lat_p50_ms": 11.937320187301204,
+   "lat_p95_ms": 38.89074607695875,
+   "lat_p99_ms": 338.17193845493955,
+   "obj_n": 4663,
+   "obj_total": 4663,
+   "obj_miss_ratio": 0.030452498391593395,
+   "obj_p50_ms": 15.329485580041435,
+   "obj_p95_ms": 193.49170504380098,
+   "obj_p99_ms": 346.43708029540755,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.09790437388384764,
+   "retx_ratio": 0.0851791830312801,
+   "dropped_queue": 13960,
+   "flow_miss": [
+    0.037815126050420166
+   ],
+   "flow_p99_ms": [
+    338.17193845493955
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1007,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.72446896551724,
+   "util": [
+    0.19246344827586206,
+    0.59792
+   ],
+   "util_mean": 0.395191724137931,
+   "lat_n": 1190,
+   "lat_total": 1190,
+   "lat_miss_ratio": 0.037815126050420166,
+   "lat_p50_ms": 10.927115532759046,
+   "lat_p95_ms": 42.213266260462845,
+   "lat_p99_ms": 328.4072890158214,
+   "obj_n": 4670,
+   "obj_total": 4670,
+   "obj_miss_ratio": 0.017773019271948607,
+   "obj_p50_ms": 14.808474523483994,
+   "obj_p95_ms": 133.79795446309117,
+   "obj_p99_ms": 301.4793019319519,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.09065744662101569,
+   "retx_ratio": 0.08455106706131779,
+   "dropped_queue": 12699,
+   "flow_miss": [
+    0.037815126050420166
+   ],
+   "flow_p99_ms": [
+    328.4072890158214
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1008,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.99561379310345,
+   "util": [
+    0.15662896551724137,
+    0.5977172413793103
+   ],
+   "util_mean": 0.3771731034482758,
+   "lat_n": 1169,
+   "lat_total": 1169,
+   "lat_miss_ratio": 0.036783575705731396,
+   "lat_p50_ms": 10.818975049353696,
+   "lat_p95_ms": 38.0669876681381,
+   "lat_p99_ms": 248.59439282094797,
+   "obj_n": 4593,
+   "obj_total": 4593,
+   "obj_miss_ratio": 0.010232963204876986,
+   "obj_p50_ms": 14.367403608492424,
+   "obj_p95_ms": 112.61795942890274,
+   "obj_p99_ms": 252.9510215446571,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.09170457247283538,
+   "retx_ratio": 0.08556617477338951,
+   "dropped_queue": 12826,
+   "flow_miss": [
+    0.036783575705731396
+   ],
+   "flow_p99_ms": [
+    248.59439282094797
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1009,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.07464827586207,
+   "util": [
+    0.18140275862068964,
+    0.590776551724138
+   ],
+   "util_mean": 0.38608965517241384,
+   "lat_n": 1148,
+   "lat_total": 1148,
+   "lat_miss_ratio": 0.04006968641114982,
+   "lat_p50_ms": 11.153894409078546,
+   "lat_p95_ms": 63.962520095115494,
+   "lat_p99_ms": 312.07927053257123,
+   "obj_n": 4560,
+   "obj_total": 4560,
+   "obj_miss_ratio": 0.019078947368421053,
+   "obj_p50_ms": 14.597665820222261,
+   "obj_p95_ms": 150.6000084841581,
+   "obj_p99_ms": 310.8922278169608,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.09864058129221533,
+   "retx_ratio": 0.08808078051442997,
+   "dropped_queue": 13942,
+   "flow_miss": [
+    0.04006968641114982
+   ],
+   "flow_p99_ms": [
+    312.07927053257123
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1010,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.61671724137931,
+   "util": [
+    0.1617062068965517,
+    0.606376551724138
+   ],
+   "util_mean": 0.3840413793103448,
+   "lat_n": 1162,
+   "lat_total": 1162,
+   "lat_miss_ratio": 0.02667814113597246,
+   "lat_p50_ms": 10.904968755191646,
+   "lat_p95_ms": 39.17475379130231,
+   "lat_p99_ms": 260.8000060191955,
+   "obj_n": 4667,
+   "obj_total": 4667,
+   "obj_miss_ratio": 0.017570173559031496,
+   "obj_p50_ms": 14.543554507994827,
+   "obj_p95_ms": 95.45553023482256,
+   "obj_p99_ms": 289.78940271108655,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.10439122360825158,
+   "retx_ratio": 0.09563434392367419,
+   "dropped_queue": 15030,
+   "flow_miss": [
+    0.02667814113597246
+   ],
+   "flow_p99_ms": [
+    260.8000060191955
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1011,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.46907586206897,
+   "util": [
+    0.16471862068965518,
+    0.602911724137931
+   ],
+   "util_mean": 0.3838151724137931,
+   "lat_n": 1133,
+   "lat_total": 1133,
+   "lat_miss_ratio": 0.037069726390114736,
+   "lat_p50_ms": 10.99874749406382,
+   "lat_p95_ms": 38.773979365441136,
+   "lat_p99_ms": 219.27955355506157,
+   "obj_n": 4636,
+   "obj_total": 4636,
+   "obj_miss_ratio": 0.014236410698878344,
+   "obj_p50_ms": 14.648995776358475,
+   "obj_p95_ms": 115.8633763126744,
+   "obj_p99_ms": 289.6285267845897,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.08778612730781357,
+   "retx_ratio": 0.08093327651495466,
+   "dropped_queue": 12141,
+   "flow_miss": [
+    0.037069726390114736
+   ],
+   "flow_p99_ms": [
+    219.27955355506157
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1012,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.59812413793103,
+   "util": [
+    0.17289517241379312,
+    0.5856703448275862
+   ],
+   "util_mean": 0.37928275862068966,
+   "lat_n": 1198,
+   "lat_total": 1198,
+   "lat_miss_ratio": 0.038397328881469114,
+   "lat_p50_ms": 10.828592685516725,
+   "lat_p95_ms": 46.534095434420664,
+   "lat_p99_ms": 310.9278210327062,
+   "obj_n": 4534,
+   "obj_total": 4534,
+   "obj_miss_ratio": 0.02051168945743273,
+   "obj_p50_ms": 14.690509873268809,
+   "obj_p95_ms": 139.0374538124135,
+   "obj_p99_ms": 306.6748331898417,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.09257911361878488,
+   "retx_ratio": 0.08441826080703521,
+   "dropped_queue": 12748,
+   "flow_miss": [
+    0.038397328881469114
+   ],
+   "flow_p99_ms": [
+    310.9278210327062
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1013,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.19166896551724,
+   "util": [
+    0.15372413793103448,
+    0.6019531034482758
+   ],
+   "util_mean": 0.3778386206896551,
+   "lat_n": 1122,
+   "lat_total": 1122,
+   "lat_miss_ratio": 0.035650623885918005,
+   "lat_p50_ms": 11.081291261383797,
+   "lat_p95_ms": 44.100451023472154,
+   "lat_p99_ms": 253.26775247545186,
+   "obj_n": 4601,
+   "obj_total": 4601,
+   "obj_miss_ratio": 0.014127363616605085,
+   "obj_p50_ms": 14.564072023706132,
+   "obj_p95_ms": 69.70261375287379,
+   "obj_p99_ms": 280.018753072099,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.10309324262059776,
+   "retx_ratio": 0.08917116718994349,
+   "dropped_queue": 14582,
+   "flow_miss": [
+    0.035650623885918005
+   ],
+   "flow_p99_ms": [
+    253.26775247545186
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1014,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.21092413793103,
+   "util": [
+    0.16069241379310345,
+    0.6166179310344828
+   ],
+   "util_mean": 0.3886551724137931,
+   "lat_n": 1104,
+   "lat_total": 1104,
+   "lat_miss_ratio": 0.03985507246376811,
+   "lat_p50_ms": 10.75938178725977,
+   "lat_p95_ms": 56.05571527354414,
+   "lat_p99_ms": 296.15416958501226,
+   "obj_n": 4707,
+   "obj_total": 4707,
+   "obj_miss_ratio": 0.015083917569577226,
+   "obj_p50_ms": 14.600863399840236,
+   "obj_p95_ms": 119.66330603040021,
+   "obj_p99_ms": 277.9315462014757,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.1034211357442094,
+   "retx_ratio": 0.09268799703221947,
+   "dropped_queue": 15043,
+   "flow_miss": [
+    0.03985507246376811
+   ],
+   "flow_p99_ms": [
+    296.15416958501226
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "minRTT",
+   "seed": 1015,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.04460689655172,
+   "util": [
+    0.1582551724137931,
+    0.5979917241379311
+   ],
+   "util_mean": 0.3781234482758621,
+   "lat_n": 1108,
+   "lat_total": 1108,
+   "lat_miss_ratio": 0.03700361010830325,
+   "lat_p50_ms": 11.078152363772631,
+   "lat_p95_ms": 59.159515707424504,
+   "lat_p99_ms": 307.0631446999581,
+   "obj_n": 4568,
+   "obj_total": 4568,
+   "obj_miss_ratio": 0.02276707530647986,
+   "obj_p50_ms": 14.674718837950351,
+   "obj_p95_ms": 151.69927780726056,
+   "obj_p99_ms": 298.5212497507455,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.1033474257253721,
+   "retx_ratio": 0.09392789373814042,
+   "dropped_queue": 14795,
+   "flow_miss": [
+    0.03700361010830325
+   ],
+   "flow_p99_ms": [
+    307.0631446999581
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1000,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.061903448275864,
+   "util": [
+    0.3935627586206897,
+    0.5198441379310345
+   ],
+   "util_mean": 0.45670344827586207,
+   "lat_n": 1129,
+   "lat_total": 1129,
+   "lat_miss_ratio": 0.030115146147032774,
+   "lat_p50_ms": 13.053772224701277,
+   "lat_p95_ms": 36.75042217875202,
+   "lat_p99_ms": 258.96399885617075,
+   "obj_n": 4540,
+   "obj_total": 4540,
+   "obj_miss_ratio": 0.04449339207048458,
+   "obj_p50_ms": 17.58439184194316,
+   "obj_p95_ms": 234.07032502391445,
+   "obj_p99_ms": 382.0113276580699,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.07902237385767276,
+   "retx_ratio": 0.0639984930346866,
+   "dropped_queue": 10703,
+   "flow_miss": [
+    0.030115146147032774
+   ],
+   "flow_p99_ms": [
+    258.96399885617075
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1001,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.16245517241379,
+   "util": [
+    0.37345241379310345,
+    0.5282234482758621
+   ],
+   "util_mean": 0.4508379310344828,
+   "lat_n": 1133,
+   "lat_total": 1133,
+   "lat_miss_ratio": 0.0264783759929391,
+   "lat_p50_ms": 12.046568607676278,
+   "lat_p95_ms": 37.04346640019196,
+   "lat_p99_ms": 178.26395097338477,
+   "obj_n": 4536,
+   "obj_total": 4536,
+   "obj_miss_ratio": 0.0205026455026455,
+   "obj_p50_ms": 17.199079396178263,
+   "obj_p95_ms": 163.5227332724405,
+   "obj_p99_ms": 308.89815906065365,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.06752034768444506,
+   "retx_ratio": 0.06191884399189827,
+   "dropped_queue": 8903,
+   "flow_miss": [
+    0.0264783759929391
+   ],
+   "flow_p99_ms": [
+    178.26395097338477
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1002,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 41.28554482758621,
+   "util": [
+    0.3631737931034483,
+    0.5670344827586207
+   ],
+   "util_mean": 0.46510413793103444,
+   "lat_n": 1106,
+   "lat_total": 1106,
+   "lat_miss_ratio": 0.042495479204339964,
+   "lat_p50_ms": 12.359054803678049,
+   "lat_p95_ms": 38.649202736607435,
+   "lat_p99_ms": 290.173824872376,
+   "obj_n": 4812,
+   "obj_total": 4812,
+   "obj_miss_ratio": 0.03428927680798005,
+   "obj_p50_ms": 17.159069774816516,
+   "obj_p95_ms": 197.69751011571302,
+   "obj_p99_ms": 361.6234988159306,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.07903216337484799,
+   "retx_ratio": 0.06915419130288926,
+   "dropped_queue": 11434,
+   "flow_miss": [
+    0.042495479204339964
+   ],
+   "flow_p99_ms": [
+    290.173824872376
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1003,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.19164137931035,
+   "util": [
+    0.3333103448275862,
+    0.5587572413793103
+   ],
+   "util_mean": 0.44603379310344826,
+   "lat_n": 1144,
+   "lat_total": 1144,
+   "lat_miss_ratio": 0.017482517482517484,
+   "lat_p50_ms": 12.104484620342859,
+   "lat_p95_ms": 27.957461960387064,
+   "lat_p99_ms": 179.27537164825048,
+   "obj_n": 4729,
+   "obj_total": 4729,
+   "obj_miss_ratio": 0.014167900190315077,
+   "obj_p50_ms": 17.015957836882478,
+   "obj_p95_ms": 141.37665952792668,
+   "obj_p99_ms": 278.9910394795001,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.05271040449870807,
+   "retx_ratio": 0.050476239255254705,
+   "dropped_queue": 7116,
+   "flow_miss": [
+    0.017482517482517484
+   ],
+   "flow_p99_ms": [
+    179.27537164825048
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1004,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.1343724137931,
+   "util": [
+    0.3584689655172414,
+    0.549416551724138
+   ],
+   "util_mean": 0.45394275862068967,
+   "lat_n": 1136,
+   "lat_total": 1136,
+   "lat_miss_ratio": 0.02640845070422535,
+   "lat_p50_ms": 12.276921057452483,
+   "lat_p95_ms": 34.32486712571858,
+   "lat_p99_ms": 218.95160925512957,
+   "obj_n": 4675,
+   "obj_total": 4675,
+   "obj_miss_ratio": 0.01946524064171123,
+   "obj_p50_ms": 17.161486418437732,
+   "obj_p95_ms": 154.76027647495982,
+   "obj_p99_ms": 281.3566042972422,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.06159143410235919,
+   "retx_ratio": 0.05836156048187546,
+   "dropped_queue": 8361,
+   "flow_miss": [
+    0.02640845070422535
+   ],
+   "flow_p99_ms": [
+    218.95160925512957
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1005,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.8400275862069,
+   "util": [
+    0.3177144827586207,
+    0.5414289655172414
+   ],
+   "util_mean": 0.42957172413793104,
+   "lat_n": 1136,
+   "lat_total": 1136,
+   "lat_miss_ratio": 0.02464788732394366,
+   "lat_p50_ms": 11.686698002979057,
+   "lat_p95_ms": 31.985248145575795,
+   "lat_p99_ms": 200.1071034274382,
+   "obj_n": 4566,
+   "obj_total": 4566,
+   "obj_miss_ratio": 0.009636443276390714,
+   "obj_p50_ms": 17.00777529690889,
+   "obj_p95_ms": 105.59901903967273,
+   "obj_p99_ms": 245.75560325780899,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.05045421110036127,
+   "retx_ratio": 0.047713000909509265,
+   "dropped_queue": 6580,
+   "flow_miss": [
+    0.02464788732394366
+   ],
+   "flow_p99_ms": [
+    200.1071034274382
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1006,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.039944827586204,
+   "util": [
+    0.39389379310344824,
+    0.5360344827586206
+   ],
+   "util_mean": 0.4649641379310344,
+   "lat_n": 1191,
+   "lat_total": 1191,
+   "lat_miss_ratio": 0.031066330814441646,
+   "lat_p50_ms": 12.920800511349029,
+   "lat_p95_ms": 37.38142506876585,
+   "lat_p99_ms": 303.1172991599682,
+   "obj_n": 4670,
+   "obj_total": 4670,
+   "obj_miss_ratio": 0.045610278372591004,
+   "obj_p50_ms": 17.479061098967463,
+   "obj_p95_ms": 226.80876982913034,
+   "obj_p99_ms": 367.1347906905993,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.06464393556587922,
+   "retx_ratio": 0.051486800027275924,
+   "dropped_queue": 8714,
+   "flow_miss": [
+    0.031066330814441646
+   ],
+   "flow_p99_ms": [
+    303.1172991599682
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1007,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.7424275862069,
+   "util": [
+    0.3719793103448276,
+    0.5383806896551724
+   ],
+   "util_mean": 0.45518000000000003,
+   "lat_n": 1189,
+   "lat_total": 1189,
+   "lat_miss_ratio": 0.022708158116063918,
+   "lat_p50_ms": 12.150139577695285,
+   "lat_p95_ms": 35.6969710788384,
+   "lat_p99_ms": 191.5164366724369,
+   "obj_n": 4627,
+   "obj_total": 4627,
+   "obj_miss_ratio": 0.02118003025718608,
+   "obj_p50_ms": 17.340335159342857,
+   "obj_p95_ms": 154.25478502787726,
+   "obj_p99_ms": 314.64395937965503,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.06859637031932,
+   "retx_ratio": 0.06376504267613847,
+   "dropped_queue": 9291,
+   "flow_miss": [
+    0.022708158116063918
+   ],
+   "flow_p99_ms": [
+    191.5164366724369
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1008,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.07878620689655,
+   "util": [
+    0.34390758620689654,
+    0.5366772413793103
+   ],
+   "util_mean": 0.4402924137931034,
+   "lat_n": 1170,
+   "lat_total": 1170,
+   "lat_miss_ratio": 0.017094017094017096,
+   "lat_p50_ms": 11.919096044426425,
+   "lat_p95_ms": 29.468447357441363,
+   "lat_p99_ms": 161.8144299849824,
+   "obj_n": 4581,
+   "obj_total": 4581,
+   "obj_miss_ratio": 0.012879283999126828,
+   "obj_p50_ms": 17.219104842951083,
+   "obj_p95_ms": 122.6977605876769,
+   "obj_p99_ms": 276.01976534980645,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.050698835966588966,
+   "retx_ratio": 0.04717255796206448,
+   "dropped_queue": 6636,
+   "flow_miss": [
+    0.017094017094017096
+   ],
+   "flow_p99_ms": [
+    161.8144299849824
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1009,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.226675862068966,
+   "util": [
+    0.36889241379310345,
+    0.5308137931034483
+   ],
+   "util_mean": 0.4498531034482759,
+   "lat_n": 1149,
+   "lat_total": 1149,
+   "lat_miss_ratio": 0.02959094865100087,
+   "lat_p50_ms": 12.29111862315424,
+   "lat_p95_ms": 36.86862134864377,
+   "lat_p99_ms": 255.75736194118193,
+   "obj_n": 4566,
+   "obj_total": 4566,
+   "obj_miss_ratio": 0.021901007446342532,
+   "obj_p50_ms": 17.278051904455083,
+   "obj_p95_ms": 168.68739310485205,
+   "obj_p99_ms": 318.3958066223154,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.07107985525404036,
+   "retx_ratio": 0.06447074633760526,
+   "dropped_queue": 9656,
+   "flow_miss": [
+    0.02959094865100087
+   ],
+   "flow_p99_ms": [
+    255.75736194118193
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1010,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.73166896551724,
+   "util": [
+    0.34428827586206895,
+    0.547431724137931
+   ],
+   "util_mean": 0.4458599999999999,
+   "lat_n": 1163,
+   "lat_total": 1163,
+   "lat_miss_ratio": 0.015477214101461736,
+   "lat_p50_ms": 12.205492665792406,
+   "lat_p95_ms": 35.55950224613902,
+   "lat_p99_ms": 209.00545640446566,
+   "obj_n": 4651,
+   "obj_total": 4651,
+   "obj_miss_ratio": 0.021500752526338422,
+   "obj_p50_ms": 17.054273429812028,
+   "obj_p95_ms": 126.13300991914045,
+   "obj_p99_ms": 294.7652082022678,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.0637162531347633,
+   "retx_ratio": 0.058434439665438445,
+   "dropped_queue": 8620,
+   "flow_miss": [
+    0.015477214101461736
+   ],
+   "flow_p99_ms": [
+    209.00545640446566
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1011,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.54794482758621,
+   "util": [
+    0.34609655172413795,
+    0.5437668965517242
+   ],
+   "util_mean": 0.44493172413793103,
+   "lat_n": 1134,
+   "lat_total": 1134,
+   "lat_miss_ratio": 0.021164021164021163,
+   "lat_p50_ms": 12.461992515908626,
+   "lat_p95_ms": 33.24546909822601,
+   "lat_p99_ms": 169.05898099626526,
+   "obj_n": 4628,
+   "obj_total": 4630,
+   "obj_miss_ratio": 0.015550755939524838,
+   "obj_p50_ms": 17.091920349388445,
+   "obj_p95_ms": 121.4964739994997,
+   "obj_p99_ms": 297.1810141881335,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.05470914623232504,
+   "retx_ratio": 0.050257741184893505,
+   "dropped_queue": 7121,
+   "flow_miss": [
+    0.021164021164021163
+   ],
+   "flow_p99_ms": [
+    169.05898099626526
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1012,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.53100689655172,
+   "util": [
+    0.34383310344827583,
+    0.5275724137931035
+   ],
+   "util_mean": 0.43570275862068963,
+   "lat_n": 1203,
+   "lat_total": 1203,
+   "lat_miss_ratio": 0.02493765586034913,
+   "lat_p50_ms": 12.33637115408115,
+   "lat_p95_ms": 34.04102920528551,
+   "lat_p99_ms": 280.64159742381634,
+   "obj_n": 4507,
+   "obj_total": 4507,
+   "obj_miss_ratio": 0.02218770800976259,
+   "obj_p50_ms": 17.28017956107486,
+   "obj_p95_ms": 146.85512108155763,
+   "obj_p99_ms": 334.4244269507488,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.07418073645568397,
+   "retx_ratio": 0.06564131569008937,
+   "dropped_queue": 9936,
+   "flow_miss": [
+    0.02493765586034913
+   ],
+   "flow_p99_ms": [
+    280.64159742381634
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1013,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.27211034482759,
+   "util": [
+    0.3366248275862069,
+    0.5423268965517242
+   ],
+   "util_mean": 0.4394758620689655,
+   "lat_n": 1122,
+   "lat_total": 1122,
+   "lat_miss_ratio": 0.020499108734402853,
+   "lat_p50_ms": 12.574739565199167,
+   "lat_p95_ms": 34.28947967252327,
+   "lat_p99_ms": 167.5864978160817,
+   "obj_n": 4593,
+   "obj_total": 4593,
+   "obj_miss_ratio": 0.016329196603527107,
+   "obj_p50_ms": 17.068094999357797,
+   "obj_p95_ms": 89.21183950179667,
+   "obj_p99_ms": 288.52617011615854,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.0647287780552179,
+   "retx_ratio": 0.05495450120398731,
+   "dropped_queue": 8669,
+   "flow_miss": [
+    0.020499108734402853
+   ],
+   "flow_p99_ms": [
+    167.5864978160817
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1014,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.18659310344828,
+   "util": [
+    0.35741379310344823,
+    0.5506386206896552
+   ],
+   "util_mean": 0.4540262068965517,
+   "lat_n": 1098,
+   "lat_total": 1098,
+   "lat_miss_ratio": 0.022768670309653915,
+   "lat_p50_ms": 11.798195525130062,
+   "lat_p95_ms": 34.46287343293619,
+   "lat_p99_ms": 189.2073805694494,
+   "obj_n": 4687,
+   "obj_total": 4687,
+   "obj_miss_ratio": 0.018561979944527417,
+   "obj_p50_ms": 17.188755321463134,
+   "obj_p95_ms": 126.90451363249089,
+   "obj_p99_ms": 299.99278889045297,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.07797026092477713,
+   "retx_ratio": 0.06825572515809072,
+   "dropped_queue": 10974,
+   "flow_miss": [
+    0.022768670309653915
+   ],
+   "flow_p99_ms": [
+    189.2073805694494
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF",
+   "seed": 1015,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.97128275862069,
+   "util": [
+    0.3383006896551724,
+    0.5367544827586207
+   ],
+   "util_mean": 0.4375275862068966,
+   "lat_n": 1110,
+   "lat_total": 1110,
+   "lat_miss_ratio": 0.03513513513513514,
+   "lat_p50_ms": 12.21722791366986,
+   "lat_p95_ms": 47.61703443286436,
+   "lat_p99_ms": 275.8322087275005,
+   "obj_n": 4539,
+   "obj_total": 4539,
+   "obj_miss_ratio": 0.024454725710508923,
+   "obj_p50_ms": 17.28796398590049,
+   "obj_p95_ms": 155.92267597912547,
+   "obj_p99_ms": 309.3915087286341,
+   "redun_ratio": 0.0,
+   "waste_ratio": 0.08075676148031634,
+   "retx_ratio": 0.07032813387512561,
+   "dropped_queue": 11199,
+   "flow_miss": [
+    0.03513513513513514
+   ],
+   "flow_p99_ms": [
+    275.8322087275005
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1000,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.15649655172414,
+   "util": [
+    0.381591724137931,
+    0.5254110344827586
+   ],
+   "util_mean": 0.45350137931034484,
+   "lat_n": 1123,
+   "lat_total": 1123,
+   "lat_miss_ratio": 0.027604630454140695,
+   "lat_p50_ms": 10.284811746867462,
+   "lat_p95_ms": 35.31901177573005,
+   "lat_p99_ms": 246.54348673823634,
+   "obj_n": 4532,
+   "obj_total": 4532,
+   "obj_miss_ratio": 0.04280670785525154,
+   "obj_p50_ms": 17.46309453605832,
+   "obj_p95_ms": 233.5680338357271,
+   "obj_p99_ms": 386.41724743080454,
+   "redun_ratio": 0.0020096399365784386,
+   "waste_ratio": 0.07660036497313734,
+   "retx_ratio": 0.062390345281481574,
+   "dropped_queue": 10368,
+   "flow_miss": [
+    0.027604630454140695
+   ],
+   "flow_p99_ms": [
+    246.54348673823634
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1001,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.2168275862069,
+   "util": [
+    0.36296275862068966,
+    0.5326262068965517
+   ],
+   "util_mean": 0.44779448275862066,
+   "lat_n": 1130,
+   "lat_total": 1130,
+   "lat_miss_ratio": 0.021238938053097345,
+   "lat_p50_ms": 10.018302723082684,
+   "lat_p95_ms": 35.73461898889185,
+   "lat_p99_ms": 180.39786736532903,
+   "obj_n": 4527,
+   "obj_total": 4527,
+   "obj_miss_ratio": 0.019880715705765408,
+   "obj_p50_ms": 17.00960947376906,
+   "obj_p95_ms": 161.29806771230548,
+   "obj_p99_ms": 314.0207607673915,
+   "redun_ratio": 0.002013295211627002,
+   "waste_ratio": 0.06796870418776066,
+   "retx_ratio": 0.06163028934232949,
+   "dropped_queue": 8965,
+   "flow_miss": [
+    0.021238938053097345
+   ],
+   "flow_p99_ms": [
+    180.39786736532903
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1002,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 41.35704827586207,
+   "util": [
+    0.3533462068965517,
+    0.5715020689655173
+   ],
+   "util_mean": 0.4624241379310345,
+   "lat_n": 1109,
+   "lat_total": 1109,
+   "lat_miss_ratio": 0.014427412082957619,
+   "lat_p50_ms": 10.1343591206291,
+   "lat_p95_ms": 33.42568325781059,
+   "lat_p99_ms": 127.64820117741493,
+   "obj_n": 4817,
+   "obj_total": 4817,
+   "obj_miss_ratio": 0.02844093834336724,
+   "obj_p50_ms": 17.068681308188616,
+   "obj_p95_ms": 166.75146330325762,
+   "obj_p99_ms": 357.66547621414804,
+   "redun_ratio": 0.0018533143438181948,
+   "waste_ratio": 0.08208512890552605,
+   "retx_ratio": 0.07160972873154825,
+   "dropped_queue": 11941,
+   "flow_miss": [
+    0.014427412082957619
+   ],
+   "flow_p99_ms": [
+    127.64820117741493
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1003,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.247006896551724,
+   "util": [
+    0.3200358620689655,
+    0.564104827586207
+   ],
+   "util_mean": 0.4420703448275862,
+   "lat_n": 1145,
+   "lat_total": 1145,
+   "lat_miss_ratio": 0.01222707423580786,
+   "lat_p50_ms": 10.035767506220594,
+   "lat_p95_ms": 27.885627292718596,
+   "lat_p99_ms": 149.20087649639237,
+   "obj_n": 4713,
+   "obj_total": 4713,
+   "obj_miss_ratio": 0.008911521323997454,
+   "obj_p50_ms": 16.846245656495284,
+   "obj_p95_ms": 123.79416924821385,
+   "obj_p99_ms": 235.47817020557105,
+   "redun_ratio": 0.0021109316478580614,
+   "waste_ratio": 0.057995438285468034,
+   "retx_ratio": 0.05611049019161303,
+   "dropped_queue": 7933,
+   "flow_miss": [
+    0.01222707423580786
+   ],
+   "flow_p99_ms": [
+    149.20087649639237
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1004,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.16590344827586,
+   "util": [
+    0.3443420689655173,
+    0.5546510344827587
+   ],
+   "util_mean": 0.44949655172413794,
+   "lat_n": 1144,
+   "lat_total": 1144,
+   "lat_miss_ratio": 0.013986013986013986,
+   "lat_p50_ms": 10.023448969899817,
+   "lat_p95_ms": 34.37343038284979,
+   "lat_p99_ms": 177.1085145064184,
+   "obj_n": 4660,
+   "obj_total": 4662,
+   "obj_miss_ratio": 0.01909051909051909,
+   "obj_p50_ms": 16.950993610429066,
+   "obj_p95_ms": 153.66284718190394,
+   "obj_p99_ms": 282.3376393650783,
+   "redun_ratio": 0.001975796492961225,
+   "waste_ratio": 0.06598221087453345,
+   "retx_ratio": 0.06167059159103795,
+   "dropped_queue": 9044,
+   "flow_miss": [
+    0.013986013986013986
+   ],
+   "flow_p99_ms": [
+    177.1085145064184
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1005,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.8399448275862,
+   "util": [
+    0.3007158620689655,
+    0.5470937931034483
+   ],
+   "util_mean": 0.4239048275862069,
+   "lat_n": 1137,
+   "lat_total": 1137,
+   "lat_miss_ratio": 0.014072119613016711,
+   "lat_p50_ms": 9.954176258830216,
+   "lat_p95_ms": 29.18780539706134,
+   "lat_p99_ms": 150.53989636499665,
+   "obj_n": 4544,
+   "obj_total": 4544,
+   "obj_miss_ratio": 0.010783450704225352,
+   "obj_p50_ms": 16.851983023229877,
+   "obj_p95_ms": 110.33466268080971,
+   "obj_p99_ms": 267.4401715804571,
+   "redun_ratio": 0.002144737269684464,
+   "waste_ratio": 0.053289860880930975,
+   "retx_ratio": 0.04897691699433486,
+   "dropped_queue": 7001,
+   "flow_miss": [
+    0.014072119613016711
+   ],
+   "flow_p99_ms": [
+    150.53989636499665
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1006,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.31222068965517,
+   "util": [
+    0.37900965517241375,
+    0.5455337931034483
+   ],
+   "util_mean": 0.46227172413793105,
+   "lat_n": 1188,
+   "lat_total": 1188,
+   "lat_miss_ratio": 0.017676767676767676,
+   "lat_p50_ms": 10.447170860331312,
+   "lat_p95_ms": 33.30597571195426,
+   "lat_p99_ms": 167.24137320225552,
+   "obj_n": 4679,
+   "obj_total": 4679,
+   "obj_miss_ratio": 0.03675999145116478,
+   "obj_p50_ms": 17.378293354013863,
+   "obj_p95_ms": 210.07391217920812,
+   "obj_p99_ms": 349.64126569092355,
+   "redun_ratio": 0.002063869131305016,
+   "waste_ratio": 0.06749648518931498,
+   "retx_ratio": 0.05868002410155898,
+   "dropped_queue": 9222,
+   "flow_miss": [
+    0.017676767676767676
+   ],
+   "flow_p99_ms": [
+    167.24137320225552
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1007,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.86151724137931,
+   "util": [
+    0.35307724137931035,
+    0.5466662068965517
+   ],
+   "util_mean": 0.449871724137931,
+   "lat_n": 1193,
+   "lat_total": 1193,
+   "lat_miss_ratio": 0.013411567476948869,
+   "lat_p50_ms": 10.038128366581134,
+   "lat_p95_ms": 34.243940360138225,
+   "lat_p99_ms": 157.79918476259525,
+   "obj_n": 4637,
+   "obj_total": 4637,
+   "obj_miss_ratio": 0.021134354108259652,
+   "obj_p50_ms": 17.24860189192512,
+   "obj_p95_ms": 151.9569202179305,
+   "obj_p99_ms": 319.89220180177733,
+   "redun_ratio": 0.0021740899425785522,
+   "waste_ratio": 0.06524569516039441,
+   "retx_ratio": 0.06061978368778016,
+   "dropped_queue": 8813,
+   "flow_miss": [
+    0.013411567476948869
+   ],
+   "flow_p99_ms": [
+    157.79918476259525
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1008,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.323255172413795,
+   "util": [
+    0.3287089655172414,
+    0.5458179310344827
+   ],
+   "util_mean": 0.43726344827586205,
+   "lat_n": 1171,
+   "lat_total": 1171,
+   "lat_miss_ratio": 0.009393680614859094,
+   "lat_p50_ms": 10.000351411194153,
+   "lat_p95_ms": 27.886471112100963,
+   "lat_p99_ms": 87.73307644128892,
+   "obj_n": 4618,
+   "obj_total": 4618,
+   "obj_miss_ratio": 0.014508445214378518,
+   "obj_p50_ms": 17.12290602169375,
+   "obj_p95_ms": 131.4608020908743,
+   "obj_p99_ms": 286.8862522135664,
+   "redun_ratio": 0.002297130484602358,
+   "waste_ratio": 0.04612334379783806,
+   "retx_ratio": 0.045449205583238,
+   "dropped_queue": 6020,
+   "flow_miss": [
+    0.009393680614859094
+   ],
+   "flow_p99_ms": [
+    87.73307644128892
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1009,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.20846896551724,
+   "util": [
+    0.3481944827586207,
+    0.5374096551724138
+   ],
+   "util_mean": 0.4428020689655172,
+   "lat_n": 1150,
+   "lat_total": 1150,
+   "lat_miss_ratio": 0.017391304347826087,
+   "lat_p50_ms": 10.039785903869003,
+   "lat_p95_ms": 32.43994481840318,
+   "lat_p99_ms": 188.04779391398262,
+   "obj_n": 4542,
+   "obj_total": 4542,
+   "obj_miss_ratio": 0.020915896081021578,
+   "obj_p50_ms": 17.02030473528282,
+   "obj_p95_ms": 154.70236942033821,
+   "obj_p99_ms": 315.4306448018822,
+   "redun_ratio": 0.002032873777493357,
+   "waste_ratio": 0.07710834573809491,
+   "retx_ratio": 0.06825691072745231,
+   "dropped_queue": 10590,
+   "flow_miss": [
+    0.017391304347826087
+   ],
+   "flow_p99_ms": [
+    188.04779391398262
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1010,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.687972413793105,
+   "util": [
+    0.3373158620689655,
+    0.5490275862068965
+   ],
+   "util_mean": 0.44317172413793104,
+   "lat_n": 1169,
+   "lat_total": 1169,
+   "lat_miss_ratio": 0.013686911890504704,
+   "lat_p50_ms": 10.038041515814555,
+   "lat_p95_ms": 32.53695248419319,
+   "lat_p99_ms": 158.3077566818165,
+   "obj_n": 4638,
+   "obj_total": 4638,
+   "obj_miss_ratio": 0.019620526088831393,
+   "obj_p50_ms": 16.97720511384304,
+   "obj_p95_ms": 112.60147576140334,
+   "obj_p99_ms": 293.25237905484516,
+   "redun_ratio": 0.002099595202216394,
+   "waste_ratio": 0.07220313235966344,
+   "retx_ratio": 0.06345366030009611,
+   "dropped_queue": 9913,
+   "flow_miss": [
+    0.013686911890504704
+   ],
+   "flow_p99_ms": [
+    158.3077566818165
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1011,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.57691034482758,
+   "util": [
+    0.3346593103448276,
+    0.5480620689655172
+   ],
+   "util_mean": 0.4413606896551724,
+   "lat_n": 1134,
+   "lat_total": 1134,
+   "lat_miss_ratio": 0.009700176366843033,
+   "lat_p50_ms": 10.030783062703108,
+   "lat_p95_ms": 29.761141384728518,
+   "lat_p99_ms": 91.2474203048923,
+   "obj_n": 4634,
+   "obj_total": 4634,
+   "obj_miss_ratio": 0.016184721622788088,
+   "obj_p50_ms": 16.95707314690509,
+   "obj_p95_ms": 127.17357078558322,
+   "obj_p99_ms": 298.5206815090784,
+   "redun_ratio": 0.002112201573545611,
+   "waste_ratio": 0.05809891163689383,
+   "retx_ratio": 0.051997590129512716,
+   "dropped_queue": 7627,
+   "flow_miss": [
+    0.009700176366843033
+   ],
+   "flow_p99_ms": [
+    91.2474203048923
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1012,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.5848,
+   "util": [
+    0.32829103448275865,
+    0.5336496551724138
+   ],
+   "util_mean": 0.4309703448275862,
+   "lat_n": 1205,
+   "lat_total": 1205,
+   "lat_miss_ratio": 0.018257261410788383,
+   "lat_p50_ms": 10.03332636880927,
+   "lat_p95_ms": 29.710295946944854,
+   "lat_p99_ms": 212.35279741848245,
+   "obj_n": 4495,
+   "obj_total": 4495,
+   "obj_miss_ratio": 0.019132369299221356,
+   "obj_p50_ms": 17.125355221210725,
+   "obj_p95_ms": 128.0110363280551,
+   "obj_p99_ms": 340.1318285153021,
+   "redun_ratio": 0.0022110767640953917,
+   "waste_ratio": 0.07748211629087864,
+   "retx_ratio": 0.06772736586104602,
+   "dropped_queue": 10451,
+   "flow_miss": [
+    0.018257261410788383
+   ],
+   "flow_p99_ms": [
+    212.35279741848245
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1013,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.432331034482765,
+   "util": [
+    0.32845241379310347,
+    0.5477213793103448
+   ],
+   "util_mean": 0.43808689655172417,
+   "lat_n": 1119,
+   "lat_total": 1119,
+   "lat_miss_ratio": 0.012511170688114389,
+   "lat_p50_ms": 10.017741117223977,
+   "lat_p95_ms": 33.58120904415074,
+   "lat_p99_ms": 119.07338720044703,
+   "obj_n": 4615,
+   "obj_total": 4615,
+   "obj_miss_ratio": 0.016901408450704224,
+   "obj_p50_ms": 16.962133883975383,
+   "obj_p95_ms": 92.31598841237343,
+   "obj_p99_ms": 284.451101634005,
+   "redun_ratio": 0.0020621478935619886,
+   "waste_ratio": 0.06525351663536831,
+   "retx_ratio": 0.05595259185770471,
+   "dropped_queue": 8792,
+   "flow_miss": [
+    0.012511170688114389
+   ],
+   "flow_p99_ms": [
+    119.07338720044703
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1014,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.21771034482759,
+   "util": [
+    0.3417641379310345,
+    0.5563737931034483
+   ],
+   "util_mean": 0.4490689655172414,
+   "lat_n": 1102,
+   "lat_total": 1102,
+   "lat_miss_ratio": 0.010889292196007259,
+   "lat_p50_ms": 10.004182907110248,
+   "lat_p95_ms": 30.30823325570786,
+   "lat_p99_ms": 101.65373240808329,
+   "obj_n": 4682,
+   "obj_total": 4682,
+   "obj_miss_ratio": 0.01794105083297736,
+   "obj_p50_ms": 17.051475177982667,
+   "obj_p95_ms": 129.88601711077408,
+   "obj_p99_ms": 298.99377489499204,
+   "redun_ratio": 0.0019153874594328125,
+   "waste_ratio": 0.07988826050638805,
+   "retx_ratio": 0.06872286962356389,
+   "dropped_queue": 11292,
+   "flow_miss": [
+    0.010889292196007259
+   ],
+   "flow_p99_ms": [
+    101.65373240808329
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "ECF+copy",
+   "seed": 1015,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.10742068965517,
+   "util": [
+    0.32462896551724135,
+    0.5435806896551724
+   ],
+   "util_mean": 0.43410482758620683,
+   "lat_n": 1111,
+   "lat_total": 1111,
+   "lat_miss_ratio": 0.025202520252025202,
+   "lat_p50_ms": 10.112605401392472,
+   "lat_p95_ms": 34.407498878781695,
+   "lat_p99_ms": 214.5009929639521,
+   "obj_n": 4541,
+   "obj_total": 4541,
+   "obj_miss_ratio": 0.022462012772517068,
+   "obj_p50_ms": 17.078515147236573,
+   "obj_p95_ms": 148.20653837745468,
+   "obj_p99_ms": 305.58079715204303,
+   "redun_ratio": 0.0020352082288796923,
+   "waste_ratio": 0.07774146042349801,
+   "retx_ratio": 0.06872889454127455,
+   "dropped_queue": 10785,
+   "flow_miss": [
+    0.025202520252025202
+   ],
+   "flow_p99_ms": [
+    214.5009929639521
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1000,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.0895448275862,
+   "util": [
+    0.47868827586206897,
+    0.49192965517241377
+   ],
+   "util_mean": 0.48530896551724134,
+   "lat_n": 1124,
+   "lat_total": 1124,
+   "lat_miss_ratio": 0.030249110320284697,
+   "lat_p50_ms": 12.61070006998466,
+   "lat_p95_ms": 37.68672082113156,
+   "lat_p99_ms": 263.47981526098965,
+   "obj_n": 4508,
+   "obj_total": 4508,
+   "obj_miss_ratio": 0.04614019520851819,
+   "obj_p50_ms": 17.794544642073973,
+   "obj_p95_ms": 238.00440718868288,
+   "obj_p99_ms": 385.93447308138093,
+   "redun_ratio": 0.0015171477622070507,
+   "waste_ratio": 0.09027549945233396,
+   "retx_ratio": 0.07558138525658718,
+   "dropped_queue": 12484,
+   "flow_miss": [
+    0.030249110320284697
+   ],
+   "flow_p99_ms": [
+    263.47981526098965
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1001,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.10849655172414,
+   "util": [
+    0.4444013793103448,
+    0.5036744827586207
+   ],
+   "util_mean": 0.4740379310344828,
+   "lat_n": 1131,
+   "lat_total": 1131,
+   "lat_miss_ratio": 0.01856763925729443,
+   "lat_p50_ms": 11.84222075123742,
+   "lat_p95_ms": 37.29737797205246,
+   "lat_p99_ms": 165.49006512855868,
+   "obj_n": 4498,
+   "obj_total": 4498,
+   "obj_miss_ratio": 0.02023121387283237,
+   "obj_p50_ms": 17.407445166382374,
+   "obj_p95_ms": 158.74469243480772,
+   "obj_p99_ms": 311.2472680208924,
+   "redun_ratio": 0.001583539614824178,
+   "waste_ratio": 0.08112568248450694,
+   "retx_ratio": 0.0734274328049016,
+   "dropped_queue": 10959,
+   "flow_miss": [
+    0.01856763925729443
+   ],
+   "flow_p99_ms": [
+    165.49006512855868
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1002,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 41.29977931034483,
+   "util": [
+    0.3991406896551724,
+    0.5552827586206897
+   ],
+   "util_mean": 0.477211724137931,
+   "lat_n": 1106,
+   "lat_total": 1106,
+   "lat_miss_ratio": 0.0216998191681736,
+   "lat_p50_ms": 11.121906115816316,
+   "lat_p95_ms": 35.27151179381249,
+   "lat_p99_ms": 149.6399945707392,
+   "obj_n": 4777,
+   "obj_total": 4777,
+   "obj_miss_ratio": 0.02993510571488382,
+   "obj_p50_ms": 17.227660223896102,
+   "obj_p95_ms": 180.76014875184399,
+   "obj_p99_ms": 357.66547621414804,
+   "redun_ratio": 0.0015279243926003385,
+   "waste_ratio": 0.08986747493093682,
+   "retx_ratio": 0.07883891003640835,
+   "dropped_queue": 13208,
+   "flow_miss": [
+    0.0216998191681736
+   ],
+   "flow_p99_ms": [
+    149.6399945707392
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1003,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.20769655172413,
+   "util": [
+    0.33629793103448274,
+    0.5580289655172413
+   ],
+   "util_mean": 0.4471634482758621,
+   "lat_n": 1144,
+   "lat_total": 1144,
+   "lat_miss_ratio": 0.013111888111888112,
+   "lat_p50_ms": 10.294174642915266,
+   "lat_p95_ms": 28.522916075363725,
+   "lat_p99_ms": 120.7574914024594,
+   "obj_n": 4693,
+   "obj_total": 4693,
+   "obj_miss_ratio": 0.009375665885361177,
+   "obj_p50_ms": 16.91678728042234,
+   "obj_p95_ms": 123.02197426503447,
+   "obj_p99_ms": 241.12232109663267,
+   "redun_ratio": 0.0019361320616492358,
+   "waste_ratio": 0.06293301331919317,
+   "retx_ratio": 0.060330572746237626,
+   "dropped_queue": 8676,
+   "flow_miss": [
+    0.013111888111888112
+   ],
+   "flow_p99_ms": [
+    120.7574914024594
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1004,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.10855172413793,
+   "util": [
+    0.41006896551724137,
+    0.5317862068965516
+   ],
+   "util_mean": 0.4709275862068965,
+   "lat_n": 1137,
+   "lat_total": 1137,
+   "lat_miss_ratio": 0.016710642040457344,
+   "lat_p50_ms": 11.242598427678274,
+   "lat_p95_ms": 34.76074537436702,
+   "lat_p99_ms": 201.1083728879024,
+   "obj_n": 4657,
+   "obj_total": 4657,
+   "obj_miss_ratio": 0.019755207214945242,
+   "obj_p50_ms": 17.357960973455988,
+   "obj_p95_ms": 157.44168666279634,
+   "obj_p99_ms": 283.30984200053865,
+   "redun_ratio": 0.001667873152228674,
+   "waste_ratio": 0.07844678023106061,
+   "retx_ratio": 0.0724579119947591,
+   "dropped_queue": 10964,
+   "flow_miss": [
+    0.016710642040457344
+   ],
+   "flow_p99_ms": [
+    201.1083728879024
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1005,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.77870344827586,
+   "util": [
+    0.35133931034482757,
+    0.5291986206896552
+   ],
+   "util_mean": 0.4402689655172414,
+   "lat_n": 1135,
+   "lat_total": 1135,
+   "lat_miss_ratio": 0.014096916299559472,
+   "lat_p50_ms": 10.206374869984103,
+   "lat_p95_ms": 34.18798050934768,
+   "lat_p99_ms": 144.6666648564836,
+   "obj_n": 4509,
+   "obj_total": 4509,
+   "obj_miss_ratio": 0.010423597249944556,
+   "obj_p50_ms": 17.015264373011263,
+   "obj_p95_ms": 106.74563689693883,
+   "obj_p99_ms": 254.26042383681846,
+   "redun_ratio": 0.00187020057767227,
+   "waste_ratio": 0.06434240210920042,
+   "retx_ratio": 0.05928732318387805,
+   "dropped_queue": 8626,
+   "flow_miss": [
+    0.014096916299559472
+   ],
+   "flow_p99_ms": [
+    144.6666648564836
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1006,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.29798620689655,
+   "util": [
+    0.4375986206896552,
+    0.5257668965517241
+   ],
+   "util_mean": 0.48168275862068965,
+   "lat_n": 1190,
+   "lat_total": 1190,
+   "lat_miss_ratio": 0.012605042016806723,
+   "lat_p50_ms": 11.87547457746696,
+   "lat_p95_ms": 35.826596320085,
+   "lat_p99_ms": 159.4591575204305,
+   "obj_n": 4659,
+   "obj_total": 4659,
+   "obj_miss_ratio": 0.03627387851470273,
+   "obj_p50_ms": 17.51782175714567,
+   "obj_p95_ms": 204.11359911362936,
+   "obj_p99_ms": 349.0728449767868,
+   "redun_ratio": 0.0016673068344078392,
+   "waste_ratio": 0.07253990426765097,
+   "retx_ratio": 0.06395706340416517,
+   "dropped_queue": 9997,
+   "flow_miss": [
+    0.012605042016806723
+   ],
+   "flow_p99_ms": [
+    159.4591575204305
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1007,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.81144827586207,
+   "util": [
+    0.41376,
+    0.5256041379310344
+   ],
+   "util_mean": 0.46968206896551723,
+   "lat_n": 1192,
+   "lat_total": 1192,
+   "lat_miss_ratio": 0.020134228187919462,
+   "lat_p50_ms": 11.06450940925896,
+   "lat_p95_ms": 35.83830170383884,
+   "lat_p99_ms": 163.84246650674683,
+   "obj_n": 4608,
+   "obj_total": 4608,
+   "obj_miss_ratio": 0.021050347222222224,
+   "obj_p50_ms": 17.463410998054485,
+   "obj_p95_ms": 152.3988702727106,
+   "obj_p99_ms": 320.9904081246764,
+   "redun_ratio": 0.001801956409816372,
+   "waste_ratio": 0.07512879873075023,
+   "retx_ratio": 0.0704233984652725,
+   "dropped_queue": 10311,
+   "flow_miss": [
+    0.020134228187919462
+   ],
+   "flow_p99_ms": [
+    163.84246650674683
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1008,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.30281379310345,
+   "util": [
+    0.35400413793103447,
+    0.5370455172413793
+   ],
+   "util_mean": 0.4455248275862069,
+   "lat_n": 1172,
+   "lat_total": 1172,
+   "lat_miss_ratio": 0.011945392491467578,
+   "lat_p50_ms": 10.252622205731754,
+   "lat_p95_ms": 30.011409797328525,
+   "lat_p99_ms": 103.59720240523096,
+   "obj_n": 4603,
+   "obj_total": 4603,
+   "obj_miss_ratio": 0.01390397566804258,
+   "obj_p50_ms": 17.19492679593415,
+   "obj_p95_ms": 129.1780097208779,
+   "obj_p99_ms": 285.08396227202934,
+   "redun_ratio": 0.002128695025234319,
+   "waste_ratio": 0.048889689978370586,
+   "retx_ratio": 0.04819033886085076,
+   "dropped_queue": 6419,
+   "flow_miss": [
+    0.011945392491467578
+   ],
+   "flow_p99_ms": [
+    103.59720240523096
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1009,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.10543448275862,
+   "util": [
+    0.4167765517241379,
+    0.512831724137931
+   ],
+   "util_mean": 0.4648041379310345,
+   "lat_n": 1149,
+   "lat_total": 1149,
+   "lat_miss_ratio": 0.013054830287206266,
+   "lat_p50_ms": 11.388126108110797,
+   "lat_p95_ms": 35.11098430031101,
+   "lat_p99_ms": 182.10077097540366,
+   "obj_n": 4506,
+   "obj_total": 4506,
+   "obj_miss_ratio": 0.02130492676431425,
+   "obj_p50_ms": 17.367568957947555,
+   "obj_p95_ms": 153.25356808185742,
+   "obj_p99_ms": 312.25134327764795,
+   "redun_ratio": 0.0016321190000688657,
+   "waste_ratio": 0.08833758005646994,
+   "retx_ratio": 0.07792851731974382,
+   "dropped_queue": 12331,
+   "flow_miss": [
+    0.013054830287206266
+   ],
+   "flow_p99_ms": [
+    182.10077097540366
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1010,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.65950344827586,
+   "util": [
+    0.38000689655172415,
+    0.5343227586206897
+   ],
+   "util_mean": 0.4571648275862069,
+   "lat_n": 1170,
+   "lat_total": 1170,
+   "lat_miss_ratio": 0.011111111111111112,
+   "lat_p50_ms": 10.51555827885231,
+   "lat_p95_ms": 36.06212860039548,
+   "lat_p99_ms": 100.96806496087041,
+   "obj_n": 4618,
+   "obj_total": 4618,
+   "obj_miss_ratio": 0.01862278042442616,
+   "obj_p50_ms": 17.052415076140193,
+   "obj_p95_ms": 113.10924481271911,
+   "obj_p99_ms": 292.80501314858043,
+   "redun_ratio": 0.0018347609455065634,
+   "waste_ratio": 0.07848872364906655,
+   "retx_ratio": 0.0693218295088991,
+   "dropped_queue": 10883,
+   "flow_miss": [
+    0.011111111111111112
+   ],
+   "flow_p99_ms": [
+    100.96806496087041
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1011,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.54827586206897,
+   "util": [
+    0.36902896551724135,
+    0.536128275862069
+   ],
+   "util_mean": 0.45257862068965515,
+   "lat_n": 1134,
+   "lat_total": 1134,
+   "lat_miss_ratio": 0.014991181657848324,
+   "lat_p50_ms": 10.296253102890063,
+   "lat_p95_ms": 33.9151044988526,
+   "lat_p99_ms": 169.45876124487924,
+   "obj_n": 4621,
+   "obj_total": 4621,
+   "obj_miss_ratio": 0.016663059943735122,
+   "obj_p50_ms": 17.030472284066178,
+   "obj_p95_ms": 126.37153424133984,
+   "obj_p99_ms": 300.6848102423376,
+   "redun_ratio": 0.0019366634714382078,
+   "waste_ratio": 0.06257499911243654,
+   "retx_ratio": 0.05605850818333511,
+   "dropped_queue": 8290,
+   "flow_miss": [
+    0.014991181657848324
+   ],
+   "flow_p99_ms": [
+    169.45876124487924
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1012,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 38.5831448275862,
+   "util": [
+    0.381591724137931,
+    0.5158551724137931
+   ],
+   "util_mean": 0.4487234482758621,
+   "lat_n": 1204,
+   "lat_total": 1204,
+   "lat_miss_ratio": 0.01910299003322259,
+   "lat_p50_ms": 10.759581376706961,
+   "lat_p95_ms": 34.911624596020374,
+   "lat_p99_ms": 212.35279741848245,
+   "obj_n": 4480,
+   "obj_total": 4480,
+   "obj_miss_ratio": 0.020982142857142855,
+   "obj_p50_ms": 17.350918543239224,
+   "obj_p95_ms": 135.30182450342033,
+   "obj_p99_ms": 341.3327493768872,
+   "redun_ratio": 0.0018424501217364781,
+   "waste_ratio": 0.0819757307291953,
+   "retx_ratio": 0.07245847394059118,
+   "dropped_queue": 11130,
+   "flow_miss": [
+    0.01910299003322259
+   ],
+   "flow_p99_ms": [
+    212.35279741848245
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1013,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.42521379310345,
+   "util": [
+    0.3594041379310345,
+    0.5372855172413793
+   ],
+   "util_mean": 0.44834482758620686,
+   "lat_n": 1121,
+   "lat_total": 1121,
+   "lat_miss_ratio": 0.012488849241748439,
+   "lat_p50_ms": 10.268143355467885,
+   "lat_p95_ms": 34.2412664892251,
+   "lat_p99_ms": 119.09916375327256,
+   "obj_n": 4612,
+   "obj_total": 4612,
+   "obj_miss_ratio": 0.01647875108412836,
+   "obj_p50_ms": 17.0768330182014,
+   "obj_p95_ms": 97.63290440519867,
+   "obj_p99_ms": 284.451101634005,
+   "redun_ratio": 0.001857555563025091,
+   "waste_ratio": 0.06660486608793491,
+   "retx_ratio": 0.05751699663340168,
+   "dropped_queue": 8987,
+   "flow_miss": [
+    0.012488849241748439
+   ],
+   "flow_p99_ms": [
+    119.09916375327256
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1014,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 40.19495172413793,
+   "util": [
+    0.38246896551724135,
+    0.5424262068965517
+   ],
+   "util_mean": 0.4624475862068965,
+   "lat_n": 1100,
+   "lat_total": 1100,
+   "lat_miss_ratio": 0.012727272727272728,
+   "lat_p50_ms": 10.496099508740642,
+   "lat_p95_ms": 33.08036548790838,
+   "lat_p99_ms": 120.60470204381701,
+   "obj_n": 4660,
+   "obj_total": 4660,
+   "obj_miss_ratio": 0.018454935622317595,
+   "obj_p50_ms": 17.231175184303282,
+   "obj_p95_ms": 128.9109168310647,
+   "obj_p99_ms": 298.8129649156157,
+   "redun_ratio": 0.0016611803033902332,
+   "waste_ratio": 0.08846166898564496,
+   "retx_ratio": 0.07705229578850918,
+   "dropped_queue": 12653,
+   "flow_miss": [
+    0.012727272727272728
+   ],
+   "flow_p99_ms": [
+    120.60470204381701
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  },
+  {
+   "scenario": "mmwave",
+   "scheduler": "TRIDENT",
+   "seed": 1015,
+   "n_flows": 1,
+   "demand_mbps": 40.0,
+   "goodput_mbps": 39.04510344827587,
+   "util": [
+    0.38131448275862073,
+    0.5236468965517241
+   ],
+   "util_mean": 0.4524806896551724,
+   "lat_n": 1112,
+   "lat_total": 1112,
+   "lat_miss_ratio": 0.022482014388489208,
+   "lat_p50_ms": 10.85359185794843,
+   "lat_p95_ms": 35.237540237563536,
+   "lat_p99_ms": 207.8729111268025,
+   "obj_n": 4527,
+   "obj_total": 4527,
+   "obj_miss_ratio": 0.02208968411751712,
+   "obj_p50_ms": 17.372542556723047,
+   "obj_p95_ms": 154.79170054496194,
+   "obj_p99_ms": 311.46527338038777,
+   "redun_ratio": 0.0017406455486851445,
+   "waste_ratio": 0.08479182538704634,
+   "retx_ratio": 0.07514451870196087,
+   "dropped_queue": 11873,
+   "flow_miss": [
+    0.022482014388489208
+   ],
+   "flow_p99_ms": [
+    207.8729111268025
+   ],
+   "meta": {
+    "duration": 32.0,
+    "warmup": 3.0,
+    "paths": [
+     {
+      "name": "wifi",
+      "rtt": 0.015,
+      "bw": 20000000.0
+     },
+     {
+      "name": "mmwave",
+      "rtt": 0.008,
+      "bw": 60000000.0
+     }
+    ]
+   },
+   "config": "mf1_load40"
+  }
+ ]
+}
