@@ -63,3 +63,11 @@ config and scheduler labels, for example `mf4_load50|trident` and
 - `data/traces/lumos5g_mmwave.csv`: mmWave throughput samples.
 
 `INDEX.csv` lists record counts and fields for the processed files.
+## picoquic timing results
+
+`data/raw/realstack/realsummary.json` stores the stall windows and the
+per-arm latency summary from the picoquic runs (`healthy200`, `shaped600`,
+`msp600`). `realcopy_300.json` and `realcopy_600.json` store the
+application-level single-stream and duplicate rows for the 300 ms and
+600 ms stall windows, with fields `arm`, `in_window`, `shaped`, `healthy`,
+`first` and `lat_ms`.
