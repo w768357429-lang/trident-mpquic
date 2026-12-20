@@ -14,6 +14,7 @@ Run the numbered entry points from the repository root:
 | - | `run_multiflow_oneflow.py`, `run_multiflow.py`, `run_multiflow_ablation.py`, `summarize_multiflow.py` | multi-flow runs and summary |
 | - | `run_oracle_gate.py` | zero-latency ground-truth gate on seven scenarios (`data/processed/oracle_gate.json`) |
 | - | `run_heldout_blocked.py` | held-out blocked-scenario check on seeds 2000--2015 (`data/processed/heldout_blocked.json`) |
+| - | `run_heldout_detector_sweep.py` | held-out detector-threshold check on seeds 2000--2007 (`data/processed/heldout_detector_sweep.json`) |
 | - | `run_s1.py`, `run_s1b.py` | reserve and spare-capacity placement repair sweeps (`s1_variants.json`, `s1b_tri.json`) |
 | - | `probe_cap.py`, `probe_headroom.py`, `probe_headroom2.py`, `probe_borrow.py`, `probe_oracle.py`, `archive_probe.py` | sender-side repair probes (`probe_*.json`) |
 

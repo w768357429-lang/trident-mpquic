@@ -7,6 +7,7 @@ extra2.json,624,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|lat_rate|obj_m
 fulldup.json,48,goodput_mbps|lat_miss_ratio|lat_p99_ms|obj_miss_ratio|redun_ratio|scenario|seed,ok
 gated.json,128,goodput_mbps|lat_miss_ratio|lat_p99_ms|obj_miss_ratio|redun_ratio|scenario|seed|variant,ok
 heldout_blocked.json,128,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|waste_ratio,ok
+heldout_detector_sweep.json,80,h|kind|lat_miss_ratio|lat_p99_ms|redun_ratio|scheduler|seed|theta,ok
 mixed.json,64,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|obj_miss_ratio|obj_p99_ms|redun_ratio|scenario|scheduler|seed|state_flips|waste_ratio,ok
 multiflow_ablation.json,64,config|demand_mbps|dropped_queue|flow_miss|flow_p99_ms|goodput_mbps|lat_miss_ratio|lat_n|lat_p50_ms|lat_p95_ms|lat_p99_ms|lat_total|meta|n_flows|obj_miss_ratio|obj_n|obj_p50_ms|obj_p95_ms|obj_p99_ms|obj_total|redun_ratio|retx_ratio|scenario|scheduler|seed|util|util_mean|waste_ratio,ok
 multiflow_oneflow.json,64,config|demand_mbps|dropped_queue|flow_miss|flow_p99_ms|goodput_mbps|lat_miss_ratio|lat_n|lat_p50_ms|lat_p95_ms|lat_p99_ms|lat_total|meta|n_flows|obj_miss_ratio|obj_n|obj_p50_ms|obj_p95_ms|obj_p99_ms|obj_total|redun_ratio|retx_ratio|scenario|scheduler|seed|util|util_mean|waste_ratio,ok

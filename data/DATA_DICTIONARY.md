@@ -72,6 +72,10 @@ config and scheduler labels, for example `mf4_load50|trident` and
 - `heldout_blocked.json` (`meta`, `rows`): 128 runs, mmWave blockage scenario x
   eight arms x 16 held-out seeds (2000-2015) with shipped defaults unchanged.
   Produced by `code/run_heldout_blocked.py`.
+- `heldout_detector_sweep.json` (`meta`, `rows`): 80 runs, mmWave blockage
+  scenario on eight held-out seeds (2000-2007): references ECF, ECF+copy and
+  TRIDENT, five theta settings at h=35 ms, and h=15/70 ms at the default theta.
+  Produced by `code/run_heldout_detector_sweep.py`.
 
 ## Repair probes (`tab:repairs`)
 

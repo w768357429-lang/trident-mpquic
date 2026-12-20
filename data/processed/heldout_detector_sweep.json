@@ -1,0 +1,833 @@
+{
+ "meta": {
+  "scenario": "mmwave",
+  "seeds": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007
+  ],
+  "h_grid": [
+   0.015,
+   0.035,
+   0.07
+  ],
+  "theta_grid": [
+   "0.20/0.40",
+   "0.25/0.45",
+   "0.30/0.50",
+   "0.40/0.60",
+   "0.60/0.80"
+  ],
+  "duration": 32.0,
+  "warmup": 3.0,
+  "purpose": "held-out detector-threshold check; seeds disjoint from 1000-1015",
+  "wall_total": 72.2
+ },
+ "rows": [
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2000,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.014358108108108109,
+   "lat_p99_ms": 146.24289691561643,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2001,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.01797945205479452,
+   "lat_p99_ms": 183.6420742795912,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2002,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.019736842105263157,
+   "lat_p99_ms": 138.74340650916395,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2003,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.011648745519713262,
+   "lat_p99_ms": 107.09955742634136,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2004,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.014443500424808835,
+   "lat_p99_ms": 145.32517393164744,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2005,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.017326732673267328,
+   "lat_p99_ms": 160.1514477795405,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2006,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.01948627103631532,
+   "lat_p99_ms": 200.67893702086792,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf",
+   "seed": 2007,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.016211604095563138,
+   "lat_p99_ms": 168.16295374831824,
+   "redun_ratio": 0.0
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2000,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.007588532883642495,
+   "lat_p99_ms": 90.75875370695208,
+   "redun_ratio": 0.0030830744032564975
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2001,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.007685738684884714,
+   "lat_p99_ms": 53.07495016784891,
+   "redun_ratio": 0.003113603523016583
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2002,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.014014839241549877,
+   "lat_p99_ms": 115.01056234335039,
+   "redun_ratio": 0.003028776944237247
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2003,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.003587443946188341,
+   "lat_p99_ms": 38.96795026754063,
+   "redun_ratio": 0.0028553254311470197
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2004,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.005106382978723404,
+   "lat_p99_ms": 41.09661695564881,
+   "redun_ratio": 0.00301421940757623
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2005,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.004118616144975288,
+   "lat_p99_ms": 48.28547105735481,
+   "redun_ratio": 0.00308069845172692
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2006,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.016799292661361626,
+   "lat_p99_ms": 227.17022278959575,
+   "redun_ratio": 0.002731239537590481
+  },
+  {
+   "kind": "reference",
+   "scheduler": "ecf_copy",
+   "seed": 2007,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.007659574468085106,
+   "lat_p99_ms": 64.76693518292365,
+   "redun_ratio": 0.003203434444092142
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.00927487352445194,
+   "lat_p99_ms": 98.1060051411724,
+   "redun_ratio": 0.002426867154575512
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.010212765957446808,
+   "lat_p99_ms": 102.58675222291203,
+   "redun_ratio": 0.0025445971580075975
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.009868421052631578,
+   "lat_p99_ms": 88.25425002307696,
+   "redun_ratio": 0.0022566146579606925
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.005415162454873646,
+   "lat_p99_ms": 38.68195005632202,
+   "redun_ratio": 0.0020890648101360583
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.004251700680272109,
+   "lat_p99_ms": 38.58202107689479,
+   "redun_ratio": 0.0025091117273290564
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.007413509060955519,
+   "lat_p99_ms": 79.20571299303525,
+   "redun_ratio": 0.0026262092348278677
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.016814159292035398,
+   "lat_p99_ms": 199.1804047572323,
+   "redun_ratio": 0.0019838467950966414
+  },
+  {
+   "kind": "reference",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": null,
+   "theta": null,
+   "lat_miss_ratio": 0.005110732538330494,
+   "lat_p99_ms": 37.39411416432148,
+   "redun_ratio": 0.002821907399446116
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.010961214165261383,
+   "lat_p99_ms": 139.25323932283007,
+   "redun_ratio": 0.002428156188481775
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.007666098807495741,
+   "lat_p99_ms": 41.680210536501505,
+   "redun_ratio": 0.002527749503174834
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.012335526315789474,
+   "lat_p99_ms": 107.62833424664109,
+   "redun_ratio": 0.0021405968132503406
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.005415162454873646,
+   "lat_p99_ms": 45.192893874849815,
+   "redun_ratio": 0.002053579980982775
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.007640067911714771,
+   "lat_p99_ms": 89.70976423583821,
+   "redun_ratio": 0.00234927259299204
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.006584362139917695,
+   "lat_p99_ms": 79.20571299303525,
+   "redun_ratio": 0.0025623046480396467
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.023008849557522124,
+   "lat_p99_ms": 244.91154933777892,
+   "redun_ratio": 0.0018728805084052332
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": 0.035,
+   "theta": "0.20/0.40",
+   "lat_miss_ratio": 0.0068143100511073255,
+   "lat_p99_ms": 37.97376995071389,
+   "redun_ratio": 0.0024908747042554735
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.00927487352445194,
+   "lat_p99_ms": 98.1060051411724,
+   "redun_ratio": 0.002426867154575512
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.010212765957446808,
+   "lat_p99_ms": 102.58675222291203,
+   "redun_ratio": 0.0025445971580075975
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.009868421052631578,
+   "lat_p99_ms": 88.25425002307696,
+   "redun_ratio": 0.0022566146579606925
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.005415162454873646,
+   "lat_p99_ms": 38.68195005632202,
+   "redun_ratio": 0.0020890648101360583
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.004251700680272109,
+   "lat_p99_ms": 38.58202107689479,
+   "redun_ratio": 0.0025091117273290564
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.007413509060955519,
+   "lat_p99_ms": 79.20571299303525,
+   "redun_ratio": 0.0026262092348278677
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.016814159292035398,
+   "lat_p99_ms": 199.1804047572323,
+   "redun_ratio": 0.0019838467950966414
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": 0.035,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.005110732538330494,
+   "lat_p99_ms": 37.39411416432148,
+   "redun_ratio": 0.002821907399446116
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.010961214165261383,
+   "lat_p99_ms": 139.25323932283007,
+   "redun_ratio": 0.002431984161167733
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.009361702127659575,
+   "lat_p99_ms": 90.61207899802426,
+   "redun_ratio": 0.002559710400916158
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.011522633744855968,
+   "lat_p99_ms": 105.93798546425859,
+   "redun_ratio": 0.002305161220869549
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.0063006300630063005,
+   "lat_p99_ms": 78.80914610249157,
+   "redun_ratio": 0.002219695866433031
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.004251700680272109,
+   "lat_p99_ms": 38.768642409767295,
+   "redun_ratio": 0.0025296043868479434
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.00741962077493817,
+   "lat_p99_ms": 80.15814316956948,
+   "redun_ratio": 0.002653138992092979
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.023914968999114262,
+   "lat_p99_ms": 247.0260737235428,
+   "redun_ratio": 0.002036831373120198
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": 0.035,
+   "theta": "0.30/0.50",
+   "lat_miss_ratio": 0.008517887563884156,
+   "lat_p99_ms": 75.8762188993316,
+   "redun_ratio": 0.002873390751132851
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.01011804384485666,
+   "lat_p99_ms": 134.81005542251444,
+   "redun_ratio": 0.0025914147169469465
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.009361702127659575,
+   "lat_p99_ms": 91.77884923277091,
+   "redun_ratio": 0.0026028755577590483
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.010699588477366255,
+   "lat_p99_ms": 106.93069052145177,
+   "redun_ratio": 0.0024302905782213093
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.0063006300630063005,
+   "lat_p99_ms": 78.80914610249157,
+   "redun_ratio": 0.002222039531633528
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.004251700680272109,
+   "lat_p99_ms": 38.768642409767295,
+   "redun_ratio": 0.002617906100028091
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.00741962077493817,
+   "lat_p99_ms": 80.26908567261692,
+   "redun_ratio": 0.0028193668261677417
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.021238938053097345,
+   "lat_p99_ms": 220.62098039891254,
+   "redun_ratio": 0.0021159002608394286
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": 0.035,
+   "theta": "0.40/0.60",
+   "lat_miss_ratio": 0.00851063829787234,
+   "lat_p99_ms": 75.8762188993316,
+   "redun_ratio": 0.003026792252214298
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.006739679865206402,
+   "lat_p99_ms": 90.71850810696525,
+   "redun_ratio": 0.0029276523737299686
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.007679180887372013,
+   "lat_p99_ms": 53.07495016784891,
+   "redun_ratio": 0.002870890488710516
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.011513157894736841,
+   "lat_p99_ms": 107.62833424664109,
+   "redun_ratio": 0.0026280405818359612
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.009009009009009009,
+   "lat_p99_ms": 92.55689509764942,
+   "redun_ratio": 0.0024014465183734204
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.005957446808510639,
+   "lat_p99_ms": 40.143130306955044,
+   "redun_ratio": 0.002924943106289579
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.004942339373970346,
+   "lat_p99_ms": 62.20350930178853,
+   "redun_ratio": 0.0029816706478291662
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.022123893805309734,
+   "lat_p99_ms": 228.8017060702643,
+   "redun_ratio": 0.0022565510928023802
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": 0.035,
+   "theta": "0.60/0.80",
+   "lat_miss_ratio": 0.007659574468085106,
+   "lat_p99_ms": 64.76693518292365,
+   "redun_ratio": 0.003203434444092142
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.00927487352445194,
+   "lat_p99_ms": 98.1060051411724,
+   "redun_ratio": 0.002426867154575512
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.010212765957446808,
+   "lat_p99_ms": 102.58675222291203,
+   "redun_ratio": 0.0025445971580075975
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.009852216748768473,
+   "lat_p99_ms": 92.30141358981126,
+   "redun_ratio": 0.0023019320789674992
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.005415162454873646,
+   "lat_p99_ms": 38.68195005632202,
+   "redun_ratio": 0.0020890648101360583
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.004251700680272109,
+   "lat_p99_ms": 38.58202107689479,
+   "redun_ratio": 0.0025091117273290564
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.007413509060955519,
+   "lat_p99_ms": 79.20571299303525,
+   "redun_ratio": 0.0026262092348278677
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.016814159292035398,
+   "lat_p99_ms": 199.1804047572323,
+   "redun_ratio": 0.0019838467950966414
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": 0.015,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.005110732538330494,
+   "lat_p99_ms": 37.39411416432148,
+   "redun_ratio": 0.0028194713491220395
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2000,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.00927487352445194,
+   "lat_p99_ms": 98.1060051411724,
+   "redun_ratio": 0.002426867154575512
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2001,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.010212765957446808,
+   "lat_p99_ms": 102.58675222291203,
+   "redun_ratio": 0.0025445971580075975
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2002,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.009852216748768473,
+   "lat_p99_ms": 92.30141358981126,
+   "redun_ratio": 0.0022972641034938535
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2003,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.005415162454873646,
+   "lat_p99_ms": 38.68195005632202,
+   "redun_ratio": 0.0020890648101360583
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2004,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.004251700680272109,
+   "lat_p99_ms": 38.58202107689479,
+   "redun_ratio": 0.0025091117273290564
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2005,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.007413509060955519,
+   "lat_p99_ms": 79.20571299303525,
+   "redun_ratio": 0.0026262092348278677
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2006,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.016814159292035398,
+   "lat_p99_ms": 199.1804047572323,
+   "redun_ratio": 0.0019838467950966414
+  },
+  {
+   "kind": "sweep",
+   "scheduler": "trident",
+   "seed": 2007,
+   "h": 0.07,
+   "theta": "0.25/0.45",
+   "lat_miss_ratio": 0.005110732538330494,
+   "lat_p99_ms": 37.39411416432148,
+   "redun_ratio": 0.002795836477296009
+  }
+ ]
+}

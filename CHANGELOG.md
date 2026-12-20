@@ -10,7 +10,9 @@
   `probe_headroom2.py`, `probe_borrow.py`, `probe_oracle.py`,
   `archive_probe.py`, and `data/processed/{s1_variants,s1b_tri,probe_cap,probe_headroom,probe_borrow,probe_oracle}.json`.
 - Adds the held-out blocked-scenario rerun on seeds 2000-2015 with fixed
-  defaults (`code/run_heldout_blocked.py`, `data/processed/heldout_blocked.json`).
+  defaults (`code/run_heldout_blocked.py`, `data/processed/heldout_blocked.json`)
+  and the held-out detector-threshold check on seeds 2000-2007
+  (`code/run_heldout_detector_sweep.py`, `data/processed/heldout_detector_sweep.json`).
 - Updates `README.md`, `code/README.md`, `data/DATA_DICTIONARY.md` and
   `data/processed/INDEX.csv`; updates the `improve.py` docstring.
 
