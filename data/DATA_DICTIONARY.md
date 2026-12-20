@@ -62,6 +62,39 @@ config and scheduler labels, for example `mf4_load50|trident` and
 - `data/traces/verizon_lte_short.csv`: LTE throughput samples.
 - `data/traces/lumos5g_mmwave.csv`: mmWave throughput samples.
 
+## Ground-truth gate and held-out check
+
+- `oracle_gate.json` (`meta`, `rows`): 112 runs, 7 scenarios x 16 seeds
+  (1000-1015), scheduler `ecf_oracle` with a zero-latency ground-truth
+  detector. Produced by `code/run_oracle_gate.py` with the LTE trace at
+  `data/traces/verizon_lte_short.csv` applied. Trace mean: 0.284 % miss,
+  44.5 ms p99, 0.0019 % redundancy.
+- `heldout_blocked.json` (`meta`, `rows`): 128 runs, mmWave blockage scenario x
+  eight arms x 16 held-out seeds (2000-2015) with shipped defaults unchanged.
+  Produced by `code/run_heldout_blocked.py`.
+
+## Repair probes (`tab:repairs`)
+
+- `s1_variants.json` (`rows`): 1008 runs of `ecf_copy_spare`,
+  `trident_reserve` and `trident_reserve_spare`; main suite (7 scenarios x 16
+  seeds, `lat_rate=40`) plus rate suite. Produced by `code/run_s1.py`;
+  `improve.py` defines the classes.
+- `s1b_tri.json` (`rows`): 768 runs, three-path `tri` scenario, six schedulers
+  x eight rates x 16 seeds. Produced by `code/run_s1b.py`.
+- `probe_cap.json` (`rows`, `seeds`, `meta`): 128 runs, shallow-queue probe
+  (`ecf_copy` vs `ecf_copy_cap`), 8 seeds. Produced by
+  `code/archive_probe.py cap` using the class in `code/probe_cap.py`.
+- `probe_headroom.json` (list): 512 runs, congestion-window head-room probe
+  (`ecf`, `ecf_copy`, `ecf_copy_headroom`, `ecf_copy_headroom3`), 16 seeds.
+  Produced by `code/probe_headroom2.py`.
+- `probe_borrow.json` (`rows`, `seeds`, `meta`): 224 runs, bounded-borrowing
+  probe (`ecf_copy`, `ecf_copy_b2`, `ecf_copy_b4`, `ecf_copy_b2t`), 8 seeds.
+  Produced by `code/archive_probe.py borrow` using classes in
+  `code/probe_borrow.py`.
+- `probe_oracle.json` (`meta`, `rows`): 64 runs, capacity-oracle probe
+  (`ecf`, `ecf_copy`, `ecf_copy_or`, `ecf_copy_orall`) on the Wi-Fi-burst and
+  asymmetric cells, 8 seeds. Produced by `code/probe_oracle.py`.
+
 `INDEX.csv` lists record counts and fields for the processed files.
 ## picoquic timing results
 

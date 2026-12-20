@@ -12,6 +12,10 @@ Run the numbered entry points from the repository root:
 | 5 | `05_ns3_check.py` | aggregate the ns-3 cross-check JSON |
 | - | `export_csv_tables.py` | export summary records to CSV tables |
 | - | `run_multiflow_oneflow.py`, `run_multiflow.py`, `run_multiflow_ablation.py`, `summarize_multiflow.py` | multi-flow runs and summary |
+| - | `run_oracle_gate.py` | zero-latency ground-truth gate on seven scenarios (`data/processed/oracle_gate.json`) |
+| - | `run_heldout_blocked.py` | held-out blocked-scenario check on seeds 2000--2015 (`data/processed/heldout_blocked.json`) |
+| - | `run_s1.py`, `run_s1b.py` | reserve and spare-capacity placement repair sweeps (`s1_variants.json`, `s1b_tri.json`) |
+| - | `probe_cap.py`, `probe_headroom.py`, `probe_headroom2.py`, `probe_borrow.py`, `probe_oracle.py`, `archive_probe.py` | sender-side repair probes (`probe_*.json`) |
 
 The remaining `run_*.py`, `sweep_*.py` and `compare_gated.py` scripts produce
 the supplementary records referenced in the data dictionary. Every script

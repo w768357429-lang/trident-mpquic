@@ -3,8 +3,9 @@
 Two structural changes to the detector-gated design, neither a parameter tune:
 
 A. ``reserve`` -- keep the path with the emptiest queue for the request class
-   and steer bulk away from it.  ``Trident.reserve`` already implements this
-   rule but ships disabled, so no published run has ever exercised it.
+   and steer bulk away from it.  ``Trident.reserve`` is off by default;
+   ``TridentReserve`` enables it and ``run_s1.py`` / ``run_s1b.py`` evaluate it
+   (archived in ``data/processed/s1_variants.json`` and ``s1b_tri.json``).
 
 B. spare-capacity copy placement -- the copy goes to the path with the most
    free congestion window among those that can still deliver before the
