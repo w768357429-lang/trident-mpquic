@@ -76,6 +76,18 @@ config and scheduler labels, for example `mf4_load50|trident` and
   scenario on eight held-out seeds (2000-2007): references ECF, ECF+copy and
   TRIDENT, five theta settings at h=35 ms, and h=15/70 ms at the default theta.
   Produced by `code/run_heldout_detector_sweep.py`.
+- `detector_sweep.json` (`meta`, `rows`): 136 runs, mmWave blockage scenario
+  on eight exploratory seeds (1000-1007): reference ECF and ECF+copy (16 runs)
+  and the full 3 x 5 detector grid (h in 15/35/70 ms x five theta pairs; 120
+  runs). Table detector rows are the eight-seed means at h=35 ms; the full grid
+  is archived here. Produced by `code/run_detector_sweep.py`.
+- `exposure_table.json` (`meta`, `pooled`, `summary`, `rows`): 64 runs, mmWave
+  scenario on seeds 1000-1015 for ecf, ecf_copy, trident and minrtt with
+  `log_requests=True`. Table exposure uses request-pooled exposed share,
+  conditional exposed-miss ratio and their product (`pooled`); its measured
+  column is the seed-level mean latency miss ratio (`summary.lat_miss_ratio`);
+  the request-pooled measured ratio is also in `pooled`. Produced by
+  `code/run_exposure_table.py`.
 
 ## Repair probes (`tab:repairs`)
 

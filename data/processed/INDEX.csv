@@ -1,7 +1,9 @@
 file,records,fields,status
 asym_ablation.json,30,lat_miss_ratio|lat_p99_ms|redun_ratio|scenario|seed|variant,ok
 asym_mechanism.json,0,,ok
+detector_sweep.json,136,h|kind|lat_miss_ratio|lat_p99_ms|redun_ratio|scheduler|seed|theta,ok
 ecf_copy.json,144,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|waste_ratio,ok
+exposure_table.json,64,exposed_miss|exposed_miss_ratio|exposed_n|exposed_share|lat_miss_ratio|lat_p99_ms|redun_ratio|req_miss|req_miss_ratio|req_n|scenario|scheduler|seed,ok
 extra.json,208,goodput_mbps|lat_miss_ratio|lat_p50_ms|lat_p95_ms|lat_p99_ms|obj_miss_ratio|obj_p99_ms|redun_ratio|retx_ratio|scenario|scheduler|seed|util|waste_ratio,ok
 extra2.json,624,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|lat_rate|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|waste_ratio,ok
 fulldup.json,48,goodput_mbps|lat_miss_ratio|lat_p99_ms|obj_miss_ratio|redun_ratio|scenario|seed,ok
