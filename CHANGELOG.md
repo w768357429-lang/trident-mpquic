@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.3.2 - 2026-12-20
+
+- Adds the archived oracle-gate run records (`data/processed/oracle_gate.json`,
+  112 runs, all seven scenarios with the LTE trace applied) and its runner
+  `code/run_oracle_gate.py`.
+- Adds the sender-side repair probe scripts and archived records:
+  `run_s1.py`, `run_s1b.py`, `probe_cap.py`, `probe_headroom.py`,
+  `probe_headroom2.py`, `probe_borrow.py`, `probe_oracle.py`,
+  `archive_probe.py`, and `data/processed/{s1_variants,s1b_tri,probe_cap,probe_headroom,probe_borrow,probe_oracle}.json`.
+- Adds the held-out blocked-scenario rerun on seeds 2000-2015 with fixed
+  defaults (`code/run_heldout_blocked.py`, `data/processed/heldout_blocked.json`).
+- Updates `README.md`, `code/README.md`, `data/DATA_DICTIONARY.md` and
+  `data/processed/INDEX.csv`; updates the `improve.py` docstring.
+
 ## v1.3.1 - 2026-12-16
 
 - Adds the picoquic timing harness under `code/picoquic/` and its result

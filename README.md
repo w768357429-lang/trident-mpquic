@@ -42,8 +42,19 @@ code/run_multiflow*.py    multi-flow experiment and ablation
 code/summarize_multiflow.py
 code/run_extra*.py, run_ucb.py, run_ecf_copy*.py, run_mixed.py
 code/sweep_redun.py, run_sens3d.py, run_rate_copy.py, compare_gated.py
+code/run_s1.py, run_s1b.py  S1 reserve and spare-capacity placement repair sweeps
+code/probe_cap.py, probe_headroom.py, probe_headroom2.py,
+code/probe_borrow.py, probe_oracle.py, archive_probe.py
+                          sender-side repair probes (repairs table rows 2-7)
+code/run_oracle_gate.py   zero-latency ground-truth gate arm (oracle table)
+code/run_heldout_blocked.py  held-out blocked-scenario check (seeds 2000-2015)
 data/raw/config.json      run grid
 data/processed/           archived JSON records, summaries and table inputs
+data/processed/s1_variants.json, s1b_tri.json, probe_cap.json,
+data/processed/probe_headroom.json, probe_borrow.json, probe_oracle.json
+                          archived records for the sender-side repair probes
+data/processed/oracle_gate.json  archived oracle-gate records (112 runs)
+data/processed/heldout_blocked.json  held-out blocked records (128 runs)
 data/raw/realstack/       picoquic timing result files
 data/traces/              Verizon LTE and Lumos5G mmWave trace samples
 data/DATA_DICTIONARY.md   file and field descriptions
@@ -111,6 +122,23 @@ Optional sweeps behind the sensitivity panels (about 30 to 60 minutes):
 ```
 python code/04_extra_sweeps.py --only all
 ```
+
+Additional diagnostics and repair probes archived in `data/processed/`:
+
+```
+python code/run_oracle_gate.py --workers 2          # oracle_gate.json (7 scenarios, 16 seeds)
+python code/run_heldout_blocked.py --workers 2     # heldout_blocked.json (mmwave, seeds 2000-2015)
+python code/run_s1.py --workers 2                  # s1_variants.json
+python code/run_s1b.py --workers 2                 # s1b_tri.json
+python code/probe_headroom2.py                     # probe_headroom.json
+python code/archive_probe.py cap                   # probe_cap.json
+python code/archive_probe.py borrow                # probe_borrow.json
+python code/probe_oracle.py --workers 2            # probe_oracle.json
+```
+The held-out blocked run uses the shipped defaults unchanged and seeds
+2000--2015, disjoint from the development/main seed block (1000--1015). The
+repair probes evaluate the reserve and spare-capacity placement variants in
+`code/mpquic/improve.py` and the probes defined in `code/probe_*.py`.
 
 The ns-3 cross-check records are in
 `data/processed/ns3_rtt_mech12.json`; `python code/05_ns3_check.py` prints the

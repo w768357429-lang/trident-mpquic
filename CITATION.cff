@@ -17,8 +17,8 @@ authors:
     given-names: "Lei"
   - family-names: "Hu"
     given-names: "Bingli"
-version: 1.3.1
-date-released: "2026-12-16"
+version: 1.3.2
+date-released: "2026-12-20"
 license:
   - MIT
   - CC-BY-4.0
