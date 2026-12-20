@@ -34,4 +34,5 @@ sim_blockage_sweep.json,45,dur_hi|dur_lo|goodput_mbps|miss_pct|obj_miss_pct|p50_
 summary.json,0,,ok
 sweep_redun.json,288,cap|lat_miss_ratio|lat_p99_ms|redun_ratio|scenario|seed|waste_ratio,ok
 timeline.json,0,,ok
+tri_ablation.json,48,lat_miss_ratio|lat_p95_ms|lat_p99_ms|lat_rate|redun_ratio|scenario|scheduler|seed,ok
 ucb.json,112,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|waste_ratio,ok

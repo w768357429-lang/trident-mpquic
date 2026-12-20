@@ -89,6 +89,11 @@ config and scheduler labels, for example `mf4_load50|trident` and
   the request-pooled measured ratio is also in `pooled`. Produced by
   `code/run_exposure_table.py`.
 
+- `tri_ablation.json` (`meta`, `rows`): 48 runs, three-path topology ('tri')
+  at 40 requests/s on seeds 1000-1015 for trident, trident_nostate and ecf_copy.
+  Produced by `code/run_tri_ablation.py`; used to locate the three-path gap in
+  the state machine (trident_nostate matches ecf_copy at 0.18 % / 47 ms).
+
 ## Repair probes (`tab:repairs`)
 
 - `s1_variants.json` (`rows`): 1008 runs of `ecf_copy_spare`,

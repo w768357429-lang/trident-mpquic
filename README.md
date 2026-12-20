@@ -51,6 +51,7 @@ code/run_heldout_blocked.py  held-out blocked-scenario check (seeds 2000-2015)
 code/run_heldout_detector_sweep.py  held-out detector-threshold check (seeds 2000-2007)
 code/run_detector_sweep.py  full 15-setting detector-threshold sweep (seeds 1000-1007)
 code/run_exposure_table.py  conditional-denominator exposure table (seeds 1000-1015)
+code/run_tri_ablation.py  three-path state-machine diagnostic (16 seeds)
 data/raw/config.json      run grid
 data/processed/           archived JSON records, summaries and table inputs
 data/processed/s1_variants.json, s1b_tri.json, probe_cap.json,
@@ -61,6 +62,7 @@ data/processed/heldout_blocked.json  held-out blocked records (128 runs)
 data/processed/heldout_detector_sweep.json  held-out threshold records (80 runs)
 data/processed/detector_sweep.json  full 15-setting threshold records (136 runs)
 data/processed/exposure_table.json  exposure-table records (64 runs)
+data/processed/tri_ablation.json  three-path diagnostic records (48 runs)
 data/raw/realstack/       picoquic timing result files
 data/traces/              Verizon LTE and Lumos5G mmWave trace samples
 data/DATA_DICTIONARY.md   file and field descriptions
@@ -137,6 +139,7 @@ python code/run_heldout_blocked.py --workers 2     # heldout_blocked.json (mmwav
 python code/run_heldout_detector_sweep.py --workers 2  # heldout_detector_sweep.json (seeds 2000-2007)
 python code/run_detector_sweep.py --workers 2        # detector_sweep.json (seeds 1000-1007)
 python code/run_exposure_table.py --workers 2        # exposure_table.json (seeds 1000-1015)
+python code/run_tri_ablation.py --workers 2          # tri_ablation.json (seeds 1000-1015)
 python code/run_s1.py --workers 2                  # s1_variants.json
 python code/run_s1b.py --workers 2                 # s1b_tri.json
 python code/probe_headroom2.py                     # probe_headroom.json
