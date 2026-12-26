@@ -11,6 +11,9 @@ Run the numbered entry points from the repository root:
 | 4 | `04_extra_sweeps.py` | optional cap, rate and gated-copy sweeps |
 | 5 | `05_ns3_check.py` | aggregate the ns-3 cross-check JSON |
 | - | `export_csv_tables.py` | export summary records to CSV tables |
+| - | `run_trace_multi.py`, `make_multi_lumos.py` | replay the four Lumos5G walking segments (`data/trace_multi.json`) and build the segments |
+| - | `realstack/` | Linux kernel-stack UDP echo harness (netns + veth + `tc netem`) |
+| - | `picoquic/` | picoquic timing harness and patch |
 | - | `run_multiflow_oneflow.py`, `run_multiflow.py`, `run_multiflow_ablation.py`, `summarize_multiflow.py` | multi-flow runs and summary |
 | - | `run_oracle_gate.py` | zero-latency ground-truth gate on seven scenarios (`data/processed/oracle_gate.json`) |
 | - | `run_heldout_blocked.py` | held-out blocked-scenario check on seeds 2000--2015 (`data/processed/heldout_blocked.json`) |
@@ -21,7 +24,7 @@ Run the numbered entry points from the repository root:
 The remaining `run_*.py`, `sweep_*.py` and `compare_gated.py` scripts produce
 the supplementary records referenced in the data dictionary. Every script
 resolves paths relative to the repository root and writes into
-`data/processed/` or `output/`.
+`data/processed/`, `data/trace_multi.json` or `output/`.
 
 The `mpquic/` package contains:
 

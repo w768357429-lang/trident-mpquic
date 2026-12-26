@@ -1,0 +1,104 @@
+{
+ "segments": [
+  {
+   "trace": "114_walking",
+   "start_s": 489,
+   "file": "experiments/traces/lumos5g_multi/114_walking_s489.csv",
+   "n": 60,
+   "mean_raw": 1309.0833333333333,
+   "min_raw": 0.0,
+   "max_raw": 1840.0,
+   "zeros": 1,
+   "scale_to_60mbps": 0.045833598574065826,
+   "prefix": [
+    1190.0,
+    1180.0,
+    1120.0,
+    1170.0,
+    1700.0,
+    1780.0,
+    1400.0,
+    1440.0,
+    1680.0,
+    110.0,
+    1810.0,
+    1810.0
+   ]
+  },
+  {
+   "trace": "54_walking",
+   "start_s": 447,
+   "file": "experiments/traces/lumos5g_multi/54_walking_s447.csv",
+   "n": 60,
+   "mean_raw": 1278.8,
+   "min_raw": 0.0,
+   "max_raw": 1820.0,
+   "zeros": 1,
+   "scale_to_60mbps": 0.046918986549890525,
+   "prefix": [
+    955.0,
+    60.0,
+    14.0,
+    58.0,
+    165.0,
+    120.0,
+    376.0,
+    885.0,
+    725.0,
+    1010.0,
+    843.0,
+    1190.0
+   ]
+  },
+  {
+   "trace": "101_walking",
+   "start_s": 240,
+   "file": "experiments/traces/lumos5g_multi/101_walking_s240.csv",
+   "n": 60,
+   "mean_raw": 1499.2166666666667,
+   "min_raw": 3.0,
+   "max_raw": 1820.0,
+   "zeros": 0,
+   "scale_to_60mbps": 0.04002089980323058,
+   "prefix": [
+    1680.0,
+    1690.0,
+    1670.0,
+    1630.0,
+    1740.0,
+    1740.0,
+    1780.0,
+    1660.0,
+    1590.0,
+    1750.0,
+    1790.0,
+    1770.0
+   ]
+  },
+  {
+   "trace": "75_walking",
+   "start_s": 172,
+   "file": "experiments/traces/lumos5g_multi/75_walking_s172.csv",
+   "n": 60,
+   "mean_raw": 1491.8,
+   "min_raw": 5.0,
+   "max_raw": 1860.0,
+   "zeros": 0,
+   "scale_to_60mbps": 0.04021986861509586,
+   "prefix": [
+    1540.0,
+    1740.0,
+    1260.0,
+    1640.0,
+    1670.0,
+    1480.0,
+    1430.0,
+    1370.0,
+    1440.0,
+    1510.0,
+    1540.0,
+    1480.0
+   ]
+  }
+ ]
+}

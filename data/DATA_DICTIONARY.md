@@ -60,7 +60,22 @@ config and scheduler labels, for example `mf4_load50|trident` and
 ## Traces
 
 - `data/traces/verizon_lte_short.csv`: LTE throughput samples.
-- `data/traces/lumos5g_mmwave.csv`: mmWave throughput samples.
+- `data/traces/lumos5g_mmwave.csv`: 60-sample mmWave throughput trace from
+  Lumos5G walking trace 114, seconds 489--548; default trace for the
+  `mmwave_trace` scenario.
+- `experiments/traces/lumos5g_multi/`: four 60-sample walking segments
+  (`114_walking_s489.csv`, `54_walking_s447.csv`, `101_walking_s240.csv`,
+  `75_walking_s172.csv`) and `segments.json`. Each manifest entry has `trace`,
+  `start_s`, repository-relative `file`, `n`, `mean_raw`, `min_raw`,
+  `max_raw`, `zeros`, `scale_to_60mbps` and `prefix`. Produced by
+  `code/make_multi_lumos.py` from the full Lumos5G traces.
+- `data/trace_multi.json` (`meta`, `rows`, `agg`): four-segment replay on
+  seeds 1000--1015 and schedulers `ecf`, `ecf_copy`, `trident`, `minrtt`
+  (256 runs). Each row has `trace`, `start_s`, `scheduler`, `seed`,
+  `lat_miss_ratio`, `lat_p99_ms`, `obj_miss_ratio`, `obj_p99_ms`,
+  `redun_ratio`, `goodput_mbps`, `req_n`, `exposed_n` and
+  `exposed_miss_ratio`; `agg` stores the per-segment and per-scheduler seed
+  means. Produced by `code/run_trace_multi.py`.
 
 ## Ground-truth gate and held-out check
 
@@ -117,6 +132,18 @@ config and scheduler labels, for example `mf4_load50|trident` and
   asymmetric cells, 8 seeds. Produced by `code/probe_oracle.py`.
 
 `INDEX.csv` lists record counts and fields for the processed files.
+
+## Kernel-stack UDP echo harness
+
+`data/processed/realstack.json` stores the archived output of the Linux
+kernel-stack UDP echo harness in `code/realstack/` (network namespaces, two
+veth paths and `tc netem`, not picoquic). The top-level fields are `source`,
+`deadline_ms`, `rate_per_s` and `collapse`; `rows` has six records (two
+replicates times policies `single`, `copy` and `gated`) with fields `policy`,
+`requests`, `miss`, `miss_pct`, `p50_ms`, `p99_ms` and `rep`. Each replicate
+has 3000 requests at 100 requests/s with a 100 ms deadline; path 0 loses all
+packets for 200 ms every 2 s. Produced by `code/realstack/drive.sh`.
+
 ## picoquic timing results
 
 `data/raw/realstack/realsummary.json` stores the stall windows and the

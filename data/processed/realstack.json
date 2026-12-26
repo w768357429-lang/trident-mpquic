@@ -1,0 +1,62 @@
+{
+ "source": "Linux 5.15 netns + veth + tc netem, UDP request/response",
+ "deadline_ms": 100,
+ "rate_per_s": 100,
+ "collapse": "path 0 loss 100% for 200 ms every 2 s",
+ "rows": [
+  {
+   "policy": "single",
+   "requests": 3000,
+   "miss": 306,
+   "miss_pct": 10.2,
+   "p50_ms": 4.4,
+   "p99_ms": 5.0,
+   "rep": 1
+  },
+  {
+   "policy": "copy",
+   "requests": 3000,
+   "miss": 0,
+   "miss_pct": 0.0,
+   "p50_ms": 4.5,
+   "p99_ms": 20.7,
+   "rep": 1
+  },
+  {
+   "policy": "gated",
+   "requests": 3000,
+   "miss": 165,
+   "miss_pct": 5.5,
+   "p50_ms": 4.4,
+   "p99_ms": 20.5,
+   "rep": 1
+  },
+  {
+   "policy": "single",
+   "requests": 3000,
+   "miss": 306,
+   "miss_pct": 10.2,
+   "p50_ms": 4.4,
+   "p99_ms": 5.1,
+   "rep": 2
+  },
+  {
+   "policy": "copy",
+   "requests": 3000,
+   "miss": 0,
+   "miss_pct": 0.0,
+   "p50_ms": 4.5,
+   "p99_ms": 20.8,
+   "rep": 2
+  },
+  {
+   "policy": "gated",
+   "requests": 3000,
+   "miss": 165,
+   "miss_pct": 5.5,
+   "p50_ms": 4.4,
+   "p99_ms": 20.6,
+   "rep": 2
+  }
+ ]
+}

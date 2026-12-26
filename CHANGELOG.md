@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.3.3 - 2026-12-26
+
+- Adds the four-segment Lumos5G replay: the four 60 s walking segments and
+  `segments.json` under `experiments/traces/lumos5g_multi/`, the replay runner
+  `code/run_trace_multi.py`, the segment builder `code/make_multi_lumos.py`
+  and the archived 256-run records `data/trace_multi.json`.
+- Adds the Linux kernel-stack UDP echo harness under `code/realstack/` and its
+  archived two-replicate result `data/processed/realstack.json`.
+- Fixes the picoquic harness notes (Section 6.8 and the output filenames
+  expected by `analyze.py`) and the `lumos5g_mmwave.csv` description in
+  `data/raw/README.md`.
+- Updates `README.md`, `code/README.md`, `data/DATA_DICTIONARY.md` and
+  `data/processed/INDEX.csv`.
+
 ## v1.3.2 - 2026-12-20
 
 - Adds the archived oracle-gate run records (`data/processed/oracle_gate.json`,

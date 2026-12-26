@@ -1,8 +1,10 @@
 # picoquic timing harness
 
 This directory contains the scripts used for the real-stack timing check in
-Section 6.6 of the paper. They run picoquic 1.1.54 on the loopback interface
-with a userspace UDP relay that inserts a 300 ms stall every 4 s.
+Section 6.8 of the paper. They run picoquic 1.1.54 on the loopback interface
+with a userspace UDP relay that inserts a 300 ms stall every 4 s. This is the
+picoquic timing check, separate from the kernel-stack UDP echo harness in
+`code/realstack/`.
 
 ## Files
 
@@ -11,16 +13,17 @@ with a userspace UDP relay that inserts a 300 ms stall every 4 s.
   stream-to-path affinity when `PICO_DUP_PATHS` is set.
 - `relay.py`: UDP shaping relay from 127.0.0.3:4443 to 127.0.0.1:4444.
   Environment variables control period, duration, added delay, loss and the
-  window log.
+  window log (`PQ_OUT`, default `windows.jsonl`).
 - `relay2.py`: plain forwarding relay from 127.0.0.1:4443 to 127.0.0.1:4444.
 - `run_arm.py`: runs one arm (`healthy`, `shaped`, `multi`,
   `multi_shaped_primary`) as a sequence of single-request connections.
-- `analyze.py`: joins arm records with `windows.jsonl` and writes
+- `analyze.py`: joins the four arm records (`healthy.jsonl`, `shaped.jsonl`,
+  `multi.jsonl`, `multi_shaped_primary.jsonl`) with `windows.jsonl` and writes
   `realsummary.json`.
 - `run_realcopy.py`: application-level duplicate arm with one connection on
   the shaped path and one on the healthy path, taking the first reply.
 
-The result files from the runs are in `data/raw/realstack/`.
+The picoquic timing result files from the runs are in `data/raw/realstack/`.
 
 ## Build
 
@@ -51,13 +54,13 @@ python3 relay.py
 python3 relay2.py
 ```
 
-Run the four arms:
+Run the four arms, using the filenames expected by `analyze.py`:
 
 ```
-python3 run_arm.py healthy 200 0.02 healthy200.jsonl
-python3 run_arm.py shaped 600 0.02 shaped600.jsonl
-python3 run_arm.py multi 600 0.02 multi600.jsonl
-python3 run_arm.py multi_shaped_primary 600 0.02 msp600.jsonl
+python3 run_arm.py healthy 200 0.02 healthy.jsonl
+python3 run_arm.py shaped 600 0.02 shaped.jsonl
+python3 run_arm.py multi 600 0.02 multi.jsonl
+python3 run_arm.py multi_shaped_primary 600 0.02 multi_shaped_primary.jsonl
 ```
 
 For the application-level duplicate arm:
@@ -69,7 +72,8 @@ python3 run_realcopy.py --runs 30 --out realcopy_300.json
 The launch phase in `run_realcopy.py` uses the relay's `t0` value. Pass
 `--t0-ms` matching the `t0_ms` printed by `relay.py` at start-up.
 
-Summarize the arm records:
+Summarize the arm records from the directory containing `windows.jsonl` and
+the four `.jsonl` files:
 
 ```
 python3 analyze.py

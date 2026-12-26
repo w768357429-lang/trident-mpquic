@@ -8,7 +8,8 @@ TRIDENT schedules deadline-critical requests over two paths and sends a second
 copy of a request when the first copy may land inside an impairment window. The
 package contains the single-flow simulator, the multi-flow extension, the
 archived JSON records, the analysis and plotting scripts, the ns-3 cross-check
-patch, the LTE and mmWave traces, and the picoquic timing harness.
+patch, the LTE and mmWave traces, the picoquic timing harness and the
+kernel-stack UDP echo harness.
 
 ## Archived means (16 seeds)
 
@@ -38,6 +39,8 @@ code/03_figures.py        rebuild the timeline and sensitivity figures
 code/04_extra_sweeps.py   optional cap, rate and gated-copy sweeps
 code/05_ns3_check.py      aggregate the ns-3 cross-check JSON
 code/export_csv_tables.py export the archived summary to CSV
+code/run_trace_multi.py   replay four Lumos5G walking segments
+code/make_multi_lumos.py  build those segments from the full Lumos5G traces
 code/run_multiflow*.py    multi-flow experiment and ablation
 code/summarize_multiflow.py
 code/run_extra*.py, run_ucb.py, run_ecf_copy*.py, run_mixed.py
@@ -63,10 +66,14 @@ data/processed/heldout_detector_sweep.json  held-out threshold records (80 runs)
 data/processed/detector_sweep.json  full 15-setting threshold records (136 runs)
 data/processed/exposure_table.json  exposure-table records (64 runs)
 data/processed/tri_ablation.json  three-path diagnostic records (48 runs)
+data/processed/realstack.json  kernel-stack UDP echo harness results
+data/trace_multi.json     four-segment Lumos5G replay records (256 runs)
+experiments/traces/lumos5g_multi/  four 60 s Lumos5G segments and segments.json
 data/raw/realstack/       picoquic timing result files
 data/traces/              Verizon LTE and Lumos5G mmWave trace samples
 data/DATA_DICTIONARY.md   file and field descriptions
 code/picoquic/            picoquic timing harness, patch and notes
+code/realstack/           kernel-stack UDP echo harness (netns + tc netem)
 ns3/                      ns-3 patch, RTT driver and notes
 output/figures/           Fig2.pdf, Fig3.pdf and Fig4.pdf
 output/tables/            CSV and LaTeX tables
@@ -125,6 +132,14 @@ python code/run_multiflow_ablation.py
 python code/summarize_multiflow.py
 ```
 
+The four-segment Lumos5G replay uses the segments in
+`experiments/traces/lumos5g_multi/`, overrides the default mmWave trace for
+each segment and writes `data/trace_multi.json`:
+
+```
+python code/run_trace_multi.py
+```
+
 Optional sweeps behind the sensitivity panels (about 30 to 60 minutes):
 
 ```
@@ -158,6 +173,17 @@ summary and rewrites the `.summary.json` file. See `ns3/README.md` for the
 patch and driver. The picoquic timing harness is in `code/picoquic/`; see
 `code/picoquic/README.md` for build and run commands.
 
+The kernel-stack check is a separate UDP echo harness in `code/realstack/`
+(network namespaces, veth pairs and `tc netem`, not picoquic). It requires
+Linux and root:
+
+```
+sudo bash code/realstack/drive.sh 30
+```
+
+The archived output is `data/processed/realstack.json`; see
+`code/realstack/README.md` for the topology and result fields.
+
 ## Data provenance
 
 The simulator is deterministic given a scenario, scheduler and seed. Each
@@ -165,7 +191,10 @@ record stores the request latency and deadline outcome, goodput, redundancy
 ratio, object miss ratio and ineffective-byte ratio. The LTE trace in
 `data/traces/verizon_lte_short.csv` and the mmWave trace in
 `data/traces/lumos5g_mmwave.csv` are short excerpts of public traces used in
-the paper.
+the paper. The four-segment replay uses the 60 s Lumos5G walking windows in
+`experiments/traces/lumos5g_multi/`; `data/traces/lumos5g_mmwave.csv` is the
+default trace (trace 114, seconds 489--548) used by the single-segment
+`mmwave_trace` scenario.
 
 ## License
 
