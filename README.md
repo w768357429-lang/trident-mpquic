@@ -104,6 +104,7 @@ mechanism ablations on three scenarios, over sixteen seeds (runs 1000 to 1015;
 
 ```
 python code/01_run_experiments.py --out data/processed/results.json --seeds 16
+# add --keep-sent-bins to also store per-bin sent-byte arrays
 ```
 
 Additional baselines used in the main table:
@@ -187,8 +188,14 @@ The archived output is `data/processed/realstack.json`; see
 ## Data provenance
 
 The simulator is deterministic given a scenario, scheduler and seed. Each
-record stores the request latency and deadline outcome, goodput, redundancy
-ratio, object miss ratio and ineffective-byte ratio. The LTE trace in
+run record stores request deadline-miss ratio and latency percentiles
+(`lat_miss_ratio`, `lat_p50_ms`, `lat_p95_ms`, `lat_p99_ms`, with `lat_n` and
+`lat_total`), object miss ratio and percentiles (`obj_*`), goodput,
+redundancy, retransmission and ineffective-byte ratios, and `deliv_bins`
+(bytes delivered per 0.1 s bin on each path, used for recovery time).
+Per-bin sent-byte arrays (`sent_bins`) are omitted from archived records
+unless `--keep-sent-bins` is passed. Scalar fields for all 864 archived runs
+are also in `data/processed/results_runs_summary.csv`. The LTE trace in
 `data/traces/verizon_lte_short.csv` and the mmWave trace in
 `data/traces/lumos5g_mmwave.csv` are short excerpts of public traces used in
 the paper. The four-segment replay uses the 60 s Lumos5G walking windows in

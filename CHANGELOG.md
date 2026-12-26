@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.4 - 2026-12-26
+
+- Reformats `data/processed/results.json` as indented multi-line JSON and omits
+  `sent_bins` from archived runs by default (`--keep-sent-bins` on
+  `code/run_experiments.py` retains it); scalar fields are also written to
+  `data/processed/results_runs_summary.csv`.
+- Clarifies run-record fields in `README.md` and `data/DATA_DICTIONARY.md` and
+  syncs `CITATION.cff` and `data/processed/INDEX.csv`.
+
 ## v1.3.3 - 2026-12-26
 
 - Adds the four-segment Lumos5G replay: the four 60 s walking segments and

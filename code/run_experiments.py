@@ -7,8 +7,10 @@ Usage::
 Every run is a fresh deterministic simulation; the (scenario, seed) pair
 determines the impairment realisation, so all schedulers see identical
 channel conditions.  Results are written as one JSON document with a flat
-list of per-run records; time series are kept only for a few reference runs
-used by the figure script.
+list of per-run records.  It is formatted as indented multi-line JSON;
+``sent_bins`` arrays are omitted unless ``--keep-sent-bins`` is passed, and
+``deliv_bins`` is kept because ``analysis.py`` uses it for recovery time.
+A scalar-only CSV summary is written alongside as ``<name>_runs_summary.csv``.
 """
 from __future__ import annotations
 
@@ -21,6 +23,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from mpquic.sim import run_one  # noqa: E402
+from json_io import compact_deliv_bins, write_results_json, write_runs_summary_csv  # noqa: E402
 
 MAIN_SCENARIOS = ["homog", "asym", "mmwave", "wifi_int", "delay_atk", "recovery", "trace"]
 MAIN_SCHEDULERS = ["minrtt", "rr", "blest", "ecf", "ecf2ts", "trident"]
@@ -38,6 +41,10 @@ def main():
     ap.add_argument("--duration", type=float, default=DURATION)
     ap.add_argument("--warmup", type=float, default=WARMUP)
     ap.add_argument("--keep-trace", action="store_true")
+    ap.add_argument("--keep-sent-bins", action="store_true",
+                    help="also store per-bin sent-byte arrays (not read by analysis scripts)")
+    ap.add_argument("--csv-out", default=None,
+                    help="path for the scalar summary CSV (default: alongside --out)")
     args = ap.parse_args()
 
     seeds = list(range(1000, 1000 + args.seeds))
@@ -57,6 +64,9 @@ def main():
             rec = dict(r)
             if not trace:
                 rec.pop("tseries", None)
+            if not args.keep_sent_bins:
+                rec.pop("sent_bins", None)
+            rec = compact_deliv_bins(rec)
             rec["wall"] = round(time.time() - t0, 3)
             runs.append(rec)
             print(f"{scen:10s} {sched:16s} seed={seed} "
@@ -77,9 +87,10 @@ def main():
                       "schedulers": ABL_SCHEDULERS},
         "wall_total": round(time.time() - t_start, 1),
     }
-    with open(args.out, "w", encoding="utf-8") as fh:
-        json.dump({"meta": meta, "runs": runs}, fh)
-    print(f"wrote {args.out}: {len(runs)} runs in {meta['wall_total']}s")
+    write_results_json(args.out, {"meta": meta, "runs": runs})
+    csv_out = args.csv_out or os.path.splitext(args.out)[0] + "_runs_summary.csv"
+    write_runs_summary_csv(csv_out, runs)
+    print(f"wrote {args.out} and {csv_out}: {len(runs)} runs in {meta['wall_total']}s")
 
 
 if __name__ == "__main__":

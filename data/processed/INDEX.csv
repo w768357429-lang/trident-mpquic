@@ -27,7 +27,8 @@ probe_headroom.json,512,goodput_mbps|lat_miss_ratio|lat_p50_ms|lat_p95_ms|lat_p9
 probe_oracle.json,64,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|waste_ratio,ok
 rate_copy.json,128,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|lat_rate|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|waste_ratio,ok
 realstack.json,6,miss|miss_pct|p50_ms|p99_ms|policy|rep|requests,ok
-results.json,864,dbg_avail|dbg_choice|deliv_bins|demand_mbps|detector_entries|dropped_queue|goodput_mbps|guard_entries|lat_miss_ratio|lat_n|lat_p50_ms|lat_p95_ms|lat_p99_ms|lat_total|meta|obj_miss_ratio|obj_n|obj_p50_ms|obj_p95_ms|obj_p99_ms|obj_total|redun_cap|redun_ratio|retx_ratio|scenario|scheduler|seed|sent_bins|state_flips|util|util_mean|wall|waste_ratio,ok
+results.json,864,dbg_avail|dbg_choice|deliv_bins|demand_mbps|detector_entries|dropped_queue|goodput_mbps|guard_entries|lat_miss_ratio|lat_n|lat_p50_ms|lat_p95_ms|lat_p99_ms|lat_total|meta|obj_miss_ratio|obj_n|obj_p50_ms|obj_p95_ms|obj_p99_ms|obj_total|redun_cap|redun_ratio|retx_ratio|scenario|scheduler|seed|state_flips|util|util_mean|wall|waste_ratio,ok
+results_runs_summary.csv,864,demand_mbps|dropped_queue|goodput_mbps|guard_entries|lat_miss_ratio|lat_n|lat_p50_ms|lat_p95_ms|lat_p99_ms|lat_total|obj_miss_ratio|obj_n|obj_p50_ms|obj_p95_ms|obj_p99_ms|obj_total|redun_cap|redun_ratio|retx_ratio|scenario|scheduler|seed|util_mean|wall|waste_ratio,ok
 s1_variants.json,1008,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|lat_rate|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|wall|waste_ratio,ok
 s1b_tri.json,768,goodput_mbps|lat_miss_ratio|lat_p95_ms|lat_p99_ms|lat_rate|obj_miss_ratio|redun_ratio|scenario|scheduler|seed|wall|waste_ratio,ok
 sens3d.json,432,dur|gap|lat_miss_ratio|lat_p99_ms|mult|redun_ratio|scheduler|seed,ok

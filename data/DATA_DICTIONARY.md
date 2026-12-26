@@ -6,7 +6,14 @@ are stored as fractions (0.012 means 1.2 percent); the CSV files in
 
 ## Main records
 
-`results.json` contains `meta` and `runs`. Each run has:
+`results.json` contains `meta` and `runs` and is stored as indented multi-line
+JSON. Per-run `deliv_bins` (`{"bin": 0.1, "data": [path0, path1]}`, delivered
+bytes per bin) is kept because `code/analysis.py` uses it to measure recovery
+time; `sent_bins` is omitted from saved files by default (`--keep-sent-bins`
+on `code/run_experiments.py` retains it). `results_runs_summary.csv` holds the
+same runs with scalar columns only for quick tabular viewing.
+
+Each run in `results.json` has:
 
 - keys: `scenario`, `scheduler`, `seed`
 - request metrics: `lat_miss_ratio`, `lat_n`, `lat_p50_ms`, `lat_p95_ms`,
@@ -16,8 +23,9 @@ are stored as fractions (0.012 means 1.2 percent); the CSV files in
 - transport metrics: `goodput_mbps`, `demand_mbps`, `redun_ratio`,
   `retx_ratio`, `waste_ratio`, `util`, `util_mean`, `dropped_queue`,
   `state_flips`
-- diagnostic fields: `sent_bins`, `deliv_bins`, `dbg_avail`, `dbg_choice`,
+- diagnostic fields: `deliv_bins`, `dbg_avail`, `dbg_choice`,
   `detector_entries`, `guard_entries`, `meta`, `redun_cap`, `wall`
+  (`sent_bins` only when generated with `--keep-sent-bins`)
 
 Scheduler display names are `minRTT`, `Round-robin`, `BLEST`, `ECF`, `ECF+2TS`,
 `UCB-bandit`, `ECF+copy`, `TRIDENT`, `TRIDENT-noRed`,
